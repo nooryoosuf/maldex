@@ -2,27 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-11-27T20:39:07.926Z",
+    "retrievedAt": "2026-11-28T19:30:15.582Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-11-27 to 2026-11-27"
+    "period": "2024-11-28 to 2026-11-28"
   },
   "trades": [
-    {
-      "date": "2024-11-27",
-      "code": "MIB",
-      "quantity": 68,
-      "price": 100,
-      "value": 6800
-    },
-    {
-      "date": "2024-11-27",
-      "code": "DHR",
-      "quantity": 11,
-      "price": 166,
-      "value": 1826
-    },
     {
       "date": "2024-11-28",
       "code": "DHR",

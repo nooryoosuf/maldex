@@ -2,22 +2,12 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-11-27T20:39:07.926Z",
+    "retrievedAt": "2026-11-28T19:30:15.582Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
   },
   "summary": [
-    {
-      "code": "MIB",
-      "lastDate": "2026-11-26",
-      "lastPrice": 130,
-      "previousClose": 134,
-      "changePct": -2.9850746268656714,
-      "volume": 151,
-      "value": 19740,
-      "trades": 4
-    },
     {
       "code": "DHR",
       "lastDate": "2026-11-26",
@@ -37,6 +27,16 @@
       "volume": 1119,
       "value": 76673.45,
       "trades": 13
+    },
+    {
+      "code": "MIB",
+      "lastDate": "2026-11-26",
+      "lastPrice": 130,
+      "previousClose": 134,
+      "changePct": -2.9850746268656714,
+      "volume": 151,
+      "value": 19740,
+      "trades": 4
     },
     {
       "code": "MTDC",
