@@ -14,10 +14,12 @@ const explore = [
 
 const intelligence = [
   { label: "Economy & MMA", href: "/economy" },
+  { label: "Economic Insights", href: "/insights" },
+  { label: "Economic Journal", href: "/journal" },
   { label: "Disclosures", href: "/disclosures" },
-  { label: "Financial reports", href: "/disclosures?type=Financial+report" },
   { label: "Data Explorer", href: "/data-explorer" },
   { label: "Sources & methodology", href: "/sources" },
+  { label: "Editorial Studio", href: "/admin" },
 ];
 
 export function Footer() {

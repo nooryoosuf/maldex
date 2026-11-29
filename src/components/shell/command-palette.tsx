@@ -5,15 +5,19 @@ import { useRouter } from "next/navigation";
 import { createPortal } from "react-dom";
 import {
   ArrowRight,
+  BookOpen,
   Building2,
   FileText,
   Landmark,
   LineChart,
   Newspaper,
   Search,
+  Sparkles,
   X,
 } from "lucide-react";
 import { SEARCH_INDEX, type SearchItem } from "@/lib/search-index";
+import { getArticleHref, getInsightHref, useEditorial } from "@/components/providers/editorial-provider";
+import { INSIGHT_CONTENT_TYPE_META } from "@/lib/editorial/types";
 import { CompanyMark } from "@/components/ui/company-mark";
 import { cn } from "@/lib/cn";
 
@@ -25,9 +29,21 @@ const CATEGORY_ICON: Record<SearchItem["category"], React.ElementType> = {
   Economy: Landmark,
   Page: ArrowRight,
   Bond: FileText,
+  Insight: Sparkles,
+  Journal: BookOpen,
 };
 
-const CATEGORY_ORDER: SearchItem["category"][] = ["Page", "Company", "Bond", "Economy", "Report", "Disclosure", "Security"];
+const CATEGORY_ORDER: SearchItem["category"][] = [
+  "Page",
+  "Insight",
+  "Journal",
+  "Company",
+  "Bond",
+  "Economy",
+  "Report",
+  "Disclosure",
+  "Security",
+];
 
 export function CommandPalette({ open, onClose }: { open: boolean; onClose: () => void }) {
   const [query, setQuery] = useState("");
@@ -35,6 +51,27 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
   const [mounted, setMounted] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const router = useRouter();
+  const { publicInsights, publicArticles } = useEditorial();
+
+  const combinedIndex = useMemo<SearchItem[]>(() => {
+    const insightItems: SearchItem[] = publicInsights.map((ins) => ({
+      id: `insight-${ins.id}`,
+      title: ins.title,
+      subtitle: `${INSIGHT_CONTENT_TYPE_META[ins.contentType].label} · ${ins.publishedAt}`,
+      href: getInsightHref(ins),
+      category: "Insight",
+      keywords: `${ins.shortDescription} ${ins.mainObservation}`,
+    }));
+    const journalItems: SearchItem[] = publicArticles.map((art) => ({
+      id: `journal-${art.id}`,
+      title: art.title,
+      subtitle: `Economic Journal · ${art.readingTimeMinutes} min read · ${art.publishedAt}`,
+      href: getArticleHref(art),
+      category: "Journal",
+      keywords: `${art.subtitle}`,
+    }));
+    return [...SEARCH_INDEX, ...insightItems, ...journalItems];
+  }, [publicInsights, publicArticles]);
 
   useEffect(() => setMounted(true), []);
 
@@ -54,17 +91,17 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) {
-      const preferred = SEARCH_INDEX.filter((item) =>
-        ["Page", "Company"].includes(item.category),
-      ).slice(0, 12);
+      const preferred = combinedIndex.filter((item) =>
+        ["Page", "Insight", "Journal", "Company"].includes(item.category),
+      ).slice(0, 14);
       return preferred;
     }
     const terms = q.split(/\s+/).filter(Boolean);
-    return SEARCH_INDEX.filter((item) => {
+    return combinedIndex.filter((item) => {
       const haystack = `${item.title} ${item.subtitle} ${item.keywords} ${item.category}`.toLowerCase();
       return terms.every((term) => haystack.includes(term));
     }).slice(0, 40);
-  }, [query]);
+  }, [query, combinedIndex]);
 
   useEffect(() => {
     setActive(0);

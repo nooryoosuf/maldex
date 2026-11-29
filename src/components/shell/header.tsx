@@ -55,7 +55,7 @@ export function Header() {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "relative z-0 rounded-md px-2.5 py-1.5 text-[12.5px] font-medium transition-colors",
+                    "relative z-0 rounded-md px-2 py-1.5 text-[12px] font-medium transition-colors",
                     active ? "text-ink" : "text-muted hover:text-ink",
                   )}
                 >

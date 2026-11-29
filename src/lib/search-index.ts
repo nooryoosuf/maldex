@@ -9,7 +9,7 @@ export interface SearchItem {
   title: string;
   subtitle: string;
   href: string;
-  category: "Company" | "Security" | "Disclosure" | "Report" | "Economy" | "Page" | "Bond";
+  category: "Company" | "Security" | "Disclosure" | "Report" | "Economy" | "Page" | "Bond" | "Insight" | "Journal";
   keywords: string;
 }
 
@@ -18,10 +18,13 @@ const pageItems: SearchItem[] = [
   { id: "page-market", title: "Market", subtitle: "Prices, trades, turnover and order book", href: "/market", category: "Page", keywords: "masix index price trading volume equity" },
   { id: "page-companies", title: "Companies", subtitle: "Listed company directory and comparison", href: "/companies", category: "Page", keywords: "issuers listed equities compare" },
   { id: "page-bonds", title: "Bonds & Sukuk", subtitle: "Debt instruments, maturities and cash flows", href: "/bonds", category: "Page", keywords: "debt sukuk coupon yield maturity" },
-  { id: "page-economy", title: "Economy", subtitle: "Inflation, tourism, trade, reserves and debt", href: "/economy", category: "Page", keywords: "gdp inflation tourism reserves fiscal trade" },
+  { id: "page-economy", title: "Economy & MMA", subtitle: "Inflation, tourism, trade, reserves and central bank", href: "/economy", category: "Page", keywords: "gdp inflation tourism reserves fiscal trade mma" },
+  { id: "page-insights", title: "Economic Insights", subtitle: "Daily & weekly observations, spotlights and explainers", href: "/insights", category: "Page", keywords: "insights daily weekly spotlight explainer observations" },
+  { id: "page-journal", title: "Economic Journal", subtitle: "Research essays, policy analysis and monthly briefings", href: "/journal", category: "Page", keywords: "journal articles research publications magazine analysis" },
   { id: "page-disclosures", title: "Disclosures", subtitle: "Official corporate filings and financial reports", href: "/disclosures", category: "Page", keywords: "cmda reports annual quarterly agm dividend" },
   { id: "page-explorer", title: "Data Explorer", subtitle: "Datasets, tables and CSV export", href: "/data-explorer", category: "Page", keywords: "data csv table download api" },
   { id: "page-sources", title: "Data sources", subtitle: "Provenance, verification and refresh status", href: "/sources", category: "Page", keywords: "source provenance verification methodology" },
+  { id: "page-admin", title: "Editorial Studio", subtitle: "Publish and manage Economic Insights and Journal articles", href: "/admin", category: "Page", keywords: "admin cms editor publish draft schedule" },
 ];
 
 const companyItems: SearchItem[] = COMPANIES.map((company) => {

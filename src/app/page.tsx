@@ -10,6 +10,7 @@ import { EconomicPulse } from "@/components/home/economic-pulse";
 import { InsightsPanel } from "@/components/home/insights-panel";
 import { MarketActivity } from "@/components/home/market-activity";
 import { MacroReserveCard } from "@/components/home/macro-reserve-card";
+import { EditorialShowcase } from "@/components/home/editorial-showcase";
 import { LatestDevelopments } from "@/components/home/developments";
 import { CompanyRail } from "@/components/home/company-rail";
 import { DataIntegrityPanel } from "@/components/home/data-integrity";
@@ -139,6 +140,11 @@ export default async function HomePage() {
       <div className="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)]">
         <EconomicPulse mode="simple" />
         <CompanyRail />
+      </div>
+
+      {/* Level 2.5 — Economic Insights & Journal Showcase */}
+      <div className="mt-8">
+        <EditorialShowcase />
       </div>
 
       {/* Level 3 — Detailed Stream, Open Data & Verification */}

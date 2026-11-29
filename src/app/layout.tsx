@@ -3,6 +3,7 @@ import "@fontsource-variable/inter";
 import "@fontsource-variable/jetbrains-mono";
 import "./globals.css";
 import { PreferencesProvider } from "@/components/providers/preferences-provider";
+import { EditorialProvider } from "@/components/providers/editorial-provider";
 import { Header } from "@/components/shell/header";
 import { DataStatusBar } from "@/components/shell/data-status-bar";
 import { Footer } from "@/components/shell/footer";
@@ -58,12 +59,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           Skip to content
         </a>
         <PreferencesProvider initialMode="simple" initialTheme="light">
-          <Header />
-          <DataStatusBar />
-          <main id="main" className="flex-1">
-            {children}
-          </main>
-          <Footer />
+          <EditorialProvider>
+            <Header />
+            <DataStatusBar />
+            <main id="main" className="flex-1">
+              {children}
+            </main>
+            <Footer />
+          </EditorialProvider>
         </PreferencesProvider>
       </body>
     </html>
