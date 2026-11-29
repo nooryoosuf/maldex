@@ -85,9 +85,16 @@ interface EditorialContextValue {
 
 const EditorialContext = createContext<EditorialContextValue | null>(null);
 
-function mergeById<T extends { id: string }>(seed: T[], stored?: T[]): T[] {
+function mergeById<T extends { id: string; featured?: boolean }>(seed: T[], stored?: T[]): T[] {
   if (!Array.isArray(stored)) return seed;
-  return stored;
+  const storedIds = new Set(stored.map((item) => item.id));
+  const newSeeds = seed.filter((item) => !storedIds.has(item.id));
+  if (newSeeds.length === 0) return stored;
+  const newSeedHasFeatured = newSeeds.some((item) => item.featured);
+  const adjustedStored = newSeedHasFeatured
+    ? stored.map((item) => ({ ...item, featured: false }))
+    : stored;
+  return [...newSeeds, ...adjustedStored];
 }
 
 export function EditorialProvider({ children }: { children: React.ReactNode }) {

@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { ChartCard } from "@/components/charts/chart-card";
+import { ChartCard, type ChartTableColumn } from "@/components/charts/chart-card";
 import { TimeSeriesChart } from "@/components/charts/time-series-chart";
 import { DonutChart } from "@/components/charts/donut-chart";
 import { CompositionTreemap } from "@/components/charts/treemap-chart";
@@ -18,6 +18,34 @@ import {
   getReserveSeries,
 } from "@/lib/data/mma";
 import { EMBEDDED_CHARTS, type EmbeddedChartKey } from "@/lib/editorial/types";
+
+const RESERVE_COMPRESSION_2026 = [
+  { period: "Mar 2026 (Pre-Settlement)", gross: 1300.0, usable: 340.0, importMonths: 2.6 },
+  { period: "Apr 2026 (Post-$900M Debt/Swap)", gross: 717.9, usable: 215.0, importMonths: 1.4 },
+  { period: "Sep 2026 (Latest Verified)", gross: 547.8, usable: 170.0, importMonths: 0.85 },
+];
+
+const FX_SURRENDER_TIERS_2026 = [
+  { tier: "Cat. A Resorts", mandatedPct: 40, note: "Replaced $500/guest flat option" },
+  { tier: "FX Earners ≥$15M", mandatedPct: 40, priorPct: 20, note: "Raised from 20%" },
+  { tier: "Cat. B Guesthouses", mandatedPct: 20, note: "20% of sales or $25/tourist" },
+  { tier: "100% Local ≥$15M", mandatedPct: 7, priorPct: 20, note: "Concessional local rate" },
+];
+
+const MOF_YTD_FISCAL_2026 = [
+  { category: "Revenue & Grants", mvrBillions: 35.99, yoyGrowthPct: 8.0 },
+  { category: "Total Spend", mvrBillions: 39.81, yoyGrowthPct: 14.9 },
+  { category: "Recurrent Spend", mvrBillions: 34.34, yoyGrowthPct: 15.6 },
+  { category: "Admin & Ops", mvrBillions: 20.86, yoyGrowthPct: 18.4 },
+  { category: "Salaries & Pensions", mvrBillions: 13.4, yoyGrowthPct: 10.7 },
+  { category: "Subsidies", mvrBillions: 4.59, yoyGrowthPct: 51.2 },
+];
+
+const MSE_CAPITAL_MARKETS_MIX = [
+  { segment: "Fixed-Income Turnover", mvrMillions: 2420.0 },
+  { segment: "Equity Turnover", mvrMillions: 695.01 },
+  { segment: "Viyana Placements", mvrMillions: 627.0 },
+];
 
 function mergeYears(keys: string[]): Record<string, unknown>[] {
   const map = new Map<string, Record<string, unknown>>();
@@ -80,16 +108,177 @@ export function EmbeddedMaldexChart({
   }, [marketRows]);
 
   const sourceId =
-    chartKey.startsWith("mma-")
+    chartKey.startsWith("mma-") || chartKey === "fx-reserves-compression-2026" || chartKey === "fx-surrender-mandates-2026"
       ? "mma-statistics"
       : chartKey === "bond-maturities"
         ? "mse-listed"
-        : chartKey === "masix-performance" || chartKey === "market-cap-treemap" || chartKey === "sector-donut"
+        : chartKey === "masix-performance" ||
+            chartKey === "market-cap-treemap" ||
+            chartKey === "sector-donut" ||
+            chartKey === "mse-capital-markets-mix"
           ? "mse-market"
           : "worldbank";
 
+  const tableConfig = useMemo<{
+    data?: Record<string, unknown>[];
+    columns?: ChartTableColumn[];
+    csv?: string;
+  }>(() => {
+    switch (chartKey) {
+      case "fx-reserves-compression-2026":
+        return {
+          data: RESERVE_COMPRESSION_2026 as unknown as Record<string, unknown>[],
+          columns: [
+            { key: "period", label: "Milestone" },
+            { key: "gross", label: "Gross Reserves (US$ m)", format: "usdMillions", digits: 1 },
+            { key: "usable", label: "Usable Reserves (US$ m)", format: "usdMillions", digits: 1 },
+            { key: "importMonths", label: "Import Cover (mos)", format: "number", digits: 2 },
+          ],
+          csv: "maldex-2026-reserve-compression.csv",
+        };
+      case "fx-surrender-mandates-2026":
+        return {
+          data: FX_SURRENDER_TIERS_2026 as unknown as Record<string, unknown>[],
+          columns: [
+            { key: "tier", label: "Statutory Category" },
+            { key: "mandatedPct", label: "Sept 2026 Mandate (%)", format: "percent", digits: 0 },
+          ],
+          csv: "maldex-fx-conversion-tiers-2026.csv",
+        };
+      case "mof-ytd-fiscal-2026":
+        return {
+          data: MOF_YTD_FISCAL_2026 as unknown as Record<string, unknown>[],
+          columns: [
+            { key: "category", label: "Budget Line" },
+            { key: "mvrBillions", label: "Amount (MVR bn)", format: "number", digits: 2 },
+            { key: "yoyGrowthPct", label: "YoY Change (%)", format: "percent", digits: 1 },
+          ],
+          csv: "maldex-ytd-fiscal-nov-2026.csv",
+        };
+      case "mse-capital-markets-mix":
+        return {
+          data: MSE_CAPITAL_MARKETS_MIX as unknown as Record<string, unknown>[],
+          columns: [
+            { key: "segment", label: "Market Segment" },
+            { key: "mvrMillions", label: "Cumulative Value (MVR m)", format: "number", digits: 2 },
+          ],
+          csv: "maldex-mse-fixed-income-vs-equity.csv",
+        };
+      default:
+        return {};
+    }
+  }, [chartKey]);
+
   const renderChart = (h: number) => {
     switch (chartKey) {
+      case "fx-reserves-compression-2026":
+        return (
+          <TimeSeriesChart
+            data={RESERVE_COMPRESSION_2026 as unknown as Record<string, unknown>[]}
+            xKey="period"
+            series={[
+              {
+                key: "gross",
+                label: "Gross Official Reserves (US$ m)",
+                type: "bar",
+                yAxisId: "left",
+                format: "usdMillions",
+                color: "rgb(var(--chart-1))",
+              },
+              {
+                key: "usable",
+                label: "Usable Liquidity (US$ m)",
+                type: "bar",
+                yAxisId: "left",
+                format: "usdMillions",
+                color: "rgb(var(--chart-6))",
+              },
+              {
+                key: "importMonths",
+                label: "Import Cover (months)",
+                type: "line",
+                yAxisId: "right",
+                format: "number",
+                color: "rgb(var(--chart-3))",
+              },
+            ]}
+            kind="mixed"
+            format="usdMillions"
+            rightFormat="number"
+            labelType="category"
+            height={h}
+            yWidth={54}
+            rightYWidth={36}
+            digits={1}
+          />
+        );
+      case "fx-surrender-mandates-2026":
+        return (
+          <TimeSeriesChart
+            data={FX_SURRENDER_TIERS_2026 as unknown as Record<string, unknown>[]}
+            xKey="tier"
+            series={[
+              { key: "mandatedPct", label: "Mandated Conversion (% of Gross FX Sales)", color: "rgb(var(--chart-1))" },
+            ]}
+            kind="bar"
+            format="percent"
+            labelType="category"
+            height={h}
+            yWidth={44}
+            digits={0}
+            showLegend={false}
+          />
+        );
+      case "mof-ytd-fiscal-2026":
+        return (
+          <TimeSeriesChart
+            data={MOF_YTD_FISCAL_2026 as unknown as Record<string, unknown>[]}
+            xKey="category"
+            series={[
+              {
+                key: "mvrBillions",
+                label: "YTD Outturn (MVR bn)",
+                type: "bar",
+                yAxisId: "left",
+                format: "number",
+                color: "rgb(var(--chart-1))",
+              },
+              {
+                key: "yoyGrowthPct",
+                label: "YoY Growth (%)",
+                type: "line",
+                yAxisId: "right",
+                format: "percent",
+                color: "rgb(var(--chart-6))",
+              },
+            ]}
+            kind="mixed"
+            format="number"
+            rightFormat="percent"
+            labelType="category"
+            height={h}
+            yWidth={44}
+            rightYWidth={44}
+            digits={2}
+          />
+        );
+      case "mse-capital-markets-mix":
+        return (
+          <TimeSeriesChart
+            data={MSE_CAPITAL_MARKETS_MIX as unknown as Record<string, unknown>[]}
+            xKey="segment"
+            series={[
+              { key: "mvrMillions", label: "Cumulative Activity (MVR millions)", color: "rgb(var(--chart-2))" },
+            ]}
+            kind="bar"
+            format="number"
+            labelType="category"
+            height={h}
+            yWidth={52}
+            digits={1}
+            showLegend={false}
+          />
+        );
       case "mma-reserves": {
         const data = getReserveSeries();
         return (
@@ -290,12 +479,15 @@ export function EmbeddedMaldexChart({
       eyebrow="Embedded Maldex Data"
       title={title ?? meta?.label ?? "Data Visualisation"}
       description={caption ?? meta?.description}
+      tableData={tableConfig.data}
+      tableColumns={tableConfig.columns}
+      csvFilename={tableConfig.csv}
       expandable={chartKey !== "bond-maturities"}
       expandedChildren={renderChart(390)}
       footer={
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="text-[10.5px] text-muted">
-            {annotation ?? `Interactive figure connected to verified ${meta?.sourceOrg ?? "official"} data.`}
+            {annotation ?? `Source: ${meta?.sourceOrg ?? "Official disclosures"}.`}
           </span>
           <SourceLabel sourceId={sourceId} showDate={false} />
         </div>

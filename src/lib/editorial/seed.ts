@@ -129,6 +129,7 @@ export const SEED_TAGS: EditorialTag[] = [
   { id: "tag-liquidity", name: "Market Liquidity", slug: "market-liquidity" },
   { id: "tag-credit", name: "Domestic Credit", slug: "domestic-credit" },
   { id: "tag-disclosures", name: "CMDA Filings", slug: "cmda-filings" },
+  { id: "tag-fx-act", name: "Foreign Currency Act", slug: "foreign-currency-act" },
 ];
 
 export const SEED_SOURCES: EditorialSource[] = [
@@ -139,6 +140,36 @@ export const SEED_SOURCES: EditorialSource[] = [
     url: "https://statistics.mma.gov.mv/",
     datasetSourceId: "mma-statistics",
     note: "Official reserves, usable reserves, MVR exchange peg, T-bill rates, M2 money supply, and monthly tourism.",
+  },
+  {
+    id: "src-fx-act-2026",
+    title: "First Amendment to the Foreign Currency Act (Effective Sept. 1, 2026)",
+    organisation: "People’s Majlis / Maldives Monetary Authority",
+    url: "https://www.mma.gov.mv/",
+    datasetSourceId: "mma-statistics",
+    note: "Statutory 40% Category A resort conversion mandate, Category B & large earner tiers, and MVR 5M compliance penalties.",
+  },
+  {
+    id: "src-mof-fiscal-2026",
+    title: "Weekly Fiscal Developments (Nov. 12, 2026) & Proposed 2027 State Budget",
+    organisation: "Ministry of Finance",
+    url: "https://www.finance.gov.mv/",
+    note: "YTD revenue & grants (MVR 35.99B), total expenditure (MVR 39.81B), recurrent spending, PSIP outturns, and MVR 59.7B 2027 budget.",
+  },
+  {
+    id: "src-wb-mdu-june-2026",
+    title: "Maldives Development Update (June 2026)",
+    organisation: "World Bank",
+    url: "https://www.worldbank.org/en/country/maldives",
+    datasetSourceId: "worldbank",
+    note: "Public & publicly guaranteed debt (129.7% of GDP at end-2025), $1.7B 2026 external debt service, and bank sovereign exposure (~40% of assets).",
+  },
+  {
+    id: "src-parliament-market-reports",
+    title: "Parliamentary Budget Committee Testimony & Reserve Disclosures (Nov. 2026)",
+    organisation: "People’s Majlis / Atoll Times & SunOnline",
+    url: "https://atolltimes.mv/",
+    note: "MMA Governor Ahmed Munawar testimony (Nov. 11, 2026), end-September gross ($547.8M) and usable ($170.0M) reserves, and parallel FX market reporting.",
   },
   {
     id: "src-mse-insights",
@@ -210,6 +241,39 @@ function buildVerifiedSeedContent(): { insights: Insight[]; articles: JournalArt
 
   const insights: Insight[] = [
     {
+      id: "insight-40-percent-fx-rule-reserves-548m",
+      slug: "maldives-40-percent-tourism-fx-rule-and-548m-reserves",
+      title: "40% resort dollar-conversion rule faces acid test as gross reserves dip to US$ 547.8M",
+      shortDescription:
+        "Mandatory conversion of 40% of Category A resort foreign-currency sales took effect in September 2026, yet $900M in external settlements and a widening fiscal deficit keep usable liquidity tight at $170M.",
+      contentType: "daily",
+      mainObservation:
+        "Gross official reserves slid from US$ 1.30B in March 2026 to US$ 547.8M at end-September—leaving US$ 170.0M in usable reserves (<1 month of imports) alongside an unofficial parallel exchange rate near MVR 20 per dollar.",
+      keyStats: [
+        { label: "Gross Reserves (End-Sept)", value: "US$ 547.8M", delta: "Down from US$ 1.30B in Mar", positive: false },
+        { label: "Usable Reserves", value: "US$ 170.0M", context: "< 1 month import cover" },
+        { label: "Category A FX Mandate", value: "40%", context: "Of monthly gross FX sales" },
+        { label: "YTD Fiscal Deficit", value: "MVR 3.83B", context: "Jan 1 – Nov 12, 2026" },
+      ],
+      chartKey: "fx-reserves-compression-2026",
+      chartAnnotation:
+        "April 2026 settlements of a $500M sovereign Sukuk and $400M currency swap compressed gross reserves from $1.30B to $717.9M before sliding to $547.8M in September.",
+      historicalComparison:
+        "Despite record 2025 tourist arrivals of 2.25 million (+6.3% real GDP growth), arrival drops in March (-20.7%) and April (-24.4%) 2026 combined with $1.7B in annual external debt service eroded central bank buffers.",
+      whyItMatters:
+        "Routing 40% of resort revenue into rufiyaa raises formal bank FX inflows on paper, but recurrent state spending (+14.9% YoY) and subsidies (+51.2% YoY) continue to inject MVR demand that pressures both official reserves and the parallel market.",
+      body: `Read our full November 29 Market Analysis in the Economic Journal for a complete breakdown of the First Amendment to the Foreign Currency Act, the Ministry of Finance’s YTD fiscal trajectory through November 12, and the MVR 59.7 billion 2027 state budget.`,
+      categoryId: "cat-banking-finance",
+      tagIds: ["tag-fx-act", "tag-reserves", "tag-mvr-peg", "tag-fiscal"],
+      authorId: "author-monetary-unit",
+      sourceIds: ["src-fx-act-2026", "src-mof-fiscal-2026", "src-wb-mdu-june-2026", "src-parliament-market-reports"],
+      featured: true,
+      status: "published",
+      publishedAt: "2026-11-29",
+      updatedAt: "2026-11-29T10:55:00.000Z",
+      isStaticSeed: true,
+    },
+    {
       id: "insight-usable-reserves-buffer",
       slug: "usable-reserves-vs-gross-official-assets",
       title: `Usable reserves stand at US$ ${formatNumber(usable.value, 1)}M — ${formatPercent(usableRatio, 1)} of gross official reserves`,
@@ -251,7 +315,7 @@ function buildVerifiedSeedContent(): { insights: Insight[]; articles: JournalArt
       tagIds: ["tag-reserves", "tag-mvr-peg"],
       authorId: "author-monetary-unit",
       sourceIds: ["src-mma-stats"],
-      featured: true,
+      featured: false,
       status: "published",
       publishedAt: "2026-11-26",
       updatedAt: "2026-11-26T09:00:00.000Z",
@@ -400,6 +464,162 @@ function buildVerifiedSeedContent(): { insights: Insight[]; articles: JournalArt
 
   const articles: JournalArticle[] = [
     {
+      id: "journal-40-pct-tourism-dollar-rule-reserves",
+      slug: "maldives-40-percent-tourism-dollar-rule-tests-banks-reserves",
+      title: "Maldives’ 40% Tourism Dollar Rule Tests Banks as Reserves Dip to $548 Million",
+      subtitle:
+        "Tightened enforcement of mandatory foreign-exchange conversion rules on luxury resorts meets compressed central bank liquidity, surging recurrent spending, and an MVR 59.7 billion state budget blueprint for 2027.",
+      authorId: "author-monetary-unit",
+      categoryId: "cat-economic-analysis",
+      tagIds: ["tag-fx-act", "tag-reserves", "tag-mvr-peg", "tag-fiscal", "tag-tourism", "tag-bonds"],
+      keyFigures: [
+        { label: "Gross Reserves (End-Sept)", value: "US$ 547.8M", context: "Down from US$ 1.30B in Mar 2026" },
+        { label: "Usable Reserves", value: "US$ 170.0M", context: "< 1 month of import cover" },
+        { label: "Category A FX Mandate", value: "40% of Sales", context: "Effective Sept. 1, 2026" },
+        { label: "2027 Proposed Budget", value: "MVR 59.7B", context: "MVR 9.4B deficit (7.3% of GDP)" },
+      ],
+      body: `**MALÉ, Nov. 29 (Market Analysis)** — The Maldives is tightening enforcement of mandatory foreign-exchange conversion rules on its flagship tourism industry after gross official reserves slid to **$547.8 million** and usable liquidity narrowed to **$170 million**, underscoring the currency pressures facing the Indian Ocean archipelago as it prepares a **59.7 billion rufiyaa ($3.87 billion)** state budget for 2027.
+
+At the center of the policy shift is the **First Amendment to the Foreign Currency Act**, which took effect on September 1, 2026. The legislation strips luxury resorts of their previous option to surrender a flat $500 per tourist, requiring all Category A tourism establishments to convert **40% of monthly gross foreign-currency sales** into Maldivian rufiyaa (MVR) through licensed domestic banks. Non-compliance and parallel-market currency trading now carry corporate fines of up to **MVR 5 million** and potential criminal liability.
+
+Yet as Parliament’s Budget Committee reviews next year’s fiscal blueprint, central bank disclosures and multilateral data show that regulatory enforcement alone has not resolved the underlying mismatch between sovereign cash demands and private-sector liquidity.
+
+## The Currency Bottleneck: High Inflows, Low Usable Reserves
+
+On paper, the Maldives generates ample hard currency. Tourist arrivals reached a record **2.25 million** in 2025, lifting real GDP growth to **6.3%**. However, airspace closures tied to Middle East hostilities triggered sharp year-on-year arrival drops in March (**-20.7%**) and April (**-24.4%**) of 2026, while heavy external debt maturities drained central bank buffers.
+
+In April 2026, the government settled a maturing **$500 million** sovereign Sukuk and repaid a **$400 million** currency swap. While those payments averted default, they compressed gross official reserves from **$1.3 billion** (2.6 months of imports) in March to **$717.9 million** (1.4 months) in April, and further down to **$547.8 million**—with just **$170 million** in usable reserves—by the end of September.
+
+{{chart:fx-reserves-compression-2026}}
+
+> In parliamentary testimony on November 11, Maldives Monetary Authority (MMA) Governor Ahmed Munawar acknowledged that the majority of tourism dollars still circulate outside the formal banking system, feeding a parallel exchange market where the rufiyaa has traded near MVR 20 per dollar against the central bank’s official reference rate of MVR 15.42.
+
+## How the Amended Foreign Currency Act Reshapes Corporate Cash Flows
+
+Under the revised statutory regime enforced since September 2026, businesses earning foreign currency face tiered surrender mandates designed to route hard currency directly into local bank balance sheets:
+
+### Category A (Resorts & Integrated Tourist Facilities)
+Must deposit foreign currency into MMA-licensed banks and convert **40% of monthly gross sales** into rufiyaa, eliminating the prior $500-per-guest flat option.
+
+### Category B (Guesthouses & Tourist Vessels)
+Must convert either **$25 per tourist** or **20% of monthly gross foreign-currency sales**.
+
+### Non-Tourism Foreign Currency Earners
+Entities generating at least **$15 million** annually in foreign currency face a **40% conversion mandate** (up from 20%), though 100% Maldivian-owned enterprises qualify for a reduced **7% rate**.
+
+{{chart:fx-surrender-mandates-2026}}
+
+For resort operators whose debt service, imported food supplies, and expatriate payrolls are denominated in U.S. dollars, converting 40% of top-line revenue creates an immediate treasury management challenge: accumulating surplus rufiyaa liquidity in a small domestic financial system with limited MVR investment outlets.
+
+## The Fiscal Link: Recurrent Spending Absorbs Budget Room
+
+Economists and multilateral lenders note that the foreign-exchange squeeze is directly linked to domestic fiscal expansion. Through November 12, 2026, cumulative state expenditure rose **14.9%** year-on-year to **MVR 39.81 billion**, outpacing an **8.0%** gain in revenue and grants (**MVR 35.99 billion**) and widening the year-to-date deficit nearly threefold to **MVR 3.83 billion**.
+
+Recurrent operations absorbed **MVR 34.34 billion** (86% of total spending), driven by administrative and operational outlays of **MVR 20.86 billion** (+18.4%), salaries and pensions of **MVR 13.40 billion** (+10.7%), and subsidies jumping **51.2%** to **MVR 4.59 billion**.
+
+{{chart:mof-ytd-fiscal-2026}}
+
+Meanwhile, capital spending under the Public Sector Investment Programme (PSIP) fell **23%** over the same period—following a **48.9%** cash compression in 2025 that the World Bank warned had generated unpaid expenditure arrears.
+
+For 2027, the Finance Ministry has proposed an **MVR 59.7 billion** total budget (including debt repayments), projecting **MVR 52.6 billion** in expenditure against **MVR 43.2 billion** in revenue and grants—leaving an overall deficit of **MVR 9.4 billion**, or **7.3% of GDP**.
+
+## Capital Market Implications: Fixed-Income Dominance Over Thin Equities
+
+With domestic banks and the central bank already holding roughly **40% of their total assets** in government and state-owned enterprise debt, corporate borrowers and institutional investors have increasingly turned to the Maldives Stock Exchange (MSE) for yield.
+
+{{chart:mse-capital-markets-mix}}
+
+Exchange figures show that cumulative fixed-income trading (**MVR 2.42 billion**) outpaces cumulative equity turnover (**MVR 695.01 million**) by nearly **3.5 to 1**, while private companies have raised more than **MVR 627 million** via the MSE’s Viyana placement platform.
+
+{{chart:market-cap-treemap}}
+
+Even so, equity market capitalization of **MVR 41.44 billion** remains concentrated across just nine listed issuers—dominated by telecommunications and banking blue chips—underscoring the structural gap between the Maldives’ dollar-generating tourism economy and its local-currency capital markets.
+
+## Bottom Line for Markets
+
+> Until fiscal deficits narrow and the MVR 4.59 billion–MVR 5.98 billion subsidy and administrative wage bills are reined in, sovereign borrowing and import demand will continue to absorb official reserves.
+
+The 40% conversion mandate increases formal banking-channel dollar inflows on paper, but without fiscal consolidation, sovereign cash requirements and import demand will keep sustained pressure on both the parallel exchange rate and domestic bank liquidity.`,
+      embeddedCharts: [
+        {
+          chartKey: "fx-reserves-compression-2026",
+          title: "2026 Official Reserve Compression & Import Cover (March – September 2026)",
+          caption: "Sources: Maldives Monetary Authority & Parliamentary Disclosures (Nov. 2026). Reflects April $500M Sukuk and $400M swap settlements.",
+        },
+        {
+          chartKey: "fx-surrender-mandates-2026",
+          title: "Statutory Foreign-Currency Conversion Mandates (Effective Sept. 1, 2026)",
+          caption: "Source: First Amendment to the Foreign Currency Act. Category B establishments may opt for $25 per tourist or 20% of monthly gross FX sales.",
+        },
+        {
+          chartKey: "mof-ytd-fiscal-2026",
+          title: "2026 Year-to-Date Fiscal Trajectory (Jan 1 – Nov 12, 2026)",
+          caption: "Source: Ministry of Finance Weekly Fiscal Developments (Nov. 17, 2026). Bars show MVR billions; line shows YoY % change.",
+        },
+        {
+          chartKey: "mse-capital-markets-mix",
+          title: "Maldives Stock Exchange Cumulative Turnover & Viyana Placements (MVR millions)",
+          caption: "Source: Maldives Stock Exchange. Fixed-income turnover exceeds equity trading by nearly 3.5 to 1.",
+        },
+        {
+          chartKey: "market-cap-treemap",
+          title: "MSE Equity Market Capitalisation Concentration Across Nine Listed Issuers",
+          caption: "Source: Maldives Stock Exchange official market capitalisation snapshot.",
+        },
+      ],
+      tableBlock: {
+        caption: "Key External & Monetary Indicators (2025–2026)",
+        headers: ["Metric", "Latest Verified Figure", "Benchmark / Prior Comparison", "Source"],
+        rows: [
+          [
+            "Official Reference Rate",
+            "MVR 15.42 / USD (Nov. 25, 2026)",
+            "Unofficial parallel rate ~MVR 20.00 / USD",
+            "MMA / Market Reports",
+          ],
+          [
+            "Gross Official Reserves",
+            "$547.8 million (End-Sept. 2026)",
+            "Down from $1.30 billion in March 2026",
+            "MMA / Atoll Times",
+          ],
+          [
+            "Usable Reserves",
+            "$170.0 million (End-Sept. 2026)",
+            "Covers less than 1 month of import needs",
+            "Atoll Times / Parliamentary Disclosures",
+          ],
+          [
+            "2026 External Debt Service",
+            "$1.7 billion total annual obligation",
+            "~$1.0 billion remained after April settlements",
+            "World Bank (June 2026)",
+          ],
+          [
+            "Public & Guaranteed Debt",
+            "129.7% of GDP (End-2025)",
+            "Domestic banks/MMA hold ~40% of assets in SOE/govt debt",
+            "World Bank (June 2026)",
+          ],
+        ],
+      },
+      sourceIds: [
+        "src-fx-act-2026",
+        "src-mof-fiscal-2026",
+        "src-wb-mdu-june-2026",
+        "src-parliament-market-reports",
+        "src-mma-stats",
+        "src-mse-insights",
+      ],
+      readingTimeMinutes: 8,
+      featured: true,
+      editorsPick: true,
+      status: "published",
+      publishedAt: "2026-11-29",
+      updatedAt: "2026-11-29T10:55:00.000Z",
+      isStaticSeed: true,
+    },
+    {
       id: "journal-peg-reserves-tourism-architecture",
       slug: "dollar-peg-reserves-and-tourism-seasonality",
       title: "The Architecture of the Rufiyaa Peg: Foreign Reserves, Import Cover, and Tourism Seasonality",
@@ -463,7 +683,7 @@ During the May–July low season, arrivals moderate while fuel and construction 
       },
       sourceIds: ["src-mma-stats", "src-worldbank-mdv"],
       readingTimeMinutes: 6,
-      featured: true,
+      featured: false,
       editorsPick: true,
       status: "published",
       publishedAt: "2026-11-27",

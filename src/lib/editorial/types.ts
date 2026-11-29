@@ -33,6 +33,10 @@ export const INSIGHT_CONTENT_TYPE_META: Record<
 };
 
 export type EmbeddedChartKey =
+  | "fx-reserves-compression-2026"
+  | "fx-surrender-mandates-2026"
+  | "mof-ytd-fiscal-2026"
+  | "mse-capital-markets-mix"
   | "mma-reserves"
   | "mma-tourism"
   | "mma-tbills"
@@ -54,6 +58,30 @@ export interface EmbeddedChartMeta {
 }
 
 export const EMBEDDED_CHARTS: EmbeddedChartMeta[] = [
+  {
+    key: "fx-reserves-compression-2026",
+    label: "2026 Official Reserve Compression & Import Cover",
+    sourceOrg: "MMA / Parliamentary Disclosures",
+    description: "Gross official reserves, usable liquidity, and months of import cover across March–September 2026 following $900M debt & swap settlements.",
+  },
+  {
+    key: "fx-surrender-mandates-2026",
+    label: "Foreign Currency Act Mandatory Conversion Tiers (Sept. 2026)",
+    sourceOrg: "First Amendment to the Foreign Currency Act / MMA",
+    description: "Statutory monthly gross foreign-currency conversion rates across Category A resorts, Category B establishments, and large FX earners.",
+  },
+  {
+    key: "mof-ytd-fiscal-2026",
+    label: "2026 YTD Fiscal Trajectory (Jan 1 – Nov 12, 2026)",
+    sourceOrg: "Ministry of Finance Weekly Fiscal Developments",
+    description: "Cumulative revenue, recurrent expenditure, administrative operations, wages, and subsidies (MVR billions) paired with YoY % growth.",
+  },
+  {
+    key: "mse-capital-markets-mix",
+    label: "MSE Fixed-Income vs. Equity Turnover & Viyana Placements",
+    sourceOrg: "Maldives Stock Exchange",
+    description: "Cumulative fixed-income trading (MVR 2.42B) vs. equity turnover (MVR 695.01M) and Viyana private placements (MVR 627M+).",
+  },
   {
     key: "mma-reserves",
     label: "MMA Gross vs. Usable Foreign Reserves",
