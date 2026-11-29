@@ -10,6 +10,7 @@ import { EmptyState } from "@/components/ui/empty-state";
 import { EmbeddedMaldexChart } from "@/components/editorial/embedded-chart";
 import { EditorialRichBody } from "@/components/editorial/rich-content";
 import { getInsightHref, useEditorial } from "@/components/providers/editorial-provider";
+import { SEED_INSIGHTS } from "@/lib/editorial/seed";
 import { INSIGHT_CONTENT_TYPE_META } from "@/lib/editorial/types";
 import { formatDate } from "@/lib/format";
 import { cn } from "@/lib/cn";
@@ -17,10 +18,12 @@ import { cn } from "@/lib/cn";
 export function InsightDetailView({ slug }: { slug: string }) {
   const { state, publicInsights, getCategoryById, getTagById, getAuthorById, getSourceById } = useEditorial();
 
-  const insight = useMemo(
-    () => state.insights.find((item) => item.slug === slug) ?? null,
-    [state.insights, slug],
-  );
+  const insight = useMemo(() => {
+    const bySlug = state.insights.find((item) => item.slug === slug);
+    if (bySlug) return bySlug;
+    const seedMatch = SEED_INSIGHTS.find((s) => s.slug === slug);
+    return seedMatch ? state.insights.find((item) => item.id === seedMatch.id) ?? null : null;
+  }, [state.insights, slug]);
 
   const related = useMemo(() => {
     if (!insight) return [];

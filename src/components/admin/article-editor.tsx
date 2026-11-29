@@ -21,7 +21,26 @@ import { cn } from "@/lib/cn";
 function readImageFileAsDataUrl(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
-    reader.onload = () => resolve(String(reader.result ?? ""));
+    reader.onload = () => {
+      const rawUrl = String(reader.result ?? "");
+      const img = new Image();
+      img.onload = () => {
+        const maxW = 1400;
+        const scale = img.width > maxW ? maxW / img.width : 1;
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext("2d");
+        if (!ctx) {
+          resolve(rawUrl);
+          return;
+        }
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL("image/jpeg", 0.82));
+      };
+      img.onerror = () => resolve(rawUrl);
+      img.src = rawUrl;
+    };
     reader.onerror = () => reject(new Error("Could not read image file."));
     reader.readAsDataURL(file);
   });
@@ -191,7 +210,7 @@ export function ArticleEditor({
             <X className="h-3.5 w-3.5" /> Cancel
           </Button>
           <Button size="sm" variant="outline" onClick={() => submitWithStatus("draft")}>
-            Save Draft
+            {initial?.status === "published" ? "Move to Drafts" : "Save Draft"}
           </Button>
           {status === "scheduled" || scheduledFor ? (
             <Button size="sm" variant="subtle" onClick={() => submitWithStatus("scheduled")}>
@@ -199,7 +218,7 @@ export function ArticleEditor({
             </Button>
           ) : null}
           <Button size="sm" variant="primary" onClick={() => submitWithStatus("published")}>
-            <Check className="h-3.5 w-3.5" /> Publish Article
+            <Check className="h-3.5 w-3.5" /> {initial?.status === "published" ? "Save Changes" : "Publish Article"}
           </Button>
         </div>
       </div>

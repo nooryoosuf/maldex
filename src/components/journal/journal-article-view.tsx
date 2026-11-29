@@ -8,15 +8,18 @@ import { Badge } from "@/components/ui/badge";
 import { EmptyState } from "@/components/ui/empty-state";
 import { EditorialRichBody, extractHeadings } from "@/components/editorial/rich-content";
 import { getArticleHref, useEditorial } from "@/components/providers/editorial-provider";
+import { SEED_ARTICLES } from "@/lib/editorial/seed";
 import { formatDate } from "@/lib/format";
 
 export function JournalArticleView({ slug }: { slug: string }) {
   const { state, publicArticles, getCategoryById, getTagById, getAuthorById, getSourceById } = useEditorial();
 
-  const article = useMemo(
-    () => state.articles.find((item) => item.slug === slug) ?? null,
-    [state.articles, slug],
-  );
+  const article = useMemo(() => {
+    const bySlug = state.articles.find((item) => item.slug === slug);
+    if (bySlug) return bySlug;
+    const seedMatch = SEED_ARTICLES.find((s) => s.slug === slug);
+    return seedMatch ? state.articles.find((item) => item.id === seedMatch.id) ?? null : null;
+  }, [state.articles, slug]);
 
   const headings = useMemo(() => (article ? extractHeadings(article.body) : []), [article]);
 

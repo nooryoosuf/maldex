@@ -428,12 +428,28 @@ export function AdminStudio() {
                   >
                     View <ExternalLink className="h-3 w-3" />
                   </Link>
+                  {ins.status !== "published" ? (
+                    <Button
+                      size="sm"
+                      variant="accent"
+                      onClick={() => {
+                        saveInsight({ ...ins, status: "published" });
+                        setNoticeMessage(`Published insight "${ins.title}".`);
+                      }}
+                    >
+                      Publish
+                    </Button>
+                  ) : null}
                   <Button size="sm" variant="outline" onClick={() => setEditingInsight(ins)}>
                     Edit
                   </Button>
                   <button
                     type="button"
-                    onClick={() => deleteInsight(ins.id)}
+                    onClick={() => {
+                      if (window.confirm(`Delete insight "${ins.title}"?`)) {
+                        deleteInsight(ins.id);
+                      }
+                    }}
                     aria-label={`Delete ${ins.title}`}
                     className="inline-flex h-8 w-8 items-center justify-center rounded-md text-muted hover:bg-surface-2 hover:text-negative"
                   >
@@ -493,12 +509,28 @@ export function AdminStudio() {
                   >
                     Read <ExternalLink className="h-3 w-3" />
                   </Link>
+                  {art.status !== "published" ? (
+                    <Button
+                      size="sm"
+                      variant="accent"
+                      onClick={() => {
+                        saveArticle({ ...art, status: "published" });
+                        setNoticeMessage(`Published article "${art.title}".`);
+                      }}
+                    >
+                      Publish
+                    </Button>
+                  ) : null}
                   <Button size="sm" variant="outline" onClick={() => setEditingArticle(art)}>
                     Edit
                   </Button>
                   <button
                     type="button"
-                    onClick={() => deleteArticle(art.id)}
+                    onClick={() => {
+                      if (window.confirm(`Delete article "${art.title}"?`)) {
+                        deleteArticle(art.id);
+                      }
+                    }}
                     aria-label={`Delete ${art.title}`}
                     className="inline-flex h-8 w-8 items-center justify-center rounded-md text-muted hover:bg-surface-2 hover:text-negative"
                   >

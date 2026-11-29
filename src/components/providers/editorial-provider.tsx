@@ -18,6 +18,9 @@ import type {
 } from "@/lib/editorial/types";
 
 const STORAGE_KEY = "maldex.editorial.cms.v1";
+const RECOVERY_KEY = "maldex.editorial.recovery.nov29.v1";
+const TARGET_NOV29_ARTICLE_ID = "journal-40-pct-tourism-dollar-rule-reserves";
+const TARGET_NOV29_INSIGHT_ID = "insight-40-percent-fx-rule-reserves-548m";
 
 export function slugifyText(input: string): string {
   return input
@@ -106,9 +109,59 @@ export function EditorialProvider({ children }: { children: React.ReactNode }) {
       const raw = window.localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw) as Partial<EditorialStoreState>;
+        let mergedArticles = mergeById(SEED_EDITORIAL_STATE.articles, parsed.articles);
+        let mergedInsights = mergeById(SEED_EDITORIAL_STATE.insights, parsed.insights);
+
+        // One-time recovery: ensure the Nov 29 article & insight are present and published
+        // while preserving any text/image edits the user made in the studio.
+        const alreadyRecovered = window.localStorage.getItem(RECOVERY_KEY);
+        if (!alreadyRecovered) {
+          const seedNov29Article = SEED_EDITORIAL_STATE.articles.find(
+            (a) => a.id === TARGET_NOV29_ARTICLE_ID,
+          );
+          const existingIdx = mergedArticles.findIndex((a) => a.id === TARGET_NOV29_ARTICLE_ID);
+          if (existingIdx >= 0) {
+            mergedArticles = mergedArticles.map((a, idx) =>
+              idx === existingIdx
+                ? { ...a, status: "published" as const, featured: true }
+                : { ...a, featured: false },
+            );
+          } else if (seedNov29Article) {
+            mergedArticles = [
+              { ...seedNov29Article, status: "published" as const, featured: true },
+              ...mergedArticles.map((a) => ({ ...a, featured: false })),
+            ];
+          }
+
+          const seedNov29Insight = SEED_EDITORIAL_STATE.insights.find(
+            (i) => i.id === TARGET_NOV29_INSIGHT_ID,
+          );
+          const existingInsIdx = mergedInsights.findIndex((i) => i.id === TARGET_NOV29_INSIGHT_ID);
+          if (existingInsIdx >= 0) {
+            mergedInsights = mergedInsights.map((i, idx) =>
+              idx === existingInsIdx ? { ...i, status: "published" as const } : i,
+            );
+          } else if (seedNov29Insight) {
+            mergedInsights = [seedNov29Insight, ...mergedInsights];
+          }
+
+          const recoveredState: EditorialStoreState = {
+            insights: mergedInsights,
+            articles: mergedArticles,
+            categories: mergeById(SEED_EDITORIAL_STATE.categories, parsed.categories),
+            tags: mergeById(SEED_EDITORIAL_STATE.tags, parsed.tags),
+            authors: mergeById(SEED_EDITORIAL_STATE.authors, parsed.authors),
+            sources: mergeById(SEED_EDITORIAL_STATE.sources, parsed.sources),
+          };
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(recoveredState));
+          window.localStorage.setItem(RECOVERY_KEY, "done");
+          setState(recoveredState);
+          return;
+        }
+
         setState({
-          insights: mergeById(SEED_EDITORIAL_STATE.insights, parsed.insights),
-          articles: mergeById(SEED_EDITORIAL_STATE.articles, parsed.articles),
+          insights: mergedInsights,
+          articles: mergedArticles,
           categories: mergeById(SEED_EDITORIAL_STATE.categories, parsed.categories),
           tags: mergeById(SEED_EDITORIAL_STATE.tags, parsed.tags),
           authors: mergeById(SEED_EDITORIAL_STATE.authors, parsed.authors),
