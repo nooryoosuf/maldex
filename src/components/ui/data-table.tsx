@@ -10,6 +10,7 @@ import {
   ChevronRight,
   Download,
   ExternalLink,
+  FileJson,
   Inbox,
   Rows3,
   Rows4,
@@ -22,7 +23,7 @@ import { Sparkline } from "@/components/ui/sparkline";
 import { Trend } from "@/components/ui/trend";
 import { Button } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
-import { downloadCsv, formatDate, formatMvr, formatNumber, formatPercent, toCsv } from "@/lib/format";
+import { downloadCsv, downloadJson, formatDate, formatMvr, formatNumber, formatPercent, toCsv } from "@/lib/format";
 import { cn } from "@/lib/cn";
 
 export type DataTableColumnType =
@@ -265,8 +266,7 @@ export function DataTable({
     setPage(1);
   };
 
-  const exportCsv = () => {
-    if (!csvFilename) return;
+  const buildExportRows = () => {
     const exportColumns = columns
       .filter((column) => column.type !== "sparkline")
       .map((column) => ({
@@ -281,7 +281,24 @@ export function DataTable({
         }),
       ),
     );
+    return { exportColumns, rows };
+  };
+
+  const exportCsv = () => {
+    if (!csvFilename) return;
+    const { exportColumns, rows } = buildExportRows();
     downloadCsv(csvFilename, toCsv(exportColumns, rows));
+  };
+
+  const exportJson = () => {
+    if (!csvFilename) return;
+    const { rows } = buildExportRows();
+    downloadJson(csvFilename.replace(/\.csv$/i, ".json"), {
+      caption: caption ?? csvFilename,
+      exportedAt: new Date().toISOString(),
+      rowCount: rows.length,
+      rows,
+    });
   };
 
   const alignClass = (align?: "left" | "right") => (align === "right" ? "text-right" : "text-left");
@@ -356,9 +373,14 @@ export function DataTable({
               {isDense ? <Rows3 className="h-3.5 w-3.5" /> : <Rows4 className="h-3.5 w-3.5" />}
             </button>
             {csvFilename ? (
-              <Button size="sm" variant="outline" onClick={exportCsv} title="Download filtered rows as CSV" className="h-7 px-2">
-                <Download className="h-3 w-3" /> CSV
-              </Button>
+              <>
+                <Button size="sm" variant="outline" onClick={exportCsv} title="Download filtered rows as CSV" className="h-7 px-2">
+                  <Download className="h-3 w-3" /> CSV
+                </Button>
+                <Button size="sm" variant="outline" onClick={exportJson} title="Download filtered rows as JSON" className="h-7 px-2">
+                  <FileJson className="h-3 w-3" /> JSON
+                </Button>
+              </>
             ) : null}
           </div>
         </div>

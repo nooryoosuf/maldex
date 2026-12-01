@@ -27,7 +27,7 @@ export function DataStatusBar() {
         <span className="hidden h-3 w-px bg-line-strong lg:block" />
         <span className="hidden truncate lg:block">Economy & MMA: {economy.fresh} current series</span>
         <span className="ml-auto hidden shrink-0 items-center gap-2 sm:flex">
-          <span className="text-accent">MSE · MMA · CMDA Verified</span>
+          <span className="text-accent">MSE · MMA · MPAO · CMDA Verified</span>
           <Link href="/sources" className="inline-flex items-center gap-0.5 text-muted transition-colors hover:text-ink">
             Sources <ArrowUpRight className="h-2.5 w-2.5" />
           </Link>

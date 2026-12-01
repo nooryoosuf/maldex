@@ -17,6 +17,12 @@ import {
   MMA_TREASURY_BILLS,
   MMA_USABLE_RESERVES,
 } from "@/lib/data/mma";
+import { MPAO_AUM_SERIES, MPAO_PORTFOLIO_ALLOCATION } from "@/lib/data/mpao";
+import {
+  SOE_OVERSIGHT_ROWS,
+  SOVEREIGN_BANK_NEXUS,
+  getEquityMicrostructureRows,
+} from "@/lib/data/institutional-layers";
 import { getSource } from "@/lib/data/sources";
 import type { Dataset } from "@/lib/types";
 
@@ -25,6 +31,7 @@ const worldBankSource = getSource("worldbank");
 const cmdaSource = getSource("cmda-disclosures");
 const mseListedSource = getSource("mse-listed");
 const mmaSource = getSource("mma-statistics");
+const mpaoSource = getSource("mpao-statistics");
 
 function shiftDaysIso(isoDate: string, days: number): string {
   const d = new Date(`${isoDate.slice(0, 10)}T00:00:00Z`);
@@ -156,6 +163,48 @@ const tourismRows = MMA_MONTHLY_TOURISM.map((row) => ({
   occupancy: row.occupancyRate,
 }));
 
+const mpaoAumRows = MPAO_AUM_SERIES.map((row) => ({
+  period: row.period,
+  aumBillions: row.aumBillions,
+  contributors: row.activeContributors,
+}));
+
+const mpaoAllocationRows = MPAO_PORTFOLIO_ALLOCATION.map((row) => ({
+  assetClass: row.assetClass,
+  tier: row.portfolioTier,
+  sharePct: row.sharePct,
+  estimatedMvrBillions: row.estimatedMvrBillions,
+}));
+
+const microstructureRows = getEquityMicrostructureRows().map((row) => ({
+  code: row.code,
+  company: row.company,
+  weightPct: Number(row.weightPct.toFixed(2)),
+  lastPrice: row.lastPrice,
+  bestBid: row.bestBid,
+  bestAsk: row.bestAsk,
+  spreadPct: row.spreadPct !== null ? Number(row.spreadPct.toFixed(2)) : null,
+  velocityPct: Number(row.velocityPct.toFixed(3)),
+  regime: row.liquidityRegime,
+}));
+
+const nexusRows = SOVEREIGN_BANK_NEXUS.series.map((row) => ({
+  period: row.period,
+  bankSovereignPct: row.bankSovereignSharePct,
+  mpaoSovereignPct: row.mpaoSovereignSharePct,
+  privateCreditGrowthPct: row.privateCreditGrowthPct,
+  domesticDebtBillions: row.domesticDebtBillions,
+}));
+
+const soeRows = SOE_OVERSIGHT_ROWS.map((row) => ({
+  code: row.code,
+  name: row.name,
+  stateSharePct: row.stateSharePct,
+  status: row.status,
+  headlineMetric: row.headlineMetric,
+  fiscalLink: row.fiscalLink,
+}));
+
 export const DATASETS: Dataset[] = [
   {
     id: "masix-index",
@@ -248,6 +297,67 @@ export const DATASETS: Dataset[] = [
     chart: { x: "code", y: "marketCap", kind: "bar" },
   },
   {
+    id: "mse-orderbook-microstructure",
+    name: "MSE Order Book Spreads & Velocity",
+    description:
+      "Calculated Best Bid, Best Ask, mid-point Bid-Ask Spread %, market-cap weight, and trailing 1Y turnover velocity across all 9 MSE listed equities.",
+    category: "Market",
+    sourceId: "mse-market",
+    verification: "calculated",
+    updatedAt: marketSource.retrievedAt,
+    rows: microstructureRows,
+    columns: [
+      { key: "code", label: "Ticker", type: "mono" },
+      { key: "company", label: "Issuer", type: "text" },
+      { key: "weightPct", label: "Cap Weight (%)", type: "percent", align: "right" },
+      { key: "lastPrice", label: "Last Price (MVR)", type: "currency", align: "right" },
+      { key: "bestBid", label: "Best Bid (MVR)", type: "currency", align: "right" },
+      { key: "bestAsk", label: "Best Ask (MVR)", type: "currency", align: "right" },
+      { key: "spreadPct", label: "Bid-Ask Spread (%)", type: "percent", align: "right" },
+      { key: "velocityPct", label: "1Y Velocity (%)", type: "percent", align: "right" },
+      { key: "regime", label: "Liquidity Regime", type: "text" },
+    ],
+    chart: { x: "code", y: "spreadPct", kind: "bar" },
+  },
+  {
+    id: "sovereign-bank-nexus",
+    name: "Sovereign-Bank & Pension Nexus",
+    description:
+      "Commercial bank (~40%) and MPAO pension fund (82.4%) sovereign debt allocation contrasted with private-sector credit growth and domestic debt stock.",
+    category: "Fiscal & SOEs",
+    sourceId: "imf-adb-dsa",
+    verification: "official-reported",
+    updatedAt: "2026-12-01T08:00:00.000Z",
+    rows: nexusRows,
+    columns: [
+      { key: "period", label: "Period", type: "text" },
+      { key: "bankSovereignPct", label: "Bank Sovereign Share (%)", type: "percent", align: "right" },
+      { key: "mpaoSovereignPct", label: "MPAO Sovereign Share (%)", type: "percent", align: "right" },
+      { key: "privateCreditGrowthPct", label: "Private Credit YoY (%)", type: "percent", align: "right" },
+      { key: "domesticDebtBillions", label: "Domestic Debt (MVR bn)", type: "number", align: "right" },
+    ],
+    chart: { x: "period", y: "bankSovereignPct", kind: "bar" },
+  },
+  {
+    id: "pcb-soe-oversight",
+    name: "PCB State-Owned Enterprise (SOE) Matrix",
+    description:
+      "State ownership shares, verified operational/audit metrics, and fiscal subsidy or SDF loan deferral links across major Maldivian SOEs.",
+    category: "Fiscal & SOEs",
+    sourceId: "ago-audits",
+    verification: "official-reported",
+    updatedAt: "2026-12-01T08:00:00.000Z",
+    rows: soeRows,
+    columns: [
+      { key: "code", label: "SOE", type: "mono" },
+      { key: "name", label: "Enterprise", type: "text" },
+      { key: "stateSharePct", label: "State Share (%)", type: "percent", align: "right" },
+      { key: "status", label: "Oversight Status", type: "text" },
+      { key: "headlineMetric", label: "Verified Metric", type: "text" },
+      { key: "fiscalLink", label: "Fiscal / Debt Link", type: "text" },
+    ],
+  },
+  {
     id: "mma-reserves",
     name: "MMA Official Foreign Reserves",
     description:
@@ -333,6 +443,41 @@ export const DATASETS: Dataset[] = [
       { key: "occupancy", label: "Occupancy (%)", type: "percent", align: "right" },
     ],
     chart: { x: "period", y: "arrivals", kind: "bar" },
+  },
+  {
+    id: "mpao-mrps-aum",
+    name: "MPAO Pension Fund AUM & Contributors",
+    description:
+      "Maldives Retirement Pension Scheme (MRPS) assets under management (MVR billions) and active enrolled participants reported by the Maldives Pension Administration Office.",
+    category: "Pension",
+    sourceId: "mpao-statistics",
+    verification: "official-reported",
+    updatedAt: mpaoSource.retrievedAt,
+    rows: mpaoAumRows,
+    columns: [
+      { key: "period", label: "Period", type: "text" },
+      { key: "aumBillions", label: "MRPS AUM (MVR bn)", type: "number", align: "right" },
+      { key: "contributors", label: "Active Contributors", type: "number", align: "right" },
+    ],
+    chart: { x: "period", y: "aumBillions", kind: "bar" },
+  },
+  {
+    id: "mpao-asset-allocation",
+    name: "MPAO Pension Portfolio Asset Allocation",
+    description:
+      "Strategic and portfolio asset composition of the Maldives Retirement Pension Scheme across sovereign T-bills & bonds, MSE listed equities, corporate bonds/Sukuk, and liquidity reserves.",
+    category: "Pension",
+    sourceId: "mpao-statistics",
+    verification: "official-reported",
+    updatedAt: mpaoSource.retrievedAt,
+    rows: mpaoAllocationRows,
+    columns: [
+      { key: "assetClass", label: "Asset Class", type: "text" },
+      { key: "tier", label: "Portfolio Tier", type: "text" },
+      { key: "sharePct", label: "Allocation (%)", type: "percent", align: "right" },
+      { key: "estimatedMvrBillions", label: "Estimated Value (MVR bn)", type: "number", align: "right" },
+    ],
+    chart: { x: "assetClass", y: "sharePct", kind: "bar" },
   },
   {
     id: "disclosures",

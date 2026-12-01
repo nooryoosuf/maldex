@@ -428,6 +428,75 @@ export function MseLogo({ size = "md", className, ...props }: CompanyLogoProps) 
   );
 }
 
+/**
+ * Maldives Pension Administration Office (MPAO)
+ * Institutional teal-slate emblem with interlocking retirement safeguard arcs & rising horizon
+ */
+export function MpaoLogo({ size = "md", className, ...props }: CompanyLogoProps) {
+  const dim = SIZE_MAP[size];
+  return (
+    <svg
+      width={dim}
+      height={dim}
+      viewBox="0 0 48 48"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-label="Maldives Pension Administration Office"
+      {...props}
+    >
+      <rect width="48" height="48" rx="10" fill="#134E4A" />
+      {/* Protective intergenerational pension arch */}
+      <path
+        d="M13 29C13 21.8203 18.8203 16 26 16C30.4 16 34.3 18.2 36.6 21.6"
+        stroke="#5EEAD4"
+        strokeWidth="2.8"
+        strokeLinecap="round"
+      />
+      <path
+        d="M17 31C17 25.4772 21.4772 21 27 21C30.2 21 33 22.5 34.8 24.9"
+        stroke="white"
+        strokeWidth="2.4"
+        strokeLinecap="round"
+      />
+      {/* Compounding pillar & golden retirement sun */}
+      <circle cx="25" cy="29" r="3.4" fill="#FBBF24" />
+      <path d="M13 34H35" stroke="white" strokeOpacity="0.45" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+/**
+ * Housing Development Finance Corporation PLC (HDFC)
+ * Architectural home-finance gable & equity frame
+ */
+export function HdfcLogo({ size = "md", className, ...props }: CompanyLogoProps) {
+  const dim = SIZE_MAP[size];
+  return (
+    <svg
+      width={dim}
+      height={dim}
+      viewBox="0 0 48 48"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-label="Housing Development Finance Corporation"
+      {...props}
+    >
+      <rect width="48" height="48" rx="10" fill="#991B1B" />
+      <rect x="13" y="13" width="22" height="22" rx="3" stroke="white" strokeWidth="2.4" />
+      <path
+        d="M17 24L24 17.5L31 24"
+        stroke="#FCD34D"
+        strokeWidth="2.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path d="M20 24V31H28V24" stroke="white" strokeWidth="2.2" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 export const COMPANY_LOGOS: Record<string, React.FC<CompanyLogoProps>> = {
   BML: BmlLogo,
   DHR: DhiraaguLogo,
@@ -441,4 +510,6 @@ export const COMPANY_LOGOS: Record<string, React.FC<CompanyLogoProps>> = {
   MMA: MmaLogo,
   CMDA: CmdaLogo,
   MSE: MseLogo,
+  MPAO: MpaoLogo,
+  HDFC: HdfcLogo,
 };

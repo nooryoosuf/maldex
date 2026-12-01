@@ -42,7 +42,7 @@ export default function DataExplorerPage() {
           <Stat label="Datasets" value={DATA_EXPLORER_STATS.datasets} sub="Connected datasets" badge={<Database className="h-3 w-3 text-faint" />} />
           <Stat label="Rows" value={formatNumber(DATA_EXPLORER_STATS.rows)} sub="Across all datasets" />
           <Stat label="Sources" value={DATA_EXPLORER_STATS.sources} sub="Official regulatory feeds" />
-          <Stat label="Export" value="CSV" sub="Filtered rows, UTF-8" />
+          <Stat label="Export" value="CSV & JSON" sub="Filtered rows, UTF-8" />
         </StatGrid>
       </div>
 

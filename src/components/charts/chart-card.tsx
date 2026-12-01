@@ -1,11 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { BarChart3, Download, Maximize2, Table2 } from "lucide-react";
+import { BarChart3, Download, FileJson, Maximize2, Table2 } from "lucide-react";
 import { Modal } from "@/components/ui/modal";
 import { WhatDoesThisMean } from "@/components/ui/disclosure-panel";
 import { formatChartValue, type ChartFormat } from "@/components/charts/chart-tooltip";
-import { downloadCsv, toCsv } from "@/lib/format";
+import { downloadCsv, downloadJson, toCsv } from "@/lib/format";
 import { cn } from "@/lib/cn";
 
 export interface ChartTableColumn {
@@ -63,6 +63,15 @@ export function ChartCard({
         tableData,
       ),
     );
+  };
+
+  const handleDownloadJson = () => {
+    if (!csvFilename || !tableData) return;
+    downloadJson(csvFilename.replace(/\.csv$/i, ".json"), {
+      title,
+      exportedAt: new Date().toISOString(),
+      rows: tableData,
+    });
   };
 
   return (
@@ -126,15 +135,26 @@ export function ChartCard({
                 </div>
               ) : null}
               {canDownload ? (
-                <button
-                  type="button"
-                  onClick={handleDownload}
-                  aria-label="Download chart data as CSV"
-                  title="Download CSV"
-                  className="inline-flex h-7 w-7 items-center justify-center rounded-md border border-line bg-surface text-muted transition-colors hover:border-line-strong hover:text-ink"
-                >
-                  <Download className="h-3.5 w-3.5" />
-                </button>
+                <>
+                  <button
+                    type="button"
+                    onClick={handleDownload}
+                    aria-label="Download chart data as CSV"
+                    title="Export CSV"
+                    className="inline-flex h-7 items-center gap-1 rounded-md border border-line bg-surface px-2 font-mono text-[9.5px] font-medium text-muted transition-colors hover:border-line-strong hover:text-ink"
+                  >
+                    <Download className="h-3 w-3" /> CSV
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleDownloadJson}
+                    aria-label="Download chart data as JSON"
+                    title="Export JSON"
+                    className="inline-flex h-7 items-center gap-1 rounded-md border border-line bg-surface px-2 font-mono text-[9.5px] font-medium text-muted transition-colors hover:border-line-strong hover:text-ink"
+                  >
+                    <FileJson className="h-3 w-3" /> JSON
+                  </button>
+                </>
               ) : null}
               {expandable ? (
                 <button

@@ -130,9 +130,36 @@ export const SEED_TAGS: EditorialTag[] = [
   { id: "tag-credit", name: "Domestic Credit", slug: "domestic-credit" },
   { id: "tag-disclosures", name: "CMDA Filings", slug: "cmda-filings" },
   { id: "tag-fx-act", name: "Foreign Currency Act", slug: "foreign-currency-act" },
+  { id: "tag-pension", name: "MRPS Pension Fund", slug: "mrps-pension-fund" },
+  { id: "tag-housing", name: "Housing Finance", slug: "housing-finance" },
+  { id: "tag-ipo", name: "IPO & M&A", slug: "ipo-and-ma" },
 ];
 
 export const SEED_SOURCES: EditorialSource[] = [
+  {
+    id: "src-bml-hdfc-disclosure-2026",
+    title: "Board Approval Announcement: Acquisition of HDFC Shares & Planned 2027 MSE IPO (Nov. 30, 2026)",
+    organisation: "Bank of Maldives PLC / Maldives Stock Exchange",
+    url: "https://www.bankofmaldives.com.mv/",
+    datasetSourceId: "cmda-disclosures",
+    note: "BML board approval to acquire the Government of Maldives (49%) and foreign institutional (51%: IFC, ADB, HDFC Bank Ltd. India) stakes in HDFC ahead of a planned 2027 MSE public float.",
+  },
+  {
+    id: "src-hdfc-financials-2026",
+    title: "HDFC PLC Audited FY2025 & Unaudited Q2 2026 Financial Statements",
+    organisation: "Housing Development Finance Corporation PLC / CMDA InformInvestor",
+    url: "https://www.hdfc.com.mv/",
+    datasetSourceId: "cmda-disclosures",
+    note: "Total assets (MVR 2.13B in Q2 2026), net loan portfolio (MVR 1.63B), FY2025 net profit (MVR 98.2M; EPS MVR 6.16), Q2 2026 net profit (MVR 26.14M, +26.8% QoQ), and share capital (MVR 159.38M).",
+  },
+  {
+    id: "src-mpao-mrps",
+    title: "Maldives Retirement Pension Scheme (MRPS) Fund & SAA Disclosures",
+    organisation: "Maldives Pension Administration Office",
+    url: "https://pension.gov.mv/",
+    datasetSourceId: "mpao-statistics",
+    note: "MRPS total AUM surpassing MVR 30.3 billion across 204,549 enrolled contributors, 14% mandatory contribution rate, and Strategic Asset Allocation across T-bills, bonds, and MSE equities.",
+  },
   {
     id: "src-mma-stats",
     title: "MMA Monthly Statistics & Statistical Database",
@@ -241,6 +268,39 @@ function buildVerifiedSeedContent(): { insights: Insight[]; articles: JournalArt
 
   const insights: Insight[] = [
     {
+      id: "insight-mpao-30b-pension-milestone",
+      slug: "mpao-mrps-pension-fund-surpasses-30-billion-mvr",
+      title: "Maldives Retirement Pension Fund surpasses MVR 30.3B across 204,549 contributors",
+      shortDescription:
+        "Compounding 14% mandatory payroll contributions have made the Maldives Pension Administration Office (MPAO) the single largest domestic institutional buyer of sovereign T-bills, corporate debt, and MSE equities.",
+      contentType: "spotlight",
+      mainObservation:
+        "MRPS assets under management reached MVR 30.3 billion in Q3 2026—up from MVR 19.6 billion in 2022—with over four-fifths anchored in Government T-bills and Treasury bonds and a 5-year strategic target of MVR 60 billion.",
+      keyStats: [
+        { label: "MRPS Total AUM", value: "MVR 30.3B", delta: "Up from MVR 19.6B in 2022", positive: true },
+        { label: "Active Contributors", value: "204,549", context: "Ages 16–65 · Public & private" },
+        { label: "Statutory Rate", value: "14.0%", context: "7% employee + 7% employer" },
+        { label: "Sovereign Debt Share", value: "82.4%", context: "T-bills & Treasury bonds" },
+      ],
+      chartKey: "mpao-mrps-growth",
+      chartAnnotation:
+        "MRPS fund assets nearly doubled between 2020 (MVR 15.4B) and Q3 2026 (MVR 30.3B), creating the primary domestic institutional pool for sovereign bonds and future MSE IPOs.",
+      historicalComparison:
+        "Under MPAO’s Strategic Asset Allocation, at least 60% of the MRPS Investment Fund (and 86% of Conservative funds) must remain in Core Fixed Income, while up to 40% can target domestic equities, corporate bonds, and Sukuk.",
+      whyItMatters:
+        "Because cross-border capital conversion is constrained by tight USD reserves, expanding domestic issuers—such as Bank of Maldives’ planned 2027 IPO of HDFC on the Maldives Stock Exchange—rely heavily on MPAO’s growing local-currency balance sheet as an institutional anchor.",
+      body: `Established under the Maldives Pension Act (8/2009), the Maldives Pension Administration Office (MPAO) administers both the non-contributory MVR 5,000 Old-Age Basic Pension (65+) and the funded defined-contribution Maldives Retirement Pension Scheme (MRPS).\n\nBeyond sovereign debt financing—including the MVR 2.4 billion T-bill-to-bond conversion executed in 2026—MRPS directly connects to the housing market through Retirement Savings Account (RSA) collateralization, allowing members to pledge regulated pension balances toward down payments on licensed home mortgages at HDFC, BML, and MIB.`,
+      categoryId: "cat-banking-finance",
+      tagIds: ["tag-pension", "tag-tbills", "tag-bonds", "tag-housing"],
+      authorId: "author-capital-markets",
+      sourceIds: ["src-mpao-mrps", "src-mma-stats", "src-mse-listed"],
+      featured: true,
+      status: "published",
+      publishedAt: "2026-12-01",
+      updatedAt: "2026-12-01T10:15:00.000Z",
+      isStaticSeed: true,
+    },
+    {
       id: "insight-40-percent-fx-rule-reserves-548m",
       slug: "maldives-40-percent-tourism-fx-rule-and-548m-reserves",
       title: "40% resort dollar-conversion rule faces acid test as gross reserves dip to US$ 547.8M",
@@ -267,7 +327,7 @@ function buildVerifiedSeedContent(): { insights: Insight[]; articles: JournalArt
       tagIds: ["tag-fx-act", "tag-reserves", "tag-mvr-peg", "tag-fiscal"],
       authorId: "author-monetary-unit",
       sourceIds: ["src-fx-act-2026", "src-mof-fiscal-2026", "src-wb-mdu-june-2026", "src-parliament-market-reports"],
-      featured: true,
+      featured: false,
       status: "published",
       publishedAt: "2026-11-29",
       updatedAt: "2026-11-29T10:55:00.000Z",
@@ -464,6 +524,173 @@ function buildVerifiedSeedContent(): { insights: Insight[]; articles: JournalArt
 
   const articles: JournalArticle[] = [
     {
+      id: "journal-bml-hdfc-acquisition-2027-ipo",
+      slug: "bml-acquisition-and-planned-2027-ipo-of-hdfc-analysis",
+      title: "Consolidating Credit, Monetizing State Assets: A Critical Analysis of Bank of Maldives’ Acquisition and Planned 2027 IPO of HDFC",
+      subtitle:
+        "Behind Bank of Maldives’ buyout of the state and multilateral stakes in the country’s sole specialized mortgage lender lies a sovereign fiscal cash-raising mechanism, a foreign exit vehicle, and a funding-spread play ahead of a 2027 Maldives Stock Exchange float.",
+      authorId: "author-capital-markets",
+      categoryId: "cat-banking-finance",
+      tagIds: ["tag-ipo", "tag-housing", "tag-credit", "tag-fiscal", "tag-liquidity", "tag-pension", "tag-reserves"],
+      keyFigures: [
+        { label: "HDFC Total Assets (Q2 2026)", value: "MVR 2.13B", context: "MVR 1.63B net mortgage book" },
+        { label: "FY2025 Net Profit", value: "MVR 98.2M", context: "EPS: MVR 6.16 · Q2 +26.8% QoQ" },
+        { label: "Pre-Deal Ownership", value: "49% / 51%", context: "Govt vs. IFC, ADB & HDFC India" },
+        { label: "Planned MSE Float", value: "2027 IPO", context: "Expands equity board to 10 issuers" },
+      ],
+      body: `**MALÉ, Dec. 1 (Financial Sector & Capital Markets Analysis)** — On November 30, 2026, Bank of Maldives (BML) announced that its Board of Directors had approved the acquisition of all shares held by the Government of Maldives and foreign institutional investors in the Housing Development Finance Corporation PLC (HDFC), followed by a planned Initial Public Offering (IPO) on the Maldives Stock Exchange (MSE) in 2027.
+
+While officially framed as a strategic step to expand affordable homeownership under the administration’s "Housing for All" policy and broaden retail share ownership, a rigorous financial and macroeconomic examination reveals deeper structural drivers. The transaction functions simultaneously as a sovereign fiscal liquidity mechanism, a balance-sheet consolidation play, and an exit vehicle for multilateral development lenders—carrying substantial implications for mortgage competition, bank capital concentration, and domestic capital market liquidity.
+
+## 1. Anatomy of the Transaction and Target Fundamentals
+
+Established in 2004 and privatized in 2008, HDFC is the Maldives’ sole specialized mortgage financing institution. Prior to BML's board approval, ownership was split between the Government of Maldives (**49%**) and a consortium of three foreign shareholders (**51%**): the International Finance Corporation (IFC), the Asian Development Bank (ADB), and HDFC Bank Ltd. of India (following its merger with former HDFC Investments Ltd.).
+
+{{table:0}}
+
+{{chart:hdfc-ownership-split}}
+
+## 2. Why Now? Four Underlying Economic & Strategic Drivers
+
+Evaluating the timing of this buyout—coming just weeks after Parliament reviewed a **MVR 59.7 billion** 2027 state budget and amidst acute sovereign reserve compression—points to four distinct motivations:
+
+### A. Sovereign Fiscal Cash-Raising Without Direct Market Borrowing
+The Maldivian state faces a projected **MVR 9.4 billion** fiscal deficit in 2027 and relies on domestic sources for **MVR 15.6 billion** of its financing gap. Because BML itself is **62.2%** owned by the Government of Maldives (plus **4.1%** via state-owned enterprises), transferring the state's direct 49% stake in HDFC to BML acts as an immediate asset monetization mechanism. The Treasury receives non-tax privatization cash inflows to plug budget deficits while retaining indirect majority control over HDFC through BML.
+
+### B. Foreign Shareholder Exit & Repatriation Pressures
+For nearly two decades, IFC, ADB, and HDFC India anchored HDFC’s corporate governance and international funding lines. However, sovereign credit downgrades, foreign exchange convertibility bottlenecks (where usable reserves dipped to **$170 million** in late 2026), and currency repatriation frictions have diminished the attractiveness of holding illiquid, MVR-denominated equity in a small frontier mortgage lender. BML provides a clean, negotiated institutional exit for all three foreign shareholders simultaneously—though settling the 51% foreign buyout requires deploying scarce USD liquidity.
+
+### C. Ring-Fencing the State’s "Housing for All" Mandate
+BML explicitly linked the acquisition to operationalizing the government’s new "Help-to-Buy" and "Help-to-Build" schemes under the National Home Ownership Program. Historically, commercial banks have been cautious about underwriting low-equity, long-tenor social housing loans due to collateral enforcement risks in the atolls. By acquiring HDFC—which already administers six government social housing funds—BML gains a dedicated subsidiary to warehouse subsidized housing credit without diluting its core commercial banking risk profile.
+
+### D. Capturing Funding Arbitrage (Low-Cost Deposits vs. High-Yield Mortgages)
+HDFC’s primary structural constraint has always been its cost of funds: lacking a retail current/savings account (CASA) deposit base, HDFC relies on expensive corporate bonds, Sukuk, and institutional term borrowings to fund mortgages priced at **10.42% to 12.25%**. BML, by contrast, commands the lowest-cost retail deposit base in the Maldives. Integrating HDFC into BML’s ecosystem allows the group to refinance HDFC’s portfolio with cheap retail liquidity, substantially widening net interest margins ahead of a 2027 valuation mark-up.
+
+{{chart:hdfc-funding-spread}}
+
+## 3. Critical Risk Assessment & Potential Outcomes (2027 and Beyond)
+
+While the acquisition and subsequent 2027 IPO offer compelling financial engineering for BML and the Treasury, they introduce four significant market and regulatory risks:
+
+{{table:1}}
+
+{{chart:mse-capital-markets-mix}}
+
+## The "Buy-Side / Sell-Side" IPO Dynamic in 2027
+
+Investors evaluating the planned 2027 public float should watch the acquisition-to-IPO valuation spread closely:
+
+If BML acquires the government and foreign stakes at a negotiated book-value discount (justified by FX exit liquidity for foreign shareholders and fiscal urgency for the state) and subsequently floats a minority tranche on the MSE at a higher price-to-earnings multiple (e.g., **10x–12x** FY2026 earnings of **~MVR 100 million**, implying a **~MVR 1.0–1.2 billion** valuation), BML will lock in an immediate capital gain while retaining operational control.
+
+Conversely, if BML is compelled to absorb non-performing social housing schemes under the "Housing for All" mandate prior to listing, HDFC’s asset quality—historically prized for prudent underwriting—could deteriorate, turning a high-margin mortgage lender into a quasi-fiscal policy vehicle.
+
+{{chart:mpao-mrps-growth}}
+
+> Ultimately, BML’s takeover of HDFC reflects a broader trend in Maldivian state capitalism: consolidating profitable financial intermediaries under the umbrella of the nation's largest state-controlled bank to fund sovereign policy priorities today, while using the domestic stock exchange to recycle equity capital from retail and pension investors tomorrow.`,
+      embeddedCharts: [
+        {
+          chartKey: "hdfc-ownership-split",
+          title: "HDFC PLC Pre-Acquisition Shareholder Structure (Nov. 2026)",
+          caption: "Sources: BML Board Announcement & HDFC PLC Corporate Filings. BML (62.2% govt-owned + 4.1% SOEs) is absorbing 100% ahead of a partial 2027 MSE float.",
+        },
+        {
+          chartKey: "hdfc-funding-spread",
+          title: "The Funding Arbitrage: Sovereign & Wholesale Debt Rates vs. HDFC Mortgage Yields (% p.a.)",
+          caption: "Sources: MMA Treasury Bill Auctions, MSE Listed Bond Directory (HDFCB2/HDFCS3 at 7.0%), and HDFC Mortgage Pricing Schedule (10.42%–12.25%).",
+        },
+        {
+          chartKey: "mse-capital-markets-mix",
+          title: "MSE Liquidity Context: Fixed-Income Turnover (MVR 2.42B) vs. Equity Turnover (MVR 695M)",
+          caption: "Source: Maldives Stock Exchange. Thin secondary equity turnover raises crowding-out questions for a large 2027 IPO.",
+        },
+        {
+          chartKey: "mpao-mrps-growth",
+          title: "Institutional Buyer Base: MPAO Retirement Pension Fund (MRPS) Surpassing MVR 30.3B",
+          caption: "Source: Maldives Pension Administration Office (MPAO). MRPS serves as the primary institutional capital pool for domestic bonds and MSE equity floats.",
+        },
+      ],
+      tableBlocks: [
+        {
+          caption: "Table 1 — HDFC Financial & Operational Fundamentals (FY2025 / Q2 2026)",
+          headers: ["HDFC Financial & Operational Metric", "Verified Figure (FY2025 / Q2 2026)", "Strategic Significance"],
+          rows: [
+            [
+              "Total Assets",
+              "MVR 2.13 billion (Q2 2026)",
+              "Represents a concentrated, high-yielding residential mortgage book.",
+            ],
+            [
+              "Net Loan / Financing Portfolio",
+              "MVR 1.63 billion (Q2 2026)",
+              "Over 24,000 housing units funded across 6,000+ homeowners.",
+            ],
+            [
+              "Annual Net Profit (FY2025)",
+              "MVR 98.2 million (EPS: MVR 6.16)",
+              "Consistent profitability driven by 10.4%–12.25% mortgage spreads.",
+            ],
+            [
+              "Quarterly Net Profit (Q2 2026)",
+              "MVR 26.14 million (+26.8% QoQ)",
+              "Strong earnings momentum prior to acquisition.",
+            ],
+            [
+              "Share Capital",
+              "MVR 159.38 million",
+              "Compact equity base, making valuation multiples sensitive to IPO pricing.",
+            ],
+            [
+              "Pre-Deal Ownership Split",
+              "49% Govt / 51% Foreign (IFC, ADB, HDFC India)",
+              "BML (62.2% govt-owned) is absorbing 100% before a 2027 partial float.",
+            ],
+          ],
+        },
+        {
+          caption: "Table 2 — Critical Risk & Outcome Matrix (2027 and Beyond)",
+          headers: ["Dimension", "Potential Positive Outcome", "Critical Economic & Governance Risk"],
+          rows: [
+            [
+              "1. Mortgage Market Competition",
+              "Lower funding costs could theoretically allow HDFC to reduce mortgage rates below 10% and streamline approvals.",
+              "**Duopoly / Monopoly Concentration:** BML already dominates commercial banking; absorbing the sole specialized mortgage lender eliminates independent price competition.",
+            ],
+            [
+              "2. Corporate Governance & Risk",
+              "BML’s core banking infrastructure and 55-branch network can scale HDFC’s atoll reach.",
+              "**Loss of Multilateral Oversight:** Replacing IFC and ADB board seats with state-linked BML governance removes external checks against politically directed, under-collateralized lending.",
+            ],
+            [
+              "3. Maldives Stock Exchange (MSE)",
+              "Listing HDFC in 2027 would expand the MSE equity board from 9 to 10 companies, offering retail investors a profitable dividend stock.",
+              "**Liquidity Crowding-Out:** MSE equity turnover is just MVR 695M (vs. MVR 2.42B in debt), and BML + MIB already represent 34.6% of market cap. A large IPO could drain liquidity from existing listings.",
+            ],
+            [
+              "4. External FX & Capital Adequacy",
+              "Stronger consolidated group earnings (BML posted MVR 647M net profit in Q2 2026 alone).",
+              "**USD Outflow for Foreign Buyout:** Paying out IFC, ADB, and HDFC India in foreign currency places additional near-term strain on BML’s tight USD liquidity.",
+            ],
+          ],
+        },
+      ],
+      sourceIds: [
+        "src-bml-hdfc-disclosure-2026",
+        "src-hdfc-financials-2026",
+        "src-mof-fiscal-2026",
+        "src-mma-stats",
+        "src-mse-insights",
+        "src-mse-listed",
+        "src-mpao-mrps",
+      ],
+      readingTimeMinutes: 9,
+      featured: true,
+      editorsPick: true,
+      status: "published",
+      publishedAt: "2026-12-01",
+      updatedAt: "2026-12-01T10:25:00.000Z",
+      isStaticSeed: true,
+    },
+    {
       id: "journal-40-pct-tourism-dollar-rule-reserves",
       slug: "maldives-40-percent-tourism-dollar-rule-tests-banks-reserves",
       title: "Maldives’ 40% Tourism Dollar Rule Tests Banks as Reserves Dip to $548 Million",
@@ -612,7 +839,7 @@ The 40% conversion mandate increases formal banking-channel dollar inflows on pa
         "src-mse-insights",
       ],
       readingTimeMinutes: 8,
-      featured: true,
+      featured: false,
       editorsPick: true,
       status: "published",
       publishedAt: "2026-11-29",

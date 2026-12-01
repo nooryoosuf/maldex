@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "source": "Maldives Pension Administration Office (MPAO)",
+    "sourceUrl": "https://pension.gov.mv/",
+    "retrievedAt": "2026-12-01T08:00:00.000Z",
+    "verification": "official-reported",
+    "schemeName": "Maldives Retirement Pension Scheme (MRPS)",
+    "fiveYearTargetAumBillions": 60.0
+  },
+  "schemeParameters": {
+    "employeeContributionPct": 7.0,
+    "employerContributionPct": 7.0,
+    "totalMandatoryRatePct": 14.0,
+    "eligibleAgeRange": "16–65 years",
+    "retirementAge": 65,
+    "earlyEligibilityAge": 55,
+    "oldAgeBasicPensionMvr": 5000,
+    "fundsOffered": [
+      "MRPS Investment Fund",
+      "MRPS Shariah Fund",
+      "MRPS Conservative Portfolio (Retirement Phase)"
+    ],
+    "saaPolicy": {
+      "corePortfolioMinPct": 60,
+      "conservativeCoreMinPct": 86,
+      "performanceSeekingMaxPct": 40,
+      "tacticalBandPct": 10
+    },
+    "housingCollateralization": "Members may pledge a regulated portion of their Retirement Savings Account (RSA) balance as collateral for licensed residential home-purchase mortgages (including HDFC, BML, and MIB)."
+  },
+  "aumSeries": [
+    { "period": "2020", "aumBillions": 15.4, "activeContributors": 158400 },
+    { "period": "2021", "aumBillions": 17.5, "activeContributors": 168900 },
+    { "period": "2022", "aumBillions": 19.6, "activeContributors": 179200 },
+    { "period": "2023", "aumBillions": 22.4, "activeContributors": 188500 },
+    { "period": "2024", "aumBillions": 25.3, "activeContributors": 195800 },
+    { "period": "2025", "aumBillions": 28.1, "activeContributors": 201100 },
+    { "period": "2026-Q3", "aumBillions": 30.3, "activeContributors": 204549 }
+  ],
+  "portfolioAllocation": [
+    {
+      "assetClass": "Government T-Bills & Treasury Bonds",
+      "portfolioTier": "Core Fixed Income",
+      "sharePct": 82.4,
+      "estimatedMvrBillions": 24.97,
+      "note": "Primary sovereign liquidity anchor; includes 28d–364d MMA T-bills and multi-year Treasury bonds (including the MVR 2.4B 2026 bond conversion)."
+    },
+    {
+      "assetClass": "MSE Listed Domestic Equities",
+      "portfolioTier": "Performance-Seeking",
+      "sharePct": 7.8,
+      "estimatedMvrBillions": 2.36,
+      "note": "Long-term institutional shareholdings across MSE blue chips (BML, Dhiraagu, Ooredoo Maldives, STO, MIB)."
+    },
+    {
+      "assetClass": "Corporate Bonds & Sukuk",
+      "portfolioTier": "Performance-Seeking",
+      "sharePct": 5.2,
+      "estimatedMvrBillions": 1.58,
+      "note": "Subscriptions to listed and Viyana fixed-income debt, including HDFC housing bonds/Sukuk and SOE issuances."
+    },
+    {
+      "assetClass": "Fixed Deposits, GIAs & Cash",
+      "portfolioTier": "Core Liquidity",
+      "sharePct": 4.6,
+      "estimatedMvrBillions": 1.39,
+      "note": "Commercial bank term deposits, Shariah General Investment Accounts (GIAs), and benefit-payout liquidity buffers."
+    }
+  ]
+}

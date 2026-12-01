@@ -2,6 +2,7 @@ import masixData from "@/data/mse/masix.json";
 import disclosureData from "@/data/cmda/disclosures.json";
 import worldBankData from "@/data/worldbank/indicators.json";
 import mmaData from "@/data/mma/indicators.json";
+import mpaoData from "@/data/mpao/indicators.json";
 import type { SourceRef } from "@/lib/types";
 
 export const SOURCES: Record<string, SourceRef> = {
@@ -38,6 +39,17 @@ export const SOURCES: Record<string, SourceRef> = {
       "Official central bank reserves, usable reserves, MVR exchange rates, Treasury bill yields, broad money (M2) and domestic credit from the Maldives Monetary Authority.",
     updateCadence: "Monthly official releases and continuous statistical series",
   },
+  "mpao-statistics": {
+    id: "mpao-statistics",
+    name: "MRPS Pension Fund & Scheme Statistics",
+    organisation: "Maldives Pension Administration Office",
+    url: "https://pension.gov.mv/",
+    retrievedAt: mpaoData.meta.retrievedAt,
+    verification: "official-reported",
+    description:
+      "Maldives Retirement Pension Scheme (MRPS) assets under management, active enrolled contributors, Strategic Asset Allocation parameters, and statutory pension scheme disclosures.",
+    updateCadence: "Periodic MPAO statistical releases & annual reports",
+  },
   "mse-listed": {
     id: "mse-listed",
     name: "Listed securities directory",
@@ -59,6 +71,50 @@ export const SOURCES: Record<string, SourceRef> = {
     description:
       "Annual macroeconomic indicators for the Maldives from the World Bank Open Data API. Latest available year varies by indicator and can lag current conditions.",
     updateCadence: "Annual / irregular official releases",
+  },
+  "mof-fiscal": {
+    id: "mof-fiscal",
+    name: "Weekly Fiscal Developments & State Budget",
+    organisation: "Ministry of Finance and Public Enterprises",
+    url: "https://www.finance.gov.mv/",
+    retrievedAt: "2026-12-01T08:00:00.000Z",
+    verification: "official-reported",
+    description:
+      "Weekly Public Bank Account cash revenue, recurrent and PSIP expenditure, Sovereign Development Fund (SDF) inflows, and 2027 State Budget projections.",
+    updateCadence: "Weekly official fiscal releases & annual budget books",
+  },
+  "mira-customs": {
+    id: "mira-customs",
+    name: "Tax Receivables & Merchandise Trade Statistics",
+    organisation: "MIRA & Maldives Customs Service",
+    url: "https://www.mira.gov.mv/",
+    retrievedAt: "2026-12-01T08:00:00.000Z",
+    verification: "official-reported",
+    description:
+      "Monthly tax and tourism land-rent collections, enforcement arrears reports, CIF mineral fuel imports, and marine fish export declarations.",
+    updateCadence: "Monthly / quarterly revenue and customs releases",
+  },
+  "ago-audits": {
+    id: "ago-audits",
+    name: "Public Finance Audits & Parliamentary Testimony",
+    organisation: "Auditor General’s Office & People’s Majlis",
+    url: "https://www.audit.gov.mv/",
+    retrievedAt: "2026-12-01T08:00:00.000Z",
+    verification: "official-reported",
+    description:
+      "Independent compliance audits, unpaid contractor bill verifications, SDF/SOE loan deferral findings, and parliamentary Public Accounts / Budget Committee reviews.",
+    updateCadence: "Statutory audit reports & budget committee sessions",
+  },
+  "imf-adb-dsa": {
+    id: "imf-adb-dsa",
+    name: "Debt Sustainability Analysis & Macro Assessments",
+    organisation: "IMF, World Bank & Asian Development Bank",
+    url: "https://www.imf.org/en/Countries/MDV",
+    retrievedAt: "2026-12-01T08:00:00.000Z",
+    verification: "official-reported",
+    description:
+      "Joint IMF/World Bank Debt Sustainability Analysis (DSA), Maldives Development Update (MDU), Public & Publicly Guaranteed (PPG) debt ratios, and bank sovereign-nexus diagnostics.",
+    updateCadence: "Semi-annual / Article IV multilateral reviews",
   },
   "maldex-derived": {
     id: "maldex-derived",

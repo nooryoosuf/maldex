@@ -169,6 +169,20 @@ export function downloadCsv(filename: string, csv: string): void {
   URL.revokeObjectURL(url);
 }
 
+export function downloadJson(filename: string, data: unknown): void {
+  if (typeof window === "undefined") return;
+  const json = JSON.stringify(data, null, 2);
+  const blob = new Blob([json], { type: "application/json;charset=utf-8;" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename.endsWith(".json") ? filename : `${filename.replace(/\.csv$/i, "")}.json`;
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  URL.revokeObjectURL(url);
+}
+
 export function truncate(value: string, length = 120): string {
   return value.length > length ? `${value.slice(0, length).trimEnd()}…` : value;
 }

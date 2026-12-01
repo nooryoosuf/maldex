@@ -13,6 +13,7 @@ import { Trend } from "@/components/ui/trend";
 import { WhatDoesThisMean } from "@/components/ui/disclosure-panel";
 import { MarketActivity } from "@/components/home/market-activity";
 import { MarketComposition } from "@/components/market/market-composition";
+import { OrderBookTable } from "@/components/terminal/order-book-table";
 import {
   MASIX_SERIES,
   TIME_RANGES,
@@ -324,6 +325,11 @@ export default function MarketPage() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* Level 2.5 — Institutional Microstructure Screener & Pipeline Watchlist */}
+      <section id="microstructure" className="mt-10 scroll-mt-20">
+        <OrderBookTable showPipeline />
       </section>
 
       {/* Level 3 — Detailed Reference Tables */}

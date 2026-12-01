@@ -16,6 +16,12 @@ const rows = [
     note: "Official central bank statistics and debt yields.",
   },
   {
+    label: "Retirement pension fund (MRPS) & SAA",
+    status: "official-reported" as const,
+    source: "Maldives Pension Administration Office",
+    note: "Official MRPS AUM, contributors and asset mix.",
+  },
+  {
     label: "Corporate financial filings & disclosures",
     status: "official-reported" as const,
     source: "CMDA InformInvestor",

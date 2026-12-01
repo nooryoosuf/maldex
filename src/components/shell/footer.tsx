@@ -13,7 +13,7 @@ const explore = [
 ];
 
 const intelligence = [
-  { label: "Economy & MMA", href: "/economy" },
+  { label: "Economy, MMA & Pension", href: "/economy" },
   { label: "Economic Insights", href: "/insights" },
   { label: "Economic Journal", href: "/journal" },
   { label: "Disclosures", href: "/disclosures" },

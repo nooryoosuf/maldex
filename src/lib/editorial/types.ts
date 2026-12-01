@@ -33,6 +33,10 @@ export const INSIGHT_CONTENT_TYPE_META: Record<
 };
 
 export type EmbeddedChartKey =
+  | "hdfc-ownership-split"
+  | "hdfc-funding-spread"
+  | "mpao-mrps-growth"
+  | "mpao-portfolio-mix"
   | "fx-reserves-compression-2026"
   | "fx-surrender-mandates-2026"
   | "mof-ytd-fiscal-2026"
@@ -58,6 +62,30 @@ export interface EmbeddedChartMeta {
 }
 
 export const EMBEDDED_CHARTS: EmbeddedChartMeta[] = [
+  {
+    key: "hdfc-ownership-split",
+    label: "HDFC Pre-Acquisition Shareholder Structure (Nov. 2026)",
+    sourceOrg: "BML Board Disclosure / HDFC PLC Filings",
+    description: "Pre-buyout equity split between the Government of Maldives (49%) and the foreign multilateral/institutional consortium (51%: IFC, ADB, and HDFC Bank Ltd. India).",
+  },
+  {
+    key: "hdfc-funding-spread",
+    label: "Domestic Funding Benchmarks vs. HDFC Bond Coupons & Mortgage Yields",
+    sourceOrg: "MMA / MSE Listed Securities / HDFC PLC",
+    description: "Comparison of MMA T-bill yields (3.50%–4.60%), MSE sovereign bonds (5.80%), HDFC listed bond/Sukuk coupons (7.00%), and HDFC residential mortgage rates (10.42%–12.25%).",
+  },
+  {
+    key: "mpao-mrps-growth",
+    label: "MPAO Retirement Pension Fund (MRPS) AUM & Active Contributors",
+    sourceOrg: "Maldives Pension Administration Office",
+    description: "Growth of MRPS assets under management surpassing MVR 30.3 billion alongside 204,549 enrolled contributors.",
+  },
+  {
+    key: "mpao-portfolio-mix",
+    label: "MRPS Pension Portfolio Asset Allocation",
+    sourceOrg: "Maldives Pension Administration Office",
+    description: "Distribution of MRPS assets across Government T-Bills & Treasury Bonds, MSE Listed Domestic Equities, Corporate Bonds/Sukuk, and Bank Liquidity.",
+  },
   {
     key: "fx-reserves-compression-2026",
     label: "2026 Official Reserve Compression & Import Cover",
@@ -259,6 +287,7 @@ export interface JournalArticle {
   keyFigures: KeyStatistic[];
   embeddedCharts: ArticleEmbeddedChart[];
   tableBlock?: ArticleTableBlock;
+  tableBlocks?: ArticleTableBlock[];
   sourceIds: string[];
   readingTimeMinutes: number;
   featured: boolean;

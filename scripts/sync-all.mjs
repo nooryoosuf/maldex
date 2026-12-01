@@ -14,6 +14,7 @@ const COLLECTORS = [
   { name: "MSE Market Data", script: "scripts/fetch-mse.mjs" },
   { name: "CMDA Disclosures", script: "scripts/fetch-disclosures.mjs" },
   { name: "MMA Monetary & FX", script: "scripts/fetch-mma.mjs" },
+  { name: "MPAO Pension Fund", script: "scripts/fetch-mpao.mjs" },
   { name: "World Bank Indicators", script: "scripts/fetch-worldbank.mjs" },
 ];
 

@@ -160,6 +160,7 @@ export function ArticleEditor({
       keyFigures: cleanedFigures,
       embeddedCharts,
       tableBlock: initial?.tableBlock,
+      tableBlocks: initial?.tableBlocks,
       sourceIds,
       readingTimeMinutes: readingTime,
       featured,
@@ -274,7 +275,12 @@ export function ArticleEditor({
             ) : null}
 
             <div className="mt-6">
-              <EditorialRichBody body={body} embeddedCharts={embeddedCharts} tableBlock={initial?.tableBlock} />
+              <EditorialRichBody
+                body={body}
+                embeddedCharts={embeddedCharts}
+                tableBlock={initial?.tableBlock}
+                tableBlocks={initial?.tableBlocks}
+              />
             </div>
           </div>
         </div>

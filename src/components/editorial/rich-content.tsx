@@ -54,15 +54,62 @@ function renderInline(text: string): React.ReactNode[] {
 
 const VALID_CHART_KEYS = new Set<string>(EMBEDDED_CHARTS.map((c) => c.key));
 
+function DataTableFigure({ table }: { table: ArticleTableBlock }) {
+  if (!table || table.headers.length === 0) return null;
+  return (
+    <div className="my-7 overflow-hidden rounded-lg border border-line bg-surface">
+      <div className="border-b border-line bg-surface-2/50 px-4 py-2.5">
+        <p className="mono-label text-[10px]">{table.caption}</p>
+      </div>
+      <div className="overflow-x-auto scrollbar-thin">
+        <table className="w-full border-collapse text-xs">
+          <thead>
+            <tr className="border-b border-line bg-surface-2/30">
+              {table.headers.map((h, i) => (
+                <th
+                  key={i}
+                  className="px-3.5 py-2 text-left font-mono text-[9.5px] uppercase tracking-[0.08em] text-muted"
+                >
+                  {h}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {table.rows.map((row, rIdx) => (
+              <tr key={rIdx} className="border-b border-line/50 last:border-0 hover:bg-surface-2/35">
+                {row.map((cell, cIdx) => (
+                  <td
+                    key={cIdx}
+                    className={cn(
+                      "px-3.5 py-2.5 align-top leading-5",
+                      cIdx === 0 ? "font-medium text-ink" : "text-muted",
+                      /\d/.test(cell) && cIdx === 1 && cell.length < 38 && "num font-mono text-ink",
+                    )}
+                  >
+                    {renderInline(cell)}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
+
 export function EditorialRichBody({
   body,
   embeddedCharts = [],
   tableBlock,
+  tableBlocks = [],
   className,
 }: {
   body: string;
   embeddedCharts?: ArticleEmbeddedChart[];
   tableBlock?: ArticleTableBlock;
+  tableBlocks?: ArticleTableBlock[];
   className?: string;
 }) {
   const blocks = body
@@ -70,7 +117,9 @@ export function EditorialRichBody({
     .map((b) => b.trim())
     .filter(Boolean);
 
+  const allTables = tableBlocks.length > 0 ? tableBlocks : tableBlock ? [tableBlock] : [];
   const renderedChartKeys = new Set<string>();
+  const renderedTableIndices = new Set<number>();
 
   return (
     <div className={cn("space-y-5 text-[15px] leading-[1.78] text-ink/90", className)}>
@@ -114,6 +163,17 @@ export function EditorialRichBody({
               {renderInline(quote)}
             </blockquote>
           );
+        }
+
+        const tableMatch = block.match(/^\{\{table:(\d+)\}\}$/i);
+        if (tableMatch) {
+          const tIdx = Number(tableMatch[1]);
+          const tbl = allTables[tIdx];
+          if (tbl) {
+            renderedTableIndices.add(tIdx);
+            return <DataTableFigure key={idx} table={tbl} />;
+          }
+          return null;
         }
 
         const chartMatch = block.match(/^\{\{chart:([a-z0-9-]+)\}\}$/i);
@@ -165,47 +225,10 @@ export function EditorialRichBody({
           </figure>
         ))}
 
-      {tableBlock && tableBlock.headers.length > 0 ? (
-        <div className="my-7 overflow-hidden rounded-lg border border-line bg-surface">
-          <div className="border-b border-line bg-surface-2/50 px-4 py-2.5">
-            <p className="mono-label text-[10px]">{tableBlock.caption}</p>
-          </div>
-          <div className="overflow-x-auto scrollbar-thin">
-            <table className="w-full border-collapse text-xs">
-              <thead>
-                <tr className="border-b border-line bg-surface-2/30">
-                  {tableBlock.headers.map((h, i) => (
-                    <th
-                      key={i}
-                      className="px-3.5 py-2 text-left font-mono text-[9.5px] uppercase tracking-[0.08em] text-muted"
-                    >
-                      {h}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {tableBlock.rows.map((row, rIdx) => (
-                  <tr key={rIdx} className="border-b border-line/50 last:border-0 hover:bg-surface-2/35">
-                    {row.map((cell, cIdx) => (
-                      <td
-                        key={cIdx}
-                        className={cn(
-                          "px-3.5 py-2.5",
-                          cIdx === 0 ? "font-medium text-ink" : "text-muted",
-                          /\d/.test(cell) && cIdx > 0 && "num font-mono text-ink",
-                        )}
-                      >
-                        {cell}
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      ) : null}
+      {/* Render any tables that were not placed inline via {{table:N}} */}
+      {allTables.map((tbl, tIdx) =>
+        renderedTableIndices.has(tIdx) ? null : <DataTableFigure key={`tbl-${tIdx}`} table={tbl} />,
+      )}
     </div>
   );
 }

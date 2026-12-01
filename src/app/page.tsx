@@ -14,6 +14,7 @@ import { EditorialShowcase } from "@/components/home/editorial-showcase";
 import { LatestDevelopments } from "@/components/home/developments";
 import { CompanyRail } from "@/components/home/company-rail";
 import { DataIntegrityPanel } from "@/components/home/data-integrity";
+import { ConnectTheDotsTerminal } from "@/components/terminal/connect-the-dots-terminal";
 
 import {
   TIME_RANGES,
@@ -25,6 +26,7 @@ import {
   getTurnoverSeries,
 } from "@/lib/data/market";
 import { getLatestUsableReserves } from "@/lib/data/mma";
+import { DATA_EXPLORER_STATS } from "@/lib/data/datasets";
 import { formatDate, formatNumber } from "@/lib/format";
 import { cn } from "@/lib/cn";
 
@@ -76,11 +78,14 @@ export default async function HomePage() {
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-2">
-              <Link href="/market" className={buttonVariants({ variant: "primary", size: "md" })}>
-                Explore Market <ArrowRight className="h-3.5 w-3.5" />
+              <a href="#intelligence-terminal" className={buttonVariants({ variant: "primary", size: "md" })}>
+                5-Layer System Terminal <ArrowRight className="h-3.5 w-3.5" />
+              </a>
+              <Link href="/market" className={buttonVariants({ variant: "outline", size: "md" })}>
+                MSE Market
               </Link>
               <Link href="/economy" className={buttonVariants({ variant: "outline", size: "md" })}>
-                <Landmark className="h-3.5 w-3.5 text-accent" /> Economy & MMA
+                <Landmark className="h-3.5 w-3.5 text-accent" /> Economy, MMA & Pension
               </Link>
               <Link href="/data-explorer" className={buttonVariants({ variant: "ghost", size: "md" })}>
                 Data Explorer
@@ -122,6 +127,11 @@ export default async function HomePage() {
       {/* Level 1 — Key Exchange KPIs */}
       <MarketSnapshot />
 
+      {/* Level 1.5 — 5-Layer Connect-the-Dots Analytical Terminal */}
+      <div className="mt-8">
+        <ConnectTheDotsTerminal />
+      </div>
+
       {/* Level 2 — Primary Interactive Visual Exploration (Promoted Hero Charts) */}
       <div className="mt-8">
         <MarketActivity
@@ -162,7 +172,7 @@ export default async function HomePage() {
               Inspect, chart & export any table
             </h2>
             <p className="mt-1 text-[11.5px] leading-5 text-muted">
-              Switch between chart and table views across 17 official datasets or export UTF-8 CSV extracts with full provenance metadata.
+              Switch between chart and table views across {DATA_EXPLORER_STATS.datasets} official datasets or export UTF-8 CSV and JSON extracts with full provenance metadata.
             </p>
             <div className="mt-3 flex flex-wrap items-center gap-3">
               <Link

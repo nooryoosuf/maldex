@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "schemaVersion": "2.0.0",
+    "cabinetStructure": "April 2026 Government of Maldives Institutional Architecture",
+    "updatedAt": "2026-12-01T10:45:00.000Z"
+  },
+  "layers": [
+    {
+      "id": "layer-1-monetary",
+      "number": 1,
+      "shortTitle": "Monetary & Markets",
+      "title": "Monetary & Capital Markets (“The Plumbing”)",
+      "subtitle": "Central bank reserve buffers, FX surrender enforcement, exchange order-book microstructure, and pension capital.",
+      "institutions": ["MMA", "MSE & MSD", "CMDA", "MPAO"],
+      "primaryThemes": ["fx-liquidity", "capital-markets"]
+    },
+    {
+      "id": "layer-2-fiscal",
+      "number": 2,
+      "shortTitle": "Fiscal, Tax & SOEs",
+      "title": "Fiscal, Tax & State Enterprises (“Treasury & Public Debt”)",
+      "subtitle": "Weekly cash outturns, MVR 59.7B 2027 budget, SDF buffers, MIRA uncollected arrears, Customs trade bills, and PCB SOE oversight.",
+      "institutions": ["MoF & Treasury", "MIRA & Customs", "PCB"],
+      "primaryThemes": ["public-debt", "fx-liquidity", "audit-gap"]
+    },
+    {
+      "id": "layer-3-real-economy",
+      "number": 3,
+      "shortTitle": "Real Economy & FX",
+      "title": "Real-Economy & FX Engines",
+      "subtitle": "Tourism bed-nights, marine fish exports, FDI/SEZ gateways, PSIP & HDFC housing credit, and fuel-import energy subsidies.",
+      "institutions": [
+        "Tourism & Civil Aviation",
+        "Fisheries & Ocean Resources",
+        "Economic Dev & Trade",
+        "Infrastructure & Housing",
+        "Environment & Energy"
+      ],
+      "primaryThemes": ["real-economy", "fx-liquidity", "public-debt"]
+    },
+    {
+      "id": "layer-4-watchdog",
+      "number": 4,
+      "shortTitle": "Audit & Watchdogs",
+      "title": "Verification & Watchdog Layer (“Headline vs. Audit”)",
+      "subtitle": "MBS national accounts & CPI contrasted with Auditor General (AGO) and Majlis findings on unpaid bills and SOE guarantees.",
+      "institutions": ["MBS", "AGO & Majlis"],
+      "primaryThemes": ["audit-gap", "public-debt", "real-economy"]
+    },
+    {
+      "id": "layer-5-multilateral",
+      "number": 5,
+      "shortTitle": "Multilateral Check",
+      "title": "Multilateral Reality Check",
+      "subtitle": "World Bank, IMF, and ADB Debt Sustainability Analysis (DSA), sovereign-bank exposure benchmarks, and independent forecasts.",
+      "institutions": ["World Bank / IMF / ADB"],
+      "primaryThemes": ["public-debt", "audit-gap", "fx-liquidity"]
+    }
+  ],
+  "fxFlowModel": {
+    "officialMode": {
+      "headlineLabel": "Official Reported Gross FX Architecture",
+      "primaryRate": "MVR 15.42 / USD",
+      "spreadLabel": "Official Peg Band (±2%)",
+      "reserveFigure": "US$ 547.8M Gross Reserves",
+      "importCoverMonths": 1.1,
+      "cardLimitSummary": "BML Travel/Medical up to US$ 3,000; Classic Credit POS US$ 1,400",
+      "nodes": [
+        { "id": "in-tourism", "stage": 0, "label": "Tourism Gross Receipts", "sub": "2.25M arrivals (FY25) · Cat. A & B", "valueUsdM": 4500, "tone": "inflow" },
+        { "id": "in-fish", "stage": 0, "label": "Marine & Fish Exports", "sub": "Skipjack & yellowfin tuna", "valueUsdM": 140, "tone": "inflow" },
+        { "id": "mid-formal", "stage": 1, "label": "40% Statutory Bank Conversion", "sub": "Amended FX Act (Sept 2026)", "valueUsdM": 1850, "tone": "inflow" },
+        { "id": "mid-offshore", "stage": 1, "label": "Offshore / Non-Bank Retention", "sub": "Debt service, ops & parallel pool", "valueUsdM": 2790, "tone": "warning" },
+        { "id": "out-imports", "stage": 2, "label": "Fuel ($713M) & Essential Imports", "sub": "Customs CIF merchandise drain", "valueUsdM": 3550, "tone": "outflow" },
+        { "id": "out-debt", "stage": 2, "label": "Sovereign External Debt Service", "sub": "$500M Sukuk + $400M Swap + bilateral", "valueUsdM": 1700, "tone": "outflow" },
+        { "id": "end-reserves", "stage": 3, "label": "MMA Gross Official Reserves", "sub": "End-Sept 2026 (incl. bank FX RR)", "valueUsdM": 547.8, "tone": "neutral" }
+      ]
+    },
+    "usableRealityMode": {
+      "headlineLabel": "Usable Liquidity & Street FX Reality",
+      "primaryRate": "~MVR 20.00 / USD",
+      "spreadLabel": "+29.7% Parallel Market Premium",
+      "reserveFigure": "US$ 170.0M Usable Reserves",
+      "importCoverMonths": 0.85,
+      "cardLimitSummary": "MVR Debit E-Commerce capped at US$ 250/mo; Priority salary-account gating",
+      "nodes": [
+        { "id": "in-tourism", "stage": 0, "label": "Net Onshore Dollar Supply", "sub": "Mar (-20.7%) & Apr (-24.4%) air shock", "valueUsdM": 1850, "tone": "inflow" },
+        { "id": "in-sdf", "stage": 0, "label": "SDF Airport Fee USD Inflows", "sub": "ADF & MACL (~$59.9M mid-2026)", "valueUsdM": 120, "tone": "inflow" },
+        { "id": "mid-encumbered", "stage": 1, "label": "Encumbered Bank FX Reserves & Swaps", "sub": "Held in gross, unavailable for intervention", "valueUsdM": 377.8, "tone": "warning" },
+        { "id": "mid-usable", "stage": 1, "label": "MMA Net Usable Liquidity", "sub": "< 1 month essential import cover", "valueUsdM": 170.0, "tone": "inflow" },
+        { "id": "out-fuel-food", "stage": 2, "label": "STO Fuel ($713M/yr) & Staple Bills", "sub": "Peak MVR 1.8B fuel import month (Jun 26)", "valueUsdM": 1180, "tone": "outflow" },
+        { "id": "out-rollover", "stage": 2, "label": "Remaining External Debt Obligations", "sub": "~$1.0B post-April 2026 settlements", "valueUsdM": 1000, "tone": "outflow" },
+        { "id": "end-parallel", "stage": 3, "label": "Parallel FX Spread & Rationing", "sub": "MVR 20.00 street rate · $250 MVR debit cap", "valueUsdM": 458, "tone": "outflow" }
+      ]
+    }
+  },
+  "sovereignBankNexus": {
+    "series": [
+      { "period": "2022", "bankSovereignSharePct": 34.8, "mpaoSovereignSharePct": 79.5, "privateCreditGrowthPct": 6.8, "domesticDebtBillions": 52.4 },
+      { "period": "2023", "bankSovereignSharePct": 36.9, "mpaoSovereignSharePct": 80.6, "privateCreditGrowthPct": 5.9, "domesticDebtBillions": 58.9 },
+      { "period": "2024", "bankSovereignSharePct": 38.4, "mpaoSovereignSharePct": 81.2, "privateCreditGrowthPct": 5.1, "domesticDebtBillions": 65.2 },
+      { "period": "2025", "bankSovereignSharePct": 39.6, "mpaoSovereignSharePct": 81.9, "privateCreditGrowthPct": 4.6, "domesticDebtBillions": 71.8 },
+      { "period": "2026 YTD", "bankSovereignSharePct": 40.2, "mpaoSovereignSharePct": 82.4, "privateCreditGrowthPct": 4.1, "domesticDebtBillions": 78.4 }
+    ],
+    "summary": {
+      "budget2027DeficitMvrB": 9.4,
+      "budget2027DomesticFinancingMvrB": 15.6,
+      "miraCoreUncollectedArrearsMvrB": 14.0,
+      "agoGrossTaxReceivablesEstimateMvrB": 22.0,
+      "mpaoSovereignHoldingsMvrB": 24.97,
+      "mpao2026BondConversionMvrB": 2.4,
+      "bankSystemSovereignAssetSharePct": 40.0
+    }
+  },
+  "auditVsCashDivergence": [
+    {
+      "category": "2026 YTD Fiscal Position (Nov 12)",
+      "officialCashMvrB": 3.83,
+      "unpaidContractorBillsMvrB": 7.0,
+      "soeDeferredOrGuaranteedMvrB": 3.2,
+      "note": "MoF reports MVR 3.83B cash deficit; AGO parliamentary testimony cites ~MVR 7.0B in unpaid bills owed to contractors and SOEs."
+    },
+    {
+      "category": "2027 State Budget Blueprint",
+      "officialCashMvrB": 9.4,
+      "unpaidContractorBillsMvrB": 7.0,
+      "soeDeferredOrGuaranteedMvrB": 6.2,
+      "note": "MVR 9.4B cash deficit (7.3% GDP) vs. MVR 15.6B domestic financing requirement and unbudgeted multi-year payable clearance."
+    },
+    {
+      "category": "Sovereign Debt Stock (% of GDP)",
+      "officialCashMvrB": 111.5,
+      "unpaidContractorBillsMvrB": 0,
+      "soeDeferredOrGuaranteedMvrB": 18.2,
+      "note": "Direct central government budget debt (~111.5% GDP) rises to 129.7% of GDP when World Bank/IMF include publicly guaranteed SOE debt."
+    }
+  ],
+  "soeOversight": [
+    {
+      "code": "BML",
+      "name": "Bank of Maldives PLC",
+      "stateSharePct": 66.3,
+      "status": "Profitable · Acquiring HDFC",
+      "headlineMetric": "MVR 647M Q2 2026 Net Profit",
+      "fiscalLink": "62.2% direct Govt + 4.1% SOE owned; absorbing 100% of HDFC ahead of planned 2027 MSE IPO.",
+      "auditBadge": "exchange-reported"
+    },
+    {
+      "code": "STO",
+      "name": "State Trading Organization PLC",
+      "stateSharePct": 81.6,
+      "status": "Systemic Fuel & Staple Importer",
+      "headlineMetric": "US$ 713M National Fuel Bill",
+      "fiscalLink": "Primary channel for fuel, food & pharmaceutical imports and state fuel/electricity price stabilization.",
+      "auditBadge": "exchange-reported"
+    },
+    {
+      "code": "HDC",
+      "name": "Housing Development Corporation",
+      "stateSharePct": 100.0,
+      "status": "AGO Flagged · SDF Deferral",
+      "headlineMetric": "MVR 200M+ SDF Loan Deferred",
+      "fiscalLink": "AGO audit flagged SDF loan principal deferred to 2030 & interest to 2035; heavy sovereign-guaranteed land/housing debt.",
+      "auditBadge": "ago-audited"
+    },
+    {
+      "code": "FENAKA",
+      "name": "Fenaka Corporation Ltd",
+      "stateSharePct": 100.0,
+      "status": "High Subsidy & Payable Reliance",
+      "headlineMetric": "Atoll Utility Diesel & Payables",
+      "fiscalLink": "Major driver of MVR 4.59B YTD state subsidies (+51.2% YoY) and inter-SOE fuel payables to STO.",
+      "auditBadge": "ago-audited"
+    },
+    {
+      "code": "MACL",
+      "name": "Maldives Airports Company Ltd",
+      "stateSharePct": 100.0,
+      "status": "Primary USD & SDF Earner",
+      "headlineMetric": "Feeds ~US$ 59.9M SDF Inflows",
+      "fiscalLink": "Velana International Airport ADF & service charges anchor Sovereign Development Fund foreign-currency inflows.",
+      "auditBadge": "official-cash-basis"
+    },
+    {
+      "code": "MTCC",
+      "name": "Maldives Transport & Contracting Co.",
+      "stateSharePct": 64.2,
+      "status": "Exposed to PSIP Compression",
+      "headlineMetric": "PSIP Spend −23% YTD (2026)",
+      "fiscalLink": "Lead harbour & reclamation contractor affected by 48.9% FY25 and 23% YTD 2026 PSIP capital expenditure compression.",
+      "auditBadge": "exchange-reported"
+    }
+  ],
+  "multilateralBenchmarks": [
+    {
+      "indicator": "Overall & External Debt Distress Rating",
+      "domesticHeadline": "Manageable via SDF & Refinancing",
+      "multilateralAssessment": "High Risk of Debt Distress",
+      "institution": "IMF / World Bank Joint DSA",
+      "gapNote": "High rollover needs ($1.7B annual external debt service in 2026) and <1 month usable import cover."
+    },
+    {
+      "indicator": "Public & Publicly Guaranteed (PPG) Debt",
+      "domesticHeadline": "~111.5% Direct Budgetary Debt",
+      "multilateralAssessment": "129.7% of GDP (End-2025)",
+      "institution": "World Bank MDU (June 2026)",
+      "gapNote": "Includes MVR- and USD-denominated sovereign guarantees extended to HDC, Fenaka, MACL, and STO."
+    },
+    {
+      "indicator": "Banking System Sovereign Exposure",
+      "domesticHeadline": "High Domestic T-Bill Rollover",
+      "multilateralAssessment": "~40% of Bank & MMA Assets",
+      "institution": "World Bank / IMF Article IV",
+      "gapNote": "Deepens sovereign-bank nexus; MPAO separately holds 82.4% (~MVR 25.0B) of pension AUM in sovereign paper."
+    },
+    {
+      "indicator": "Consumer Price Inflation (CPI)",
+      "domesticHeadline": "Cushioned by Blanket Subsidies",
+      "multilateralAssessment": "~4.0% Average CPI Pickup",
+      "institution": "MBS / World Bank",
+      "gapNote": "Food, fish & accommodation inflation offset fiscally only via a +51.2% YoY jump in state subsidies (MVR 4.59B YTD)."
+    }
+  ],
+  "capitalPipeline": [
+    {
+      "id": "pipe-bml-hdfc-ipo",
+      "title": "BML Acquisition & Planned 2027 MSE IPO of HDFC PLC",
+      "issuer": "Bank of Maldives / HDFC PLC",
+      "stage": "Board Approved (Nov 30, 2026) · 2027 Float",
+      "sizeLabel": "MVR 2.13B Assets · ~MVR 1.0–1.2B Est. Val.",
+      "impact": "Absorbs 49% Govt + 51% IFC/ADB/HDFC India stakes; expands MSE equity board from 9 to 10 issuers while testing thin MVR 695M equity liquidity.",
+      "institution": "MSE & MSD",
+      "theme": "capital-markets",
+      "href": "/journal/bml-acquisition-and-planned-2027-ipo-of-hdfc-analysis"
+    },
+    {
+      "id": "pipe-viyana-placements",
+      "title": "MSE Viyana Private Placement Debt & MSME Issuances",
+      "issuer": "Maldives Stock Exchange (Viyana Platform)",
+      "stage": "Active Primary Channel",
+      "sizeLabel": "MVR 627M+ Cumulative Raised",
+      "impact": "Private corporate and MSME issuers bypass wide equity bid-ask spreads by issuing 7.0%–9.0% short/medium-term debt and Sukuk.",
+      "institution": "CMDA",
+      "theme": "capital-markets",
+      "href": "/bonds"
+    },
+    {
+      "id": "pipe-mpao-bond-conversion",
+      "title": "MPAO MVR 2.4B Sovereign T-Bill-to-Bond Duration Extension",
+      "issuer": "Maldives Pension Administration Office / MoF",
+      "stage": "Executed 2026 · Governance Review",
+      "sizeLabel": "MVR 2.40B Converted",
+      "impact": "Extends sovereign maturity profile inside MRPS (MVR 30.3B AUM) while prompting scrutiny over monetary financing and pension governance.",
+      "institution": "MPAO",
+      "theme": "public-debt",
+      "href": "/economy#mpao"
+    },
+    {
+      "id": "pipe-listed-sukuk-yields",
+      "title": "Listed Corporate Bonds & Shariah Sukuk Yield Window",
+      "issuer": "24 Listed MSE Debt Securities",
+      "stage": "Secondary / Hold-to-Maturity",
+      "sizeLabel": "5.10%–5.80% Gov · 6.50%–9.00% Corp",
+      "impact": "Fixed-income turnover (MVR 2.42B) outpaces equity trading (MVR 695.01M) by 3.48x as institutional investors lock in 200–440 bps spreads over T-bills.",
+      "institution": "MSE & MSD",
+      "theme": "capital-markets",
+      "href": "/bonds"
+    }
+  ]
+}

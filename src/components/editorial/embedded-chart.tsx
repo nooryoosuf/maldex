@@ -17,7 +17,22 @@ import {
   MMA_TREASURY_BILLS,
   getReserveSeries,
 } from "@/lib/data/mma";
+import { MPAO_AUM_SERIES, MPAO_PORTFOLIO_ALLOCATION } from "@/lib/data/mpao";
 import { EMBEDDED_CHARTS, type EmbeddedChartKey } from "@/lib/editorial/types";
+
+const HDFC_OWNERSHIP_SPLIT = [
+  { name: "Foreign Consortium (IFC, ADB, HDFC India)", value: 51.0, color: "rgb(var(--chart-1))" },
+  { name: "Government of Maldives", value: 49.0, color: "rgb(var(--chart-2))" },
+];
+
+const HDFC_FUNDING_SPREAD_DATA = [
+  { benchmark: "28d T-Bill", ratePct: 3.5, category: "MMA Sovereign Short-Term" },
+  { benchmark: "364d T-Bill", ratePct: 4.6, category: "MMA Sovereign Benchmark" },
+  { benchmark: "Gov. Bond (GOVTB6)", ratePct: 5.8, category: "MSE Sovereign Long-Term" },
+  { benchmark: "HDFC Bond (HDFCB2/S3)", ratePct: 7.0, category: "HDFC Wholesale Debt Cost" },
+  { benchmark: "HDFC Mortgage Floor", ratePct: 10.42, category: "Residential Lending Yield" },
+  { benchmark: "HDFC Mortgage Ceiling", ratePct: 12.25, category: "Residential Lending Yield" },
+];
 
 const RESERVE_COMPRESSION_2026 = [
   { period: "Mar 2026 (Pre-Settlement)", gross: 1300.0, usable: 340.0, importMonths: 2.6 },
@@ -108,16 +123,20 @@ export function EmbeddedMaldexChart({
   }, [marketRows]);
 
   const sourceId =
-    chartKey.startsWith("mma-") || chartKey === "fx-reserves-compression-2026" || chartKey === "fx-surrender-mandates-2026"
-      ? "mma-statistics"
-      : chartKey === "bond-maturities"
-        ? "mse-listed"
-        : chartKey === "masix-performance" ||
-            chartKey === "market-cap-treemap" ||
-            chartKey === "sector-donut" ||
-            chartKey === "mse-capital-markets-mix"
-          ? "mse-market"
-          : "worldbank";
+    chartKey.startsWith("mpao-")
+      ? "mpao-statistics"
+      : chartKey.startsWith("mma-") || chartKey === "fx-reserves-compression-2026" || chartKey === "fx-surrender-mandates-2026"
+        ? "mma-statistics"
+        : chartKey === "bond-maturities" || chartKey === "hdfc-funding-spread"
+          ? "mse-listed"
+          : chartKey === "hdfc-ownership-split"
+            ? "cmda-disclosures"
+            : chartKey === "masix-performance" ||
+                chartKey === "market-cap-treemap" ||
+                chartKey === "sector-donut" ||
+                chartKey === "mse-capital-markets-mix"
+              ? "mse-market"
+              : "worldbank";
 
   const tableConfig = useMemo<{
     data?: Record<string, unknown>[];
@@ -125,6 +144,46 @@ export function EmbeddedMaldexChart({
     csv?: string;
   }>(() => {
     switch (chartKey) {
+      case "hdfc-ownership-split":
+        return {
+          data: HDFC_OWNERSHIP_SPLIT as unknown as Record<string, unknown>[],
+          columns: [
+            { key: "name", label: "Shareholder Block" },
+            { key: "value", label: "Pre-Deal Equity Share (%)", format: "percent", digits: 1 },
+          ],
+          csv: "maldex-hdfc-pre-deal-ownership.csv",
+        };
+      case "hdfc-funding-spread":
+        return {
+          data: HDFC_FUNDING_SPREAD_DATA as unknown as Record<string, unknown>[],
+          columns: [
+            { key: "benchmark", label: "Instrument / Tier" },
+            { key: "category", label: "Segment" },
+            { key: "ratePct", label: "Annual Rate (%)", format: "percent", digits: 2 },
+          ],
+          csv: "maldex-hdfc-funding-vs-mortgage-spread.csv",
+        };
+      case "mpao-mrps-growth":
+        return {
+          data: MPAO_AUM_SERIES as unknown as Record<string, unknown>[],
+          columns: [
+            { key: "period", label: "Period" },
+            { key: "aumBillions", label: "MRPS AUM (MVR bn)", format: "number", digits: 1 },
+            { key: "activeContributors", label: "Active Contributors", format: "number", digits: 0 },
+          ],
+          csv: "maldex-mpao-mrps-aum-growth.csv",
+        };
+      case "mpao-portfolio-mix":
+        return {
+          data: MPAO_PORTFOLIO_ALLOCATION as unknown as Record<string, unknown>[],
+          columns: [
+            { key: "assetClass", label: "Asset Class" },
+            { key: "portfolioTier", label: "SAA Tier" },
+            { key: "sharePct", label: "Allocation (%)", format: "percent", digits: 1 },
+            { key: "estimatedMvrBillions", label: "Est. Value (MVR bn)", format: "number", digits: 2 },
+          ],
+          csv: "maldex-mpao-portfolio-allocation.csv",
+        };
       case "fx-reserves-compression-2026":
         return {
           data: RESERVE_COMPRESSION_2026 as unknown as Record<string, unknown>[],
@@ -171,6 +230,81 @@ export function EmbeddedMaldexChart({
 
   const renderChart = (h: number) => {
     switch (chartKey) {
+      case "hdfc-ownership-split":
+        return (
+          <DonutChart
+            data={HDFC_OWNERSHIP_SPLIT}
+            format="percent"
+            centerLabel="Pre-Deal"
+            height={h}
+          />
+        );
+      case "hdfc-funding-spread":
+        return (
+          <TimeSeriesChart
+            data={HDFC_FUNDING_SPREAD_DATA as unknown as Record<string, unknown>[]}
+            xKey="benchmark"
+            series={[
+              {
+                key: "ratePct",
+                label: "Published Rate / Yield (% p.a.)",
+                color: "rgb(var(--chart-1))",
+              },
+            ]}
+            kind="bar"
+            format="percent"
+            labelType="category"
+            height={h}
+            yWidth={46}
+            digits={2}
+            showLegend={false}
+          />
+        );
+      case "mpao-mrps-growth":
+        return (
+          <TimeSeriesChart
+            data={MPAO_AUM_SERIES as unknown as Record<string, unknown>[]}
+            xKey="period"
+            series={[
+              {
+                key: "aumBillions",
+                label: "MRPS Fund AUM (MVR bn)",
+                type: "bar",
+                yAxisId: "left",
+                format: "number",
+                color: "rgb(var(--chart-2))",
+              },
+              {
+                key: "activeContributors",
+                label: "Active Contributors",
+                type: "line",
+                yAxisId: "right",
+                format: "number",
+                color: "rgb(var(--chart-1))",
+              },
+            ]}
+            kind="mixed"
+            format="number"
+            rightFormat="number"
+            labelType="category"
+            height={h}
+            yWidth={42}
+            rightYWidth={52}
+            digits={1}
+          />
+        );
+      case "mpao-portfolio-mix":
+        return (
+          <DonutChart
+            data={MPAO_PORTFOLIO_ALLOCATION.map((item) => ({
+              name: item.assetClass,
+              value: Math.round(item.estimatedMvrBillions * 1e9),
+            }))}
+            format="compactCurrency"
+            centerLabel="MRPS AUM"
+            height={h}
+          />
+        );
       case "fx-reserves-compression-2026":
         return (
           <TimeSeriesChart

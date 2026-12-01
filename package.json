@@ -13,6 +13,7 @@
     "fetch:mse": "node scripts/fetch-mse.mjs",
     "fetch:disclosures": "node scripts/fetch-disclosures.mjs",
     "fetch:mma": "node scripts/fetch-mma.mjs",
+    "fetch:mpao": "node scripts/fetch-mpao.mjs",
     "fetch:worldbank": "node scripts/fetch-worldbank.mjs"
   },
   "dependencies": {

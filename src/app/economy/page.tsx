@@ -9,6 +9,7 @@ import { Notice } from "@/components/ui/notice";
 import { SourceLabel } from "@/components/ui/source-label";
 import { Stat, StatGrid } from "@/components/ui/stat";
 import { TimeSeriesChart } from "@/components/charts/time-series-chart";
+import { DonutChart } from "@/components/charts/donut-chart";
 import { ChartCard } from "@/components/charts/chart-card";
 import { CompanyMark } from "@/components/ui/company-mark";
 import { IndicatorCard } from "@/components/economy/indicator-card";
@@ -31,12 +32,19 @@ import {
   getLatestUsableReserves,
   getReserveSeries,
 } from "@/lib/data/mma";
+import {
+  MPAO_AUM_SERIES,
+  MPAO_META,
+  MPAO_PORTFOLIO_ALLOCATION,
+  MPAO_SCHEME_PARAMS,
+  getLatestMpaoAum,
+} from "@/lib/data/mpao";
 import { formatCompact, formatNumber, formatPercent } from "@/lib/format";
 
 export const metadata: Metadata = {
-  title: "Economy & Monetary Authority",
+  title: "Economy, MMA & Pension Office",
   description:
-    "Maldivian macroeconomic intelligence and Maldives Monetary Authority (MMA) central bank statistics: official reserves, usable reserves, currency peg, T-bill yield curve, and World Bank indicators.",
+    "Maldivian macroeconomic intelligence, Maldives Monetary Authority (MMA) central bank statistics, Maldives Pension Administration Office (MPAO) MRPS fund data, and World Bank indicators.",
 };
 
 export default async function EconomyPage() {
@@ -46,6 +54,11 @@ export default async function EconomyPage() {
   const reserveChartData = getReserveSeries();
   const latestMonetary = MMA_MONETARY_AGGREGATES.at(-1)!;
   const latestTourism = MMA_MONTHLY_TOURISM.at(-1)!;
+  const latestMpao = getLatestMpaoAum();
+  const mpaoSlices = MPAO_PORTFOLIO_ALLOCATION.map((item) => ({
+    name: item.assetClass,
+    value: Math.round(item.estimatedMvrBillions * 1e9),
+  }));
 
   return (
     <PageContainer>
@@ -70,6 +83,8 @@ export default async function EconomyPage() {
           <>
             <SourceLabel sourceId="mma-statistics" />
             <span className="h-3 w-px bg-line-strong" />
+            <SourceLabel sourceId="mpao-statistics" />
+            <span className="h-3 w-px bg-line-strong" />
             <SourceLabel sourceId="worldbank" />
             <span className="h-3 w-px bg-line-strong" />
             <span>{stats.indicators} World Bank series · {stats.fresh} current (≤2 yrs)</span>
@@ -88,6 +103,12 @@ export default async function EconomyPage() {
             className="shrink-0 rounded-md border border-accent/25 bg-accent-soft px-2.5 py-1 font-mono text-[10px] font-medium uppercase tracking-[0.08em] text-accent transition-colors hover:border-accent/50"
           >
             MMA Central Bank
+          </a>
+          <a
+            href="#mpao"
+            className="shrink-0 rounded-md border border-accent/25 bg-accent-soft px-2.5 py-1 font-mono text-[10px] font-medium uppercase tracking-[0.08em] text-accent transition-colors hover:border-accent/50"
+          >
+            MPAO Pension Office
           </a>
           <a
             href="#charts"
@@ -330,6 +351,143 @@ export default async function EconomyPage() {
                   </div>
                 ))}
               </div>
+            </div>
+          </ChartCard>
+        </div>
+      </section>
+
+      {/* Level 2B — Maldives Pension Administration Office (MPAO) Institutional Capital */}
+      <section id="mpao" className="mt-12 scroll-mt-28">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-3">
+            <CompanyMark code="MPAO" size="md" />
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <h2 className="text-lg font-semibold tracking-[-0.015em] text-ink">
+                  Maldives Pension Administration Office (MPAO)
+                </h2>
+                <Badge variant="accent">Institutional Capital</Badge>
+              </div>
+              <p className="mt-0.5 text-xs text-muted">
+                Maldives Retirement Pension Scheme (MRPS) assets under management, contributor coverage, and domestic capital market allocation.
+              </p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            <SourceLabel sourceId="mpao-statistics" />
+            <Link
+              href="/data-explorer?dataset=mpao-mrps-aum"
+              className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
+            >
+              Dataset <ArrowRight className="h-3 w-3" />
+            </Link>
+          </div>
+        </div>
+
+        {/* MPAO Headline Strip */}
+        <StatGrid columns="grid-cols-2 lg:grid-cols-4">
+          <Stat
+            label="MRPS Fund Size (AUM)"
+            value={`MVR ${latestMpao.aumBillions.toFixed(1)}B`}
+            sub={`Surpassed MVR 30B milestone (${latestMpao.period})`}
+            sparkline={MPAO_AUM_SERIES.map((d) => d.aumBillions)}
+            badge={<DataBadge status="official-reported" />}
+          />
+          <Stat
+            label="Active Contributors"
+            value={formatNumber(latestMpao.activeContributors)}
+            sub={`Ages ${MPAO_SCHEME_PARAMS.eligibleAgeRange} · Public & private`}
+            sparkline={MPAO_AUM_SERIES.map((d) => d.activeContributors)}
+            badge={<DataBadge status="official-reported" />}
+          />
+          <Stat
+            label="Mandatory Rate"
+            value={`${MPAO_SCHEME_PARAMS.totalMandatoryRatePct}%`}
+            sub={`${MPAO_SCHEME_PARAMS.employeeContributionPct}% employee + ${MPAO_SCHEME_PARAMS.employerContributionPct}% employer`}
+            trendLabel="Pensionable wage"
+            badge={<Badge variant="outline">Pension Act</Badge>}
+          />
+          <Stat
+            label="Basic Pension (65+)"
+            value={`MVR ${formatNumber(MPAO_SCHEME_PARAMS.oldAgeBasicPensionMvr)}`}
+            sub={`Monthly state floor · 5Y AUM target MVR ${MPAO_META.fiveYearTargetAumBillions}B`}
+            badge={<Badge variant="outline">Statutory</Badge>}
+          />
+        </StatGrid>
+
+        <div className="mt-5 grid gap-5 lg:grid-cols-2">
+          {/* MRPS AUM & Contributor Trajectory */}
+          <ChartCard
+            eyebrow="Retirement Savings Growth"
+            title="MRPS Fund Size (AUM) & Active Contributors"
+            description="Assets under management in MVR billions (bars, left axis) alongside active enrolled contributors (line, right axis)."
+            explanation="Compounding 14% monthly payroll contributions across more than 204,500 Maldivian workers makes MRPS the single largest non-bank pool of long-term local-currency savings in the Maldives."
+            tableData={MPAO_AUM_SERIES as unknown as Record<string, unknown>[]}
+            tableColumns={[
+              { key: "period", label: "Period" },
+              { key: "aumBillions", label: "MRPS AUM (MVR bn)", format: "number", digits: 1 },
+              { key: "activeContributors", label: "Active Contributors", format: "number", digits: 0 },
+            ]}
+            csvFilename="maldex-mpao-mrps-aum.csv"
+            expandable
+          >
+            <TimeSeriesChart
+              data={MPAO_AUM_SERIES as unknown as Record<string, unknown>[]}
+              xKey="period"
+              series={[
+                {
+                  key: "aumBillions",
+                  label: "MRPS Fund AUM (MVR bn)",
+                  type: "bar",
+                  yAxisId: "left",
+                  format: "number",
+                  color: "rgb(var(--chart-2))",
+                },
+                {
+                  key: "activeContributors",
+                  label: "Active Contributors",
+                  type: "line",
+                  yAxisId: "right",
+                  format: "number",
+                  color: "rgb(var(--chart-1))",
+                },
+              ]}
+              kind="mixed"
+              format="number"
+              rightFormat="number"
+              labelType="category"
+              height={220}
+              yWidth={42}
+              rightYWidth={52}
+              digits={1}
+            />
+          </ChartCard>
+
+          {/* MRPS Portfolio Asset Allocation */}
+          <ChartCard
+            eyebrow="Strategic Asset Allocation (SAA)"
+            title="MRPS Investment Portfolio Composition"
+            description="Distribution across Core Fixed Income (≥60% minimum) and Performance-Seeking domestic capital market assets (≤40% cap)."
+            explanation="Because capital controls and exchange-rate rules limit large offshore conversions, over four-fifths of MRPS assets anchor Government T-bills and Treasury bonds—while its equity and corporate bond sleeve acts as the cornerstone institutional buyer on the Maldives Stock Exchange (including BML, Dhiraagu, and HDFC issuances)."
+            tableData={MPAO_PORTFOLIO_ALLOCATION as unknown as Record<string, unknown>[]}
+            tableColumns={[
+              { key: "assetClass", label: "Asset Class" },
+              { key: "portfolioTier", label: "SAA Tier" },
+              { key: "sharePct", label: "Share (%)", format: "percent", digits: 1 },
+              { key: "estimatedMvrBillions", label: "Est. Value (MVR bn)", format: "number", digits: 2 },
+            ]}
+            csvFilename="maldex-mpao-portfolio-allocation.csv"
+            expandable
+          >
+            <DonutChart
+              data={mpaoSlices}
+              format="compactCurrency"
+              centerLabel="MRPS AUM"
+              height={200}
+            />
+            <div className="mt-3 border-t border-line/70 pt-2.5 text-[11px] leading-5 text-muted">
+              <strong className="font-medium text-ink">Housing Collateralization & Sovereign Link:</strong>{" "}
+              {MPAO_SCHEME_PARAMS.housingCollateralization}
             </div>
           </ChartCard>
         </div>

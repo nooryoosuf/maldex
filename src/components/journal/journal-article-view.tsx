@@ -154,6 +154,7 @@ export function JournalArticleView({ slug }: { slug: string }) {
             body={article.body}
             embeddedCharts={article.embeddedCharts}
             tableBlock={article.tableBlock}
+            tableBlocks={article.tableBlocks}
           />
 
           {/* Citations & Official References */}

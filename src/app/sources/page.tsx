@@ -92,7 +92,7 @@ export default function SourcesPage() {
           <p className="text-2xl font-semibold tracking-[-0.02em] text-ink">
             {SOURCE_LIST.filter((source) => source.verification === "official-reported").length}
           </p>
-          <p className="mt-1 text-xs text-muted">Primary regulatory sources (MSE, MMA, CMDA, World Bank).</p>
+          <p className="mt-1 text-xs text-muted">Primary regulatory sources (MSE, MMA, MPAO, CMDA, World Bank).</p>
         </div>
         <div className="rounded-md border border-line bg-surface p-4">
           <p className="mono-label mb-1">Derived Metrics</p>
