@@ -2,15 +2,15 @@
   "meta": {
     "source": "Maldives Pension Administration Office (MPAO)",
     "sourceUrl": "https://pension.gov.mv/",
-    "retrievedAt": "2026-12-01T08:00:00.000Z",
+    "retrievedAt": "2026-12-02T10:02:52.848Z",
     "verification": "official-reported",
     "schemeName": "Maldives Retirement Pension Scheme (MRPS)",
-    "fiveYearTargetAumBillions": 60.0
+    "fiveYearTargetAumBillions": 60
   },
   "schemeParameters": {
-    "employeeContributionPct": 7.0,
-    "employerContributionPct": 7.0,
-    "totalMandatoryRatePct": 14.0,
+    "employeeContributionPct": 7,
+    "employerContributionPct": 7,
+    "totalMandatoryRatePct": 14,
     "eligibleAgeRange": "16–65 years",
     "retirementAge": 65,
     "earlyEligibilityAge": 55,
@@ -29,13 +29,41 @@
     "housingCollateralization": "Members may pledge a regulated portion of their Retirement Savings Account (RSA) balance as collateral for licensed residential home-purchase mortgages (including HDFC, BML, and MIB)."
   },
   "aumSeries": [
-    { "period": "2020", "aumBillions": 15.4, "activeContributors": 158400 },
-    { "period": "2021", "aumBillions": 17.5, "activeContributors": 168900 },
-    { "period": "2022", "aumBillions": 19.6, "activeContributors": 179200 },
-    { "period": "2023", "aumBillions": 22.4, "activeContributors": 188500 },
-    { "period": "2024", "aumBillions": 25.3, "activeContributors": 195800 },
-    { "period": "2025", "aumBillions": 28.1, "activeContributors": 201100 },
-    { "period": "2026-Q3", "aumBillions": 30.3, "activeContributors": 204549 }
+    {
+      "period": "2020",
+      "aumBillions": 15.4,
+      "activeContributors": 158400
+    },
+    {
+      "period": "2021",
+      "aumBillions": 17.5,
+      "activeContributors": 168900
+    },
+    {
+      "period": "2022",
+      "aumBillions": 19.6,
+      "activeContributors": 179200
+    },
+    {
+      "period": "2023",
+      "aumBillions": 22.4,
+      "activeContributors": 188500
+    },
+    {
+      "period": "2024",
+      "aumBillions": 25.3,
+      "activeContributors": 195800
+    },
+    {
+      "period": "2025",
+      "aumBillions": 28.1,
+      "activeContributors": 201100
+    },
+    {
+      "period": "2026-Q3",
+      "aumBillions": 30.3,
+      "activeContributors": 204549
+    }
   ],
   "portfolioAllocation": [
     {

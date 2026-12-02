@@ -2,11 +2,31 @@
   "meta": {
     "source": "CMDA InformInvestor",
     "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures",
-    "retrievedAt": "2026-12-01T00:56:49.081Z",
+    "retrievedAt": "2026-12-02T10:02:48.559Z",
     "verification": "official-reported",
     "note": "Headline metadata and official detail links from the CMDA public disclosure listing. Document contents have not been extracted or verified by Maldex."
   },
   "disclosures": [
+    {
+      "id": "1233",
+      "title": "Public Directorship Application Notice",
+      "company": "Maldives Transport & Contracting Company",
+      "code": "MTCC",
+      "type": "Board & governance",
+      "publishedAt": "2026-12-01",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1233",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1232",
+      "title": "Book Closure Notice for EGM 2027",
+      "company": "Maldives Transport & Contracting Company",
+      "code": "MTCC",
+      "type": "EGM",
+      "publishedAt": "2026-12-01",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1232",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
     {
       "id": "1231",
       "title": "Delay in publication of Q1, Q2 & Q3 Reports",
