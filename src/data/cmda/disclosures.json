@@ -2,11 +2,41 @@
   "meta": {
     "source": "CMDA InformInvestor",
     "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures",
-    "retrievedAt": "2026-12-02T10:02:48.559Z",
+    "retrievedAt": "2026-12-03T14:25:31.183Z",
     "verification": "official-reported",
     "note": "Headline metadata and official detail links from the CMDA public disclosure listing. Document contents have not been extracted or verified by Maldex."
   },
   "disclosures": [
+    {
+      "id": "1237",
+      "title": "Appointment of Board Director and DMD",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "Board & governance",
+      "publishedAt": "2026-12-03",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1237",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1236",
+      "title": "Proposed Rights Issue – Board Decision and Convening of EGM",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "EGM",
+      "publishedAt": "2026-12-03",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1236",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1235",
+      "title": "Appointment of Director Representing the Majority Shareholder",
+      "company": "Amana Takaful Maldives",
+      "code": "ATM",
+      "type": "Board & governance",
+      "publishedAt": "2026-12-03",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1235",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
     {
       "id": "1233",
       "title": "Public Directorship Application Notice",

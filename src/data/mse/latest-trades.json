@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-02T10:02:43.058Z",
+    "retrievedAt": "2026-12-03T14:25:26.251Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
@@ -10,73 +10,73 @@
   "summary": [
     {
       "code": "BML",
-      "lastDate": "2026-12-02",
-      "lastPrice": 68.99,
-      "previousClose": 68.95,
-      "changePct": 0.05801305293689926,
-      "volume": 779,
-      "value": 53712.43,
-      "trades": 11
-    },
-    {
-      "code": "OMPL",
-      "lastDate": "2026-12-01",
-      "lastPrice": 84.39,
-      "previousClose": 84,
-      "changePct": 0.46428571428571497,
-      "volume": 2,
-      "value": 168.78,
-      "trades": 1
-    },
-    {
-      "code": "DHR",
-      "lastDate": "2026-12-01",
-      "lastPrice": 122.52,
-      "previousClose": 135,
-      "changePct": -9.244444444444447,
-      "volume": 603,
-      "value": 74773.93,
-      "trades": 14
+      "lastDate": "2026-12-03",
+      "lastPrice": 68.87,
+      "previousClose": 68.99,
+      "changePct": -0.1739382519205542,
+      "volume": 870,
+      "value": 59619.98999999999,
+      "trades": 23
     },
     {
       "code": "MIB",
-      "lastDate": "2026-12-02",
+      "lastDate": "2026-12-03",
       "lastPrice": 134,
-      "previousClose": 133.5,
-      "changePct": 0.37453183520599254,
-      "volume": 133,
-      "value": 17710.8,
-      "trades": 6
+      "previousClose": 134,
+      "changePct": 0,
+      "volume": 27,
+      "value": 3618,
+      "trades": 2
     },
     {
       "code": "MTCC",
-      "lastDate": "2026-12-02",
+      "lastDate": "2026-12-03",
       "lastPrice": 85.97,
-      "previousClose": 66.01,
-      "changePct": 30.237842751098302,
-      "volume": 12,
-      "value": 961.94,
-      "trades": 5
+      "previousClose": 85.97,
+      "changePct": 0,
+      "volume": 54,
+      "value": 4454.75,
+      "trades": 4
+    },
+    {
+      "code": "OMPL",
+      "lastDate": "2026-12-03",
+      "lastPrice": 84.38,
+      "previousClose": 84.39,
+      "changePct": -0.011849745230483606,
+      "volume": 7,
+      "value": 590.66,
+      "trades": 2
     },
     {
       "code": "MTDC",
-      "lastDate": "2026-12-02",
+      "lastDate": "2026-12-03",
       "lastPrice": 13,
       "previousClose": 13,
       "changePct": 0,
-      "volume": 20,
-      "value": 260,
-      "trades": 1
+      "volume": 114,
+      "value": 1482,
+      "trades": 3
+    },
+    {
+      "code": "DHR",
+      "lastDate": "2026-12-03",
+      "lastPrice": 147.99,
+      "previousClose": 122.52,
+      "changePct": 20.78844270323214,
+      "volume": 112,
+      "value": 15183.949999999999,
+      "trades": 8
     },
     {
       "code": "ATM",
-      "lastDate": "2026-12-02",
-      "lastPrice": 84.94,
+      "lastDate": "2026-12-03",
+      "lastPrice": 79.9,
       "previousClose": 84.94,
-      "changePct": 0,
-      "volume": 2,
-      "value": 169.88,
-      "trades": 1
+      "changePct": -5.933600188368251,
+      "volume": 100,
+      "value": 7990.7,
+      "trades": 2
     },
     {
       "code": "CPLC",
