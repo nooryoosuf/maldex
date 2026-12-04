@@ -2,23 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-03T14:25:26.251Z",
+    "retrievedAt": "2026-12-04T20:16:15.091Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Daily bars derived from trade history"
   },
   "bars": {
     "BML": [
-      {
-        "date": "2024-12-03",
-        "open": 710,
-        "high": 710,
-        "low": 710,
-        "close": 710,
-        "volume": 8,
-        "value": 5680,
-        "trades": 2
-      },
       {
         "date": "2024-12-04",
         "open": 695,
@@ -3991,16 +3981,6 @@
       }
     ],
     "MIB": [
-      {
-        "date": "2024-12-03",
-        "open": 100,
-        "high": 100,
-        "low": 100,
-        "close": 100,
-        "volume": 49,
-        "value": 4900,
-        "trades": 1
-      },
       {
         "date": "2024-12-05",
         "open": 105,

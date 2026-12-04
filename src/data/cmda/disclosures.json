@@ -2,11 +2,41 @@
   "meta": {
     "source": "CMDA InformInvestor",
     "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures",
-    "retrievedAt": "2026-12-03T14:25:31.183Z",
+    "retrievedAt": "2026-12-04T20:16:20.178Z",
     "verification": "official-reported",
     "note": "Headline metadata and official detail links from the CMDA public disclosure listing. Document contents have not been extracted or verified by Maldex."
   },
   "disclosures": [
+    {
+      "id": "1240",
+      "title": "Publication of proposed changes to Memorandum of Association (MOA)",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "General disclosure",
+      "publishedAt": "2026-12-04",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1240",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1239",
+      "title": "Publication of proposed changes to Memorandum of Association (MOA)",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "General disclosure",
+      "publishedAt": "2026-12-04",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1239",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1238",
+      "title": "Notice of Extra Ordinary General Meeting 2026",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "General disclosure",
+      "publishedAt": "2026-12-04",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1238",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
     {
       "id": "1237",
       "title": "Appointment of Board Director and DMD",
