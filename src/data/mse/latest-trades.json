@@ -2,22 +2,12 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-04T20:16:15.091Z",
+    "retrievedAt": "2026-12-05T19:50:35.882Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
   },
   "summary": [
-    {
-      "code": "BML",
-      "lastDate": "2026-12-03",
-      "lastPrice": 68.87,
-      "previousClose": 68.99,
-      "changePct": -0.1739382519205542,
-      "volume": 870,
-      "value": 59619.98999999999,
-      "trades": 23
-    },
     {
       "code": "MIB",
       "lastDate": "2026-12-03",
@@ -47,6 +37,16 @@
       "volume": 7,
       "value": 590.66,
       "trades": 2
+    },
+    {
+      "code": "BML",
+      "lastDate": "2026-12-03",
+      "lastPrice": 68.87,
+      "previousClose": 68.99,
+      "changePct": -0.1739382519205542,
+      "volume": 870,
+      "value": 59619.98999999999,
+      "trades": 23
     },
     {
       "code": "MTDC",
