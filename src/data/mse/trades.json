@@ -2,55 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-05T19:50:35.882Z",
+    "retrievedAt": "2026-12-06T19:50:50.330Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-12-05 to 2026-12-05"
+    "period": "2024-12-06 to 2026-12-06"
   },
   "trades": [
-    {
-      "date": "2024-12-05",
-      "code": "MIB",
-      "quantity": 1,
-      "price": 105,
-      "value": 105
-    },
-    {
-      "date": "2024-12-05",
-      "code": "MTCC",
-      "quantity": 14,
-      "price": 95,
-      "value": 1330
-    },
-    {
-      "date": "2024-12-05",
-      "code": "OMPL",
-      "quantity": 39,
-      "price": 85,
-      "value": 3315
-    },
-    {
-      "date": "2024-12-05",
-      "code": "BML",
-      "quantity": 1,
-      "price": 709.99,
-      "value": 709.99
-    },
-    {
-      "date": "2024-12-05",
-      "code": "BML",
-      "quantity": 4,
-      "price": 710,
-      "value": 2840
-    },
-    {
-      "date": "2024-12-05",
-      "code": "BML",
-      "quantity": 2,
-      "price": 710,
-      "value": 1420
-    },
     {
       "date": "2024-12-08",
       "code": "BML",
@@ -78044,6 +78002,902 @@
       "quantity": 96,
       "price": 13,
       "value": 1248
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 1,
+      "price": 68.87,
+      "value": 68.87
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 2,
+      "price": 68.87,
+      "value": 137.74
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 1,
+      "price": 68.87,
+      "value": 68.87
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 20,
+      "price": 68.87,
+      "value": 1377.4
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 9,
+      "price": 68.87,
+      "value": 619.83
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 2,
+      "price": 68.87,
+      "value": 137.74
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 1,
+      "price": 68.87,
+      "value": 68.87
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 1,
+      "price": 13,
+      "value": 13
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 30,
+      "price": 13,
+      "value": 390
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 2,
+      "price": 68.87,
+      "value": 137.74
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 5,
+      "price": 68.05,
+      "value": 340.25
+    },
+    {
+      "date": "2026-12-06",
+      "code": "OMPL",
+      "quantity": 55,
+      "price": 84.37,
+      "value": 4640.35
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 235,
+      "price": 13,
+      "value": 3055
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 967,
+      "price": 13.05,
+      "value": 12619.35
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 100,
+      "price": 13.15,
+      "value": 1315
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 10,
+      "price": 80,
+      "value": 800
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 7,
+      "price": 79.9,
+      "value": 559.3
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 1,
+      "price": 75,
+      "value": 75
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 10,
+      "price": 75,
+      "value": 750
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 1,
+      "price": 75,
+      "value": 75
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 7,
+      "price": 75,
+      "value": 525
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 25,
+      "price": 74.5,
+      "value": 1862.5
+    },
+    {
+      "date": "2026-12-06",
+      "code": "CPLC",
+      "quantity": 1,
+      "price": 77.38,
+      "value": 77.38
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 25,
+      "price": 135,
+      "value": 3375
+    },
+    {
+      "date": "2026-12-06",
+      "code": "CPLC",
+      "quantity": 14,
+      "price": 85.98,
+      "value": 1203.72
+    },
+    {
+      "date": "2026-12-06",
+      "code": "CPLC",
+      "quantity": 9,
+      "price": 87.5,
+      "value": 787.5
+    },
+    {
+      "date": "2026-12-06",
+      "code": "CPLC",
+      "quantity": 11,
+      "price": 87.98,
+      "value": 967.78
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 35,
+      "price": 74.5,
+      "value": 2607.5
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 8,
+      "price": 133.33,
+      "value": 1066.64
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 8,
+      "price": 133.19,
+      "value": 1065.52
+    },
+    {
+      "date": "2026-12-06",
+      "code": "CPLC",
+      "quantity": 4,
+      "price": 91.89,
+      "value": 367.56
+    },
+    {
+      "date": "2026-12-06",
+      "code": "CPLC",
+      "quantity": 1,
+      "price": 100,
+      "value": 100
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 1,
+      "price": 74.5,
+      "value": 74.5
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTCC",
+      "quantity": 49,
+      "price": 77.37,
+      "value": 3791.13
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 8,
+      "price": 133.5,
+      "value": 1068
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 2,
+      "price": 133.5,
+      "value": 267
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 20,
+      "price": 133,
+      "value": 2660
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 5,
+      "price": 133,
+      "value": 665
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 3,
+      "price": 130,
+      "value": 390
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 200,
+      "price": 128.01,
+      "value": 25602
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 5,
+      "price": 128,
+      "value": 640
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 126,
+      "price": 128,
+      "value": 16128
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 2,
+      "price": 128,
+      "value": 256
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 129,
+      "price": 128,
+      "value": 16512
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 35,
+      "price": 126,
+      "value": 4410
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 22,
+      "price": 126,
+      "value": 2772
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 4,
+      "price": 125.3,
+      "value": 501.2
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 12,
+      "price": 125.25,
+      "value": 1503
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 100,
+      "price": 125,
+      "value": 12500
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 50,
+      "price": 124,
+      "value": 6200
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 50,
+      "price": 123,
+      "value": 6150
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 34,
+      "price": 122.52,
+      "value": 4165.68
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 2,
+      "price": 122.52,
+      "value": 245.04
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 8,
+      "price": 122.52,
+      "value": 980.16
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 10,
+      "price": 122.5,
+      "value": 1225
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 50,
+      "price": 122,
+      "value": 6100
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 15,
+      "price": 122,
+      "value": 1830
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 2,
+      "price": 122,
+      "value": 244
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 5,
+      "price": 122,
+      "value": 610
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 50,
+      "price": 120.2,
+      "value": 6010
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 50,
+      "price": 120,
+      "value": 6000
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 1,
+      "price": 114,
+      "value": 114
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTCC",
+      "quantity": 1,
+      "price": 77.37,
+      "value": 77.37
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTCC",
+      "quantity": 3,
+      "price": 66.41,
+      "value": 199.23
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTCC",
+      "quantity": 1,
+      "price": 66.01,
+      "value": 66.01
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 45,
+      "price": 68.05,
+      "value": 3062.25
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 20,
+      "price": 68,
+      "value": 1360
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 100,
+      "price": 67.75,
+      "value": 6775
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 50,
+      "price": 67.55,
+      "value": 3377.5
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 4,
+      "price": 67.51,
+      "value": 270.04
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 3,
+      "price": 67.5,
+      "value": 202.5
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 10,
+      "price": 67,
+      "value": 670
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 6,
+      "price": 67,
+      "value": 402
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 12,
+      "price": 67,
+      "value": 804
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 10,
+      "price": 68.05,
+      "value": 680.5
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 33,
+      "price": 67,
+      "value": 2211
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 1,
+      "price": 67,
+      "value": 67
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 44,
+      "price": 66,
+      "value": 2904
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 6,
+      "price": 66,
+      "value": 396
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 2,
+      "price": 65.7,
+      "value": 131.4
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 4,
+      "price": 65.7,
+      "value": 262.8
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 22,
+      "price": 68.87,
+      "value": 1515.14
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 378,
+      "price": 68.97,
+      "value": 26070.66
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 78,
+      "price": 114.01,
+      "value": 8892.78
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 9,
+      "price": 114,
+      "value": 1026
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 10,
+      "price": 114,
+      "value": 1140
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 3,
+      "price": 112.6,
+      "value": 337.8
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 97,
+      "price": 112.6,
+      "value": 10922.2
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 12,
+      "price": 112.6,
+      "value": 1351.2
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 50,
+      "price": 112,
+      "value": 5600
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 41,
+      "price": 111,
+      "value": 4551
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTCC",
+      "quantity": 1,
+      "price": 85.5,
+      "value": 85.5
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTCC",
+      "quantity": 2,
+      "price": 66.01,
+      "value": 132.02
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 1,
+      "price": 170,
+      "value": 170
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 3,
+      "price": 67,
+      "value": 201
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 100,
+      "price": 65.71,
+      "value": 6571
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 21,
+      "price": 65.7,
+      "value": 1379.7
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 5,
+      "price": 65.69,
+      "value": 328.45
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 2,
+      "price": 65.5,
+      "value": 131
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 69,
+      "price": 65.31,
+      "value": 4506.39
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 9,
+      "price": 111,
+      "value": 999
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 100,
+      "price": 111,
+      "value": 11100
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 91,
+      "price": 105,
+      "value": 9555
+    },
+    {
+      "date": "2026-12-06",
+      "code": "STO",
+      "quantity": 1,
+      "price": 2550,
+      "value": 2550
+    },
+    {
+      "date": "2026-12-06",
+      "code": "STO",
+      "quantity": 1,
+      "price": 2575,
+      "value": 2575
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 1000,
+      "price": 13,
+      "value": 13000
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 1,
+      "price": 170,
+      "value": 170
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 12,
+      "price": 67,
+      "value": 804
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 4,
+      "price": 133,
+      "value": 532
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 288,
+      "price": 67,
+      "value": 19296
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTCC",
+      "quantity": 3,
+      "price": 85.49,
+      "value": 256.47
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 100,
+      "price": 67.1,
+      "value": 6710
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 10,
+      "price": 67.1,
+      "value": 671
+    },
+    {
+      "date": "2026-12-06",
+      "code": "ATM",
+      "quantity": 5,
+      "price": 84.98,
+      "value": 424.9
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 1,
+      "price": 67.1,
+      "value": 67.1
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 71,
+      "price": 128,
+      "value": 9088
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 14,
+      "price": 67.1,
+      "value": 939.4
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 1,
+      "price": 133,
+      "value": 133
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 1,
+      "price": 169,
+      "value": 169
+    },
+    {
+      "date": "2026-12-06",
+      "code": "STO",
+      "quantity": 2,
+      "price": 2575,
+      "value": 5150
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 6,
+      "price": 67,
+      "value": 402
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 80,
+      "price": 67,
+      "value": 5360
+    },
+    {
+      "date": "2026-12-06",
+      "code": "BML",
+      "quantity": 1,
+      "price": 67,
+      "value": 67
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 100,
+      "price": 13,
+      "value": 1300
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MIB",
+      "quantity": 8,
+      "price": 133,
+      "value": 1064
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 99,
+      "price": 13,
+      "value": 1287
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MTDC",
+      "quantity": 1,
+      "price": 13,
+      "value": 13
+    },
+    {
+      "date": "2026-12-06",
+      "code": "DHR",
+      "quantity": 1,
+      "price": 169,
+      "value": 169
     }
   ]
 }
