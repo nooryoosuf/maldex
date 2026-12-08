@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-08T01:12:08.812Z",
+    "retrievedAt": "2026-12-08T23:02:27.692Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Market capitalisation",
@@ -109897,6 +109897,21 @@
         "MTDC": 475177714.76,
         "OMPL": 12469919832.37,
         "STO": 2901793250
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "total": 43374067982.24,
+      "bySecurity": {
+        "ATM": 1981060872.1,
+        "BML": 10817659200,
+        "CPLC": 735157556,
+        "DHR": 10260000000,
+        "MIB": 3187257885,
+        "MTCC": 618504785.55,
+        "MTDC": 474836841.22,
+        "OMPL": 12469919832.37,
+        "STO": 2829671010
       }
     },
     {
