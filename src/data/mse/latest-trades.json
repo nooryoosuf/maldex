@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-06T19:50:50.330Z",
+    "retrievedAt": "2026-12-08T01:12:08.812Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
@@ -10,93 +10,93 @@
   "summary": [
     {
       "code": "BML",
-      "lastDate": "2026-12-06",
+      "lastDate": "2026-12-07",
       "lastPrice": 67,
-      "previousClose": 68.87,
-      "changePct": -2.7152606359808398,
-      "volume": 1505,
-      "value": 101553.14,
-      "trades": 42
+      "previousClose": 67,
+      "changePct": 0,
+      "volume": 723,
+      "value": 48441,
+      "trades": 13
     },
     {
       "code": "MTCC",
-      "lastDate": "2026-12-06",
-      "lastPrice": 85.49,
-      "previousClose": 85.97,
-      "changePct": -0.5583343026637245,
-      "volume": 60,
-      "value": 4607.7300000000005,
-      "trades": 7
+      "lastDate": "2026-12-07",
+      "lastPrice": 76.95,
+      "previousClose": 85.49,
+      "changePct": -9.989472452918461,
+      "volume": 14,
+      "value": 1077.27,
+      "trades": 3
     },
     {
       "code": "MIB",
-      "lastDate": "2026-12-06",
-      "lastPrice": 133,
-      "previousClose": 134,
-      "changePct": -0.7462686567164178,
-      "volume": 584,
-      "value": 75005,
-      "trades": 14
+      "lastDate": "2026-12-07",
+      "lastPrice": 128,
+      "previousClose": 133,
+      "changePct": -3.7593984962406015,
+      "volume": 213,
+      "value": 27532,
+      "trades": 7
     },
     {
       "code": "MTDC",
-      "lastDate": "2026-12-06",
-      "lastPrice": 13,
+      "lastDate": "2026-12-07",
+      "lastPrice": 13.94,
       "previousClose": 13,
-      "changePct": 0,
-      "volume": 2533,
-      "value": 32992.35,
-      "trades": 9
+      "changePct": 7.230769230769226,
+      "volume": 41,
+      "value": 571.54,
+      "trades": 2
     },
     {
       "code": "DHR",
-      "lastDate": "2026-12-06",
-      "lastPrice": 169,
-      "previousClose": 147.99,
-      "changePct": 14.196905196297042,
-      "volume": 1045,
-      "value": 123220.22,
-      "trades": 36
-    },
-    {
-      "code": "OMPL",
-      "lastDate": "2026-12-06",
-      "lastPrice": 84.37,
-      "previousClose": 84.38,
-      "changePct": -0.011851149561496688,
-      "volume": 55,
-      "value": 4640.35,
-      "trades": 1
-    },
-    {
-      "code": "ATM",
-      "lastDate": "2026-12-06",
-      "lastPrice": 84.98,
-      "previousClose": 79.9,
-      "changePct": 6.357947434292864,
-      "volume": 102,
-      "value": 7753.7,
-      "trades": 10
-    },
-    {
-      "code": "CPLC",
-      "lastDate": "2026-12-06",
-      "lastPrice": 100,
-      "previousClose": 85.98,
-      "changePct": 16.30611770179111,
-      "volume": 40,
-      "value": 3503.94,
+      "lastDate": "2026-12-07",
+      "lastPrice": 149.38,
+      "previousClose": 169,
+      "changePct": -11.609467455621305,
+      "volume": 121,
+      "value": 18438.86,
       "trades": 6
     },
     {
+      "code": "OMPL",
+      "lastDate": "2026-12-07",
+      "lastPrice": 84.37,
+      "previousClose": 84.37,
+      "changePct": 0,
+      "volume": 127,
+      "value": 10189.74,
+      "trades": 5
+    },
+    {
+      "code": "ATM",
+      "lastDate": "2026-12-07",
+      "lastPrice": 79,
+      "previousClose": 84.98,
+      "changePct": -7.036949870557782,
+      "volume": 28,
+      "value": 2212,
+      "trades": 2
+    },
+    {
+      "code": "CPLC",
+      "lastDate": "2026-12-07",
+      "lastPrice": 103,
+      "previousClose": 100,
+      "changePct": 3,
+      "volume": 2,
+      "value": 206.97,
+      "trades": 2
+    },
+    {
       "code": "STO",
-      "lastDate": "2026-12-06",
+      "lastDate": "2026-12-07",
       "lastPrice": 2575,
       "previousClose": 2575,
       "changePct": 0,
-      "volume": 4,
-      "value": 10275,
-      "trades": 3
+      "volume": 3,
+      "value": 7725,
+      "trades": 2
     },
     {
       "code": "EURMB1",
@@ -110,12 +110,12 @@
     },
     {
       "code": "REEFS1",
-      "lastDate": "2026-11-18",
-      "lastPrice": 880,
-      "previousClose": 900,
-      "changePct": -2.2222222222222223,
-      "volume": 1,
-      "value": 880,
+      "lastDate": "2026-12-07",
+      "lastPrice": 900,
+      "previousClose": 880,
+      "changePct": 2.272727272727273,
+      "volume": 2,
+      "value": 1800,
       "trades": 1
     },
     {
