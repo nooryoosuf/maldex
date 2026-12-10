@@ -2,83 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-08T23:02:27.692Z",
+    "retrievedAt": "2026-12-10T02:20:48.500Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-12-08 to 2026-12-08"
+    "period": "2024-12-10 to 2026-12-10"
   },
   "trades": [
-    {
-      "date": "2024-12-08",
-      "code": "BML",
-      "quantity": 10,
-      "price": 691,
-      "value": 6910
-    },
-    {
-      "date": "2024-12-08",
-      "code": "BML",
-      "quantity": 20,
-      "price": 690,
-      "value": 13800
-    },
-    {
-      "date": "2024-12-08",
-      "code": "MTCC",
-      "quantity": 25,
-      "price": 95,
-      "value": 2375
-    },
-    {
-      "date": "2024-12-08",
-      "code": "BML",
-      "quantity": 10,
-      "price": 691,
-      "value": 6910
-    },
-    {
-      "date": "2024-12-08",
-      "code": "BML",
-      "quantity": 201,
-      "price": 690,
-      "value": 138690
-    },
-    {
-      "date": "2024-12-08",
-      "code": "MIB",
-      "quantity": 1,
-      "price": 104.99,
-      "value": 104.99
-    },
-    {
-      "date": "2024-12-09",
-      "code": "MTDC",
-      "quantity": 28,
-      "price": 14.5,
-      "value": 406
-    },
-    {
-      "date": "2024-12-09",
-      "code": "MIB",
-      "quantity": 6,
-      "price": 104.99,
-      "value": 629.94
-    },
-    {
-      "date": "2024-12-09",
-      "code": "MIB",
-      "quantity": 11,
-      "price": 105,
-      "value": 1155
-    },
-    {
-      "date": "2024-12-09",
-      "code": "BML",
-      "quantity": 2,
-      "price": 710,
-      "value": 1420
-    },
     {
       "date": "2024-12-10",
       "code": "MTDC",
@@ -79423,6 +79353,230 @@
       "quantity": 4,
       "price": 900,
       "value": 3600
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 22,
+      "price": 67,
+      "value": 1474
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 18,
+      "price": 67.15,
+      "value": 1208.7
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MIB",
+      "quantity": 100,
+      "price": 133,
+      "value": 13300
+    },
+    {
+      "date": "2026-12-09",
+      "code": "OMPL",
+      "quantity": 4,
+      "price": 84.37,
+      "value": 337.48
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTCC",
+      "quantity": 2,
+      "price": 76.95,
+      "value": 153.9
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTDC",
+      "quantity": 13,
+      "price": 13.93,
+      "value": 181.09
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTDC",
+      "quantity": 14,
+      "price": 13.93,
+      "value": 195.02
+    },
+    {
+      "date": "2026-12-09",
+      "code": "ATM",
+      "quantity": 2,
+      "price": 93.46,
+      "value": 186.92
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MIB",
+      "quantity": 100,
+      "price": 133,
+      "value": 13300
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 22,
+      "price": 67,
+      "value": 1474
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 100,
+      "price": 67,
+      "value": 6700
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 22,
+      "price": 67,
+      "value": 1474
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 50,
+      "price": 67,
+      "value": 3350
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTCC",
+      "quantity": 37,
+      "price": 76.8,
+      "value": 2841.6
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 2,
+      "price": 67.15,
+      "value": 134.3
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MIB",
+      "quantity": 2,
+      "price": 130,
+      "value": 260
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MIB",
+      "quantity": 2,
+      "price": 128.6,
+      "value": 257.2
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MIB",
+      "quantity": 7,
+      "price": 128.5,
+      "value": 899.5
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MIB",
+      "quantity": 2,
+      "price": 128,
+      "value": 256
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MIB",
+      "quantity": 12,
+      "price": 128,
+      "value": 1536
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTCC",
+      "quantity": 3,
+      "price": 76.8,
+      "value": 230.4
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTCC",
+      "quantity": 3,
+      "price": 76.8,
+      "value": 230.4
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 20,
+      "price": 67.15,
+      "value": 1343
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 145,
+      "price": 67.15,
+      "value": 9736.75
+    },
+    {
+      "date": "2026-12-09",
+      "code": "DHR",
+      "quantity": 20,
+      "price": 140,
+      "value": 2800
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTDC",
+      "quantity": 5,
+      "price": 13,
+      "value": 65
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTDC",
+      "quantity": 90,
+      "price": 12.65,
+      "value": 1138.5
+    },
+    {
+      "date": "2026-12-09",
+      "code": "DHR",
+      "quantity": 5,
+      "price": 140,
+      "value": 700
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MIB",
+      "quantity": 4,
+      "price": 133,
+      "value": 532
+    },
+    {
+      "date": "2026-12-09",
+      "code": "MTDC",
+      "quantity": 3,
+      "price": 12.65,
+      "value": 37.95
+    },
+    {
+      "date": "2026-12-09",
+      "code": "BML",
+      "quantity": 100,
+      "price": 67.15,
+      "value": 6715
+    },
+    {
+      "date": "2026-12-09",
+      "code": "REEFS1",
+      "quantity": 2,
+      "price": 900,
+      "value": 1800
     }
   ]
 }
