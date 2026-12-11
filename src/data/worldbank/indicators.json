@@ -3,7 +3,7 @@
     "source": "World Bank Open Data",
     "sourceUrl": "https://data.worldbank.org/country/maldives",
     "apiUrl": "https://api.worldbank.org/v2/country/MDV/indicator",
-    "retrievedAt": "2026-12-10T02:20:59.939Z",
+    "retrievedAt": "2026-12-11T05:14:00.973Z",
     "verification": "official-reported",
     "note": "Annual indicators published by the World Bank. Values may lag current conditions; the latest available period is shown. Not a live or monthly series."
   },

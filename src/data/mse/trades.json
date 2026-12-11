@@ -2,48 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-10T02:20:48.500Z",
+    "retrievedAt": "2026-12-11T05:13:50.042Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-12-10 to 2026-12-10"
+    "period": "2024-12-11 to 2026-12-11"
   },
   "trades": [
-    {
-      "date": "2024-12-10",
-      "code": "MTDC",
-      "quantity": 700,
-      "price": 15,
-      "value": 10500
-    },
-    {
-      "date": "2024-12-10",
-      "code": "DHR",
-      "quantity": 11,
-      "price": 169,
-      "value": 1859
-    },
-    {
-      "date": "2024-12-10",
-      "code": "OMPL",
-      "quantity": 21,
-      "price": 85,
-      "value": 1785
-    },
-    {
-      "date": "2024-12-10",
-      "code": "MTDC",
-      "quantity": 20,
-      "price": 15,
-      "value": 300
-    },
-    {
-      "date": "2024-12-10",
-      "code": "MTCC",
-      "quantity": 7,
-      "price": 95,
-      "value": 665
-    },
     {
       "date": "2024-12-11",
       "code": "DHR",

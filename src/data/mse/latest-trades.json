@@ -2,22 +2,12 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-10T02:20:48.500Z",
+    "retrievedAt": "2026-12-11T05:13:50.042Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
   },
   "summary": [
-    {
-      "code": "MTDC",
-      "lastDate": "2026-12-09",
-      "lastPrice": 12.65,
-      "previousClose": 13.93,
-      "changePct": -9.18880114860014,
-      "volume": 125,
-      "value": 1617.5600000000002,
-      "trades": 5
-    },
     {
       "code": "DHR",
       "lastDate": "2026-12-09",
@@ -29,24 +19,14 @@
       "trades": 2
     },
     {
-      "code": "OMPL",
+      "code": "MTDC",
       "lastDate": "2026-12-09",
-      "lastPrice": 84.37,
-      "previousClose": 84.37,
-      "changePct": 0,
-      "volume": 4,
-      "value": 337.48,
-      "trades": 1
-    },
-    {
-      "code": "MTCC",
-      "lastDate": "2026-12-09",
-      "lastPrice": 76.8,
-      "previousClose": 76.95,
-      "changePct": -0.19493177387914967,
-      "volume": 45,
-      "value": 3456.3,
-      "trades": 4
+      "lastPrice": 12.65,
+      "previousClose": 13.93,
+      "changePct": -9.18880114860014,
+      "volume": 125,
+      "value": 1617.5600000000002,
+      "trades": 5
     },
     {
       "code": "BML",
@@ -69,6 +49,16 @@
       "trades": 8
     },
     {
+      "code": "MTCC",
+      "lastDate": "2026-12-09",
+      "lastPrice": 76.8,
+      "previousClose": 76.95,
+      "changePct": -0.19493177387914967,
+      "volume": 45,
+      "value": 3456.3,
+      "trades": 4
+    },
+    {
       "code": "ATM",
       "lastDate": "2026-12-09",
       "lastPrice": 93.46,
@@ -76,6 +66,16 @@
       "changePct": 0,
       "volume": 2,
       "value": 186.92,
+      "trades": 1
+    },
+    {
+      "code": "OMPL",
+      "lastDate": "2026-12-09",
+      "lastPrice": 84.37,
+      "previousClose": 84.37,
+      "changePct": 0,
+      "volume": 4,
+      "value": 337.48,
       "trades": 1
     },
     {
