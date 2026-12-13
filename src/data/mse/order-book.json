@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-12T05:02:01.264Z",
+    "retrievedAt": "2026-12-13T03:53:15.411Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Equity order book snapshot"
@@ -23,20 +23,14 @@
     {
       "code": "ATM",
       "side": "SELL",
-      "quantity": 30,
-      "price": 93.46
-    },
-    {
-      "code": "ATM",
-      "side": "SELL",
       "quantity": 9,
       "price": 93.47
     },
     {
-      "code": "BML",
-      "side": "BUY",
-      "quantity": 35,
-      "price": 66.81
+      "code": "ATM",
+      "side": "SELL",
+      "quantity": 5,
+      "price": 102.81
     },
     {
       "code": "BML",
@@ -46,21 +40,27 @@
     },
     {
       "code": "BML",
+      "side": "BUY",
+      "quantity": 11,
+      "price": 67.15
+    },
+    {
+      "code": "BML",
       "side": "SELL",
-      "quantity": 191,
+      "quantity": 84,
       "price": 67.2
     },
     {
       "code": "BML",
       "side": "SELL",
-      "quantity": 22,
-      "price": 68.97
+      "quantity": 6000,
+      "price": 67.5
     },
     {
       "code": "CPLC",
       "side": "SELL",
-      "quantity": 97,
-      "price": 94.97
+      "quantity": 15,
+      "price": 92.7
     },
     {
       "code": "CPLC",
@@ -71,20 +71,14 @@
     {
       "code": "DHR",
       "side": "BUY",
-      "quantity": 99,
-      "price": 121.51
+      "quantity": 30,
+      "price": 115
     },
     {
       "code": "DHR",
       "side": "BUY",
-      "quantity": 6,
-      "price": 125
-    },
-    {
-      "code": "DHR",
-      "side": "SELL",
-      "quantity": 65,
-      "price": 144.99
+      "quantity": 2,
+      "price": 115.02
     },
     {
       "code": "DHR",
@@ -93,10 +87,10 @@
       "price": 145
     },
     {
-      "code": "MIB",
-      "side": "BUY",
-      "quantity": 2,
-      "price": 127
+      "code": "DHR",
+      "side": "SELL",
+      "quantity": 41,
+      "price": 151
     },
     {
       "code": "MIB",
@@ -106,8 +100,14 @@
     },
     {
       "code": "MIB",
+      "side": "BUY",
+      "quantity": 10,
+      "price": 129
+    },
+    {
+      "code": "MIB",
       "side": "SELL",
-      "quantity": 246,
+      "quantity": 196,
       "price": 133
     },
     {
@@ -125,13 +125,13 @@
     {
       "code": "MTCC",
       "side": "BUY",
-      "quantity": 64,
+      "quantity": 62,
       "price": 72
     },
     {
       "code": "MTCC",
       "side": "SELL",
-      "quantity": 34,
+      "quantity": 23,
       "price": 76.8
     },
     {
@@ -143,14 +143,14 @@
     {
       "code": "MTDC",
       "side": "SELL",
-      "quantity": 199,
-      "price": 13.94
+      "quantity": 225,
+      "price": 13
     },
     {
       "code": "MTDC",
       "side": "SELL",
-      "quantity": 5,
-      "price": 13.95
+      "quantity": 199,
+      "price": 13.94
     },
     {
       "code": "OMPL",
@@ -191,14 +191,14 @@
     {
       "code": "STO",
       "side": "SELL",
-      "quantity": 1,
-      "price": 2666.66
+      "quantity": 2,
+      "price": 2675
     },
     {
       "code": "STO",
       "side": "SELL",
-      "quantity": 1,
-      "price": 2670
+      "quantity": 2,
+      "price": 2690
     }
   ]
 }
