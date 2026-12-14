@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-13T03:53:15.411Z",
+    "retrievedAt": "2026-12-14T03:10:47.914Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Daily bars derived from trade history"
@@ -3385,9 +3385,9 @@
         "high": 13,
         "low": 13,
         "close": 13,
-        "volume": 275,
-        "value": 3575,
-        "trades": 1
+        "volume": 500,
+        "value": 6500,
+        "trades": 3
       }
     ],
     "BML": [
@@ -7344,12 +7344,12 @@
       {
         "date": "2026-12-13",
         "open": 67.2,
-        "high": 67.2,
-        "low": 67.15,
-        "close": 67.15,
-        "volume": 137,
-        "value": 9204.9,
-        "trades": 6
+        "high": 67.5,
+        "low": 65,
+        "close": 67,
+        "volume": 1333,
+        "value": 87848.15000000001,
+        "trades": 48
       }
     ],
     "DHR": [
@@ -10886,12 +10886,12 @@
       {
         "date": "2026-12-13",
         "open": 125,
-        "high": 135,
+        "high": 145,
         "low": 107.5,
-        "close": 109.51,
-        "volume": 340,
-        "value": 39244.75,
-        "trades": 9
+        "close": 115.03,
+        "volume": 357,
+        "value": 41579.78,
+        "trades": 13
       }
     ],
     "MIB": [
@@ -14811,9 +14811,9 @@
         "high": 133,
         "low": 133,
         "close": 133,
-        "volume": 50,
-        "value": 6650,
-        "trades": 1
+        "volume": 159,
+        "value": 21147,
+        "trades": 3
       }
     ],
     "MTCC": [
@@ -19311,6 +19311,16 @@
       },
       {
         "date": "2026-12-09",
+        "open": 93.46,
+        "high": 93.46,
+        "low": 93.46,
+        "close": 93.46,
+        "volume": 2,
+        "value": 186.92,
+        "trades": 1
+      },
+      {
+        "date": "2026-12-13",
         "open": 93.46,
         "high": 93.46,
         "low": 93.46,

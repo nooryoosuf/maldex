@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-13T03:53:15.411Z",
+    "retrievedAt": "2026-12-14T03:10:47.914Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
@@ -14,29 +14,29 @@
       "lastPrice": 13,
       "previousClose": 12.65,
       "changePct": 2.7667984189723294,
-      "volume": 275,
-      "value": 3575,
-      "trades": 1
+      "volume": 500,
+      "value": 6500,
+      "trades": 3
     },
     {
       "code": "BML",
       "lastDate": "2026-12-13",
-      "lastPrice": 67.15,
+      "lastPrice": 67,
       "previousClose": 67.15,
-      "changePct": 0,
-      "volume": 137,
-      "value": 9204.9,
-      "trades": 6
+      "changePct": -0.2233804914370896,
+      "volume": 1333,
+      "value": 87848.15000000001,
+      "trades": 48
     },
     {
       "code": "DHR",
       "lastDate": "2026-12-13",
-      "lastPrice": 109.51,
+      "lastPrice": 115.03,
       "previousClose": 140,
-      "changePct": -21.778571428571425,
-      "volume": 340,
-      "value": 39244.75,
-      "trades": 9
+      "changePct": -17.835714285714285,
+      "volume": 357,
+      "value": 41579.78,
+      "trades": 13
     },
     {
       "code": "MIB",
@@ -44,9 +44,9 @@
       "lastPrice": 133,
       "previousClose": 133,
       "changePct": 0,
-      "volume": 50,
-      "value": 6650,
-      "trades": 1
+      "volume": 159,
+      "value": 21147,
+      "trades": 3
     },
     {
       "code": "MTCC",
@@ -60,7 +60,7 @@
     },
     {
       "code": "ATM",
-      "lastDate": "2026-12-09",
+      "lastDate": "2026-12-13",
       "lastPrice": 93.46,
       "previousClose": 93.46,
       "changePct": 0,
