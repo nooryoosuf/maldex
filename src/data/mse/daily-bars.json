@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-14T03:10:47.914Z",
+    "retrievedAt": "2026-12-15T09:26:02.162Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Daily bars derived from trade history"
@@ -3388,6 +3388,26 @@
         "volume": 500,
         "value": 6500,
         "trades": 3
+      },
+      {
+        "date": "2026-12-14",
+        "open": 13,
+        "high": 13,
+        "low": 13,
+        "close": 13,
+        "volume": 782,
+        "value": 10166,
+        "trades": 7
+      },
+      {
+        "date": "2026-12-15",
+        "open": 13,
+        "high": 13,
+        "low": 12.8,
+        "close": 12.8,
+        "volume": 358,
+        "value": 4626,
+        "trades": 4
       }
     ],
     "BML": [
@@ -7350,6 +7370,26 @@
         "volume": 1333,
         "value": 87848.15000000001,
         "trades": 48
+      },
+      {
+        "date": "2026-12-14",
+        "open": 67,
+        "high": 67.2,
+        "low": 67,
+        "close": 67,
+        "volume": 230,
+        "value": 15415.8,
+        "trades": 8
+      },
+      {
+        "date": "2026-12-15",
+        "open": 67.15,
+        "high": 67.2,
+        "low": 67,
+        "close": 67.15,
+        "volume": 729,
+        "value": 48915.15,
+        "trades": 17
       }
     ],
     "DHR": [
@@ -10892,6 +10932,26 @@
         "volume": 357,
         "value": 41579.78,
         "trades": 13
+      },
+      {
+        "date": "2026-12-14",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 1,
+        "value": 145,
+        "trades": 1
+      },
+      {
+        "date": "2026-12-15",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 3,
+        "value": 435,
+        "trades": 2
       }
     ],
     "MIB": [
@@ -14814,6 +14874,26 @@
         "volume": 159,
         "value": 21147,
         "trades": 3
+      },
+      {
+        "date": "2026-12-14",
+        "open": 133,
+        "high": 133,
+        "low": 133,
+        "close": 133,
+        "volume": 16,
+        "value": 2128,
+        "trades": 3
+      },
+      {
+        "date": "2026-12-15",
+        "open": 133,
+        "high": 133,
+        "low": 132,
+        "close": 133,
+        "volume": 83,
+        "value": 10989,
+        "trades": 5
       }
     ],
     "MTCC": [
@@ -17206,6 +17286,26 @@
         "volume": 13,
         "value": 988.8,
         "trades": 4
+      },
+      {
+        "date": "2026-12-14",
+        "open": 72,
+        "high": 72,
+        "low": 72,
+        "close": 72,
+        "volume": 2,
+        "value": 144,
+        "trades": 1
+      },
+      {
+        "date": "2026-12-15",
+        "open": 76.8,
+        "high": 76.8,
+        "low": 76.8,
+        "close": 76.8,
+        "volume": 13,
+        "value": 998.4,
+        "trades": 2
       }
     ],
     "ATM": [
@@ -24382,6 +24482,16 @@
         "volume": 2,
         "value": 206.97,
         "trades": 2
+      },
+      {
+        "date": "2026-12-14",
+        "open": 92.7,
+        "high": 92.7,
+        "low": 92.7,
+        "close": 92.7,
+        "volume": 1,
+        "value": 92.7,
+        "trades": 1
       }
     ],
     "STO": [
@@ -25963,6 +26073,16 @@
         "close": 2670,
         "volume": 2,
         "value": 5336.66,
+        "trades": 2
+      },
+      {
+        "date": "2026-12-14",
+        "open": 2675,
+        "high": 2690,
+        "low": 2675,
+        "close": 2690,
+        "volume": 4,
+        "value": 10730,
         "trades": 2
       }
     ],
