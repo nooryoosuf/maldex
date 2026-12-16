@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-16T05:32:35.824Z",
+    "retrievedAt": "2026-12-16T20:45:22.637Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Daily bars derived from trade history"
@@ -7385,11 +7385,11 @@
         "date": "2026-12-16",
         "open": 67.15,
         "high": 67.15,
-        "low": 67.15,
-        "close": 67.15,
-        "volume": 4,
-        "value": 268.6,
-        "trades": 3
+        "low": 65.51,
+        "close": 65.51,
+        "volume": 39,
+        "value": 2569.65,
+        "trades": 6
       }
     ],
     "MIB": [
@@ -14901,9 +14901,9 @@
         "high": 139.99,
         "low": 139.99,
         "close": 139.99,
-        "volume": 3,
-        "value": 419.97,
-        "trades": 2
+        "volume": 4,
+        "value": 559.96,
+        "trades": 3
       }
     ],
     "MTCC": [
@@ -26121,9 +26121,9 @@
         "high": 2511,
         "low": 2500,
         "close": 2500,
-        "volume": 83,
-        "value": 207583,
-        "trades": 13
+        "volume": 100,
+        "value": 250083,
+        "trades": 16
       }
     ],
     "EURMB1": [

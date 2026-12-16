@@ -2,11 +2,31 @@
   "meta": {
     "source": "CMDA InformInvestor",
     "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures",
-    "retrievedAt": "2026-12-16T05:32:41.170Z",
+    "retrievedAt": "2026-12-16T20:45:28.933Z",
     "verification": "official-reported",
     "note": "Headline metadata and official detail links from the CMDA public disclosure listing. Document contents have not been extracted or verified by Maldex."
   },
   "disclosures": [
+    {
+      "id": "1242",
+      "title": "Announcement - Revision to proposed amendments to MOA and AOA after Shareholder Comments",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "General disclosure",
+      "publishedAt": "2026-12-17",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1242",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1241",
+      "title": "Publication of proposed changes to Article of Association (AOA)",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "General disclosure",
+      "publishedAt": "2026-12-17",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1241",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
     {
       "id": "1240",
       "title": "Publication of proposed changes to Memorandum of Association (MOA)",
