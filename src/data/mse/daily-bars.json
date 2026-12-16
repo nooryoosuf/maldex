@@ -2,23 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-15T09:26:02.162Z",
+    "retrievedAt": "2026-12-16T05:32:35.824Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Daily bars derived from trade history"
   },
   "bars": {
     "MTDC": [
-      {
-        "date": "2024-12-15",
-        "open": 15,
-        "high": 15,
-        "low": 13.5,
-        "close": 15,
-        "volume": 2000,
-        "value": 29998.5,
-        "trades": 3
-      },
       {
         "date": "2024-12-16",
         "open": 13.5,
@@ -3408,19 +3398,19 @@
         "volume": 358,
         "value": 4626,
         "trades": 4
+      },
+      {
+        "date": "2026-12-16",
+        "open": 14.08,
+        "high": 16.8,
+        "low": 12.8,
+        "close": 12.8,
+        "volume": 54,
+        "value": 764.1999999999999,
+        "trades": 4
       }
     ],
     "BML": [
-      {
-        "date": "2024-12-15",
-        "open": 699,
-        "high": 699,
-        "low": 698,
-        "close": 698,
-        "volume": 12,
-        "value": 8386,
-        "trades": 2
-      },
       {
         "date": "2024-12-16",
         "open": 698.01,
@@ -7390,3568 +7380,16 @@
         "volume": 729,
         "value": 48915.15,
         "trades": 17
-      }
-    ],
-    "DHR": [
-      {
-        "date": "2024-12-15",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 5,
-        "value": 825,
-        "trades": 1
       },
       {
-        "date": "2024-12-17",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 7,
-        "value": 1155,
-        "trades": 2
-      },
-      {
-        "date": "2024-12-18",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 33,
-        "value": 5445,
-        "trades": 1
-      },
-      {
-        "date": "2024-12-19",
-        "open": 169,
-        "high": 169,
-        "low": 165,
-        "close": 165,
-        "volume": 150,
-        "value": 25290,
-        "trades": 2
-      },
-      {
-        "date": "2024-12-26",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
+        "date": "2026-12-16",
+        "open": 67.15,
+        "high": 67.15,
+        "low": 67.15,
+        "close": 67.15,
         "volume": 4,
-        "value": 660,
-        "trades": 2
-      },
-      {
-        "date": "2024-12-29",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 28,
-        "value": 4620,
+        "value": 268.6,
         "trades": 3
-      },
-      {
-        "date": "2024-12-30",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 8,
-        "value": 1320,
-        "trades": 1
-      },
-      {
-        "date": "2025-01-05",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 10,
-        "value": 1650,
-        "trades": 1
-      },
-      {
-        "date": "2025-01-06",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 1,
-        "value": 165,
-        "trades": 1
-      },
-      {
-        "date": "2025-01-12",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 306,
-        "value": 50490,
-        "trades": 2
-      },
-      {
-        "date": "2025-01-14",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 20,
-        "value": 3300,
-        "trades": 1
-      },
-      {
-        "date": "2025-01-15",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 2,
-        "value": 330,
-        "trades": 1
-      },
-      {
-        "date": "2025-01-16",
-        "open": 150,
-        "high": 150,
-        "low": 148.55,
-        "close": 148.55,
-        "volume": 25,
-        "value": 3721,
-        "trades": 2
-      },
-      {
-        "date": "2025-02-02",
-        "open": 162,
-        "high": 162,
-        "low": 162,
-        "close": 162,
-        "volume": 30,
-        "value": 4860,
-        "trades": 1
-      },
-      {
-        "date": "2025-02-03",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 1,
-        "value": 165,
-        "trades": 1
-      },
-      {
-        "date": "2025-02-04",
-        "open": 160,
-        "high": 160,
-        "low": 160,
-        "close": 160,
-        "volume": 50,
-        "value": 8000,
-        "trades": 2
-      },
-      {
-        "date": "2025-02-05",
-        "open": 162,
-        "high": 162,
-        "low": 162,
-        "close": 162,
-        "volume": 25,
-        "value": 4050,
-        "trades": 2
-      },
-      {
-        "date": "2025-02-09",
-        "open": 162,
-        "high": 162,
-        "low": 162,
-        "close": 162,
-        "volume": 10,
-        "value": 1620,
-        "trades": 1
-      },
-      {
-        "date": "2025-02-10",
-        "open": 162,
-        "high": 162,
-        "low": 162,
-        "close": 162,
-        "volume": 15,
-        "value": 2430,
-        "trades": 2
-      },
-      {
-        "date": "2025-02-11",
-        "open": 162,
-        "high": 162,
-        "low": 157,
-        "close": 157,
-        "volume": 14,
-        "value": 2263,
-        "trades": 5
-      },
-      {
-        "date": "2025-02-16",
-        "open": 162,
-        "high": 165,
-        "low": 162,
-        "close": 165,
-        "volume": 5702,
-        "value": 940651,
-        "trades": 4
-      },
-      {
-        "date": "2025-02-17",
-        "open": 165,
-        "high": 165,
-        "low": 158,
-        "close": 158,
-        "volume": 7,
-        "value": 1115,
-        "trades": 3
-      },
-      {
-        "date": "2025-02-18",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 50,
-        "value": 8250,
-        "trades": 1
-      },
-      {
-        "date": "2025-02-19",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 5,
-        "value": 825,
-        "trades": 1
-      },
-      {
-        "date": "2025-02-20",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 126,
-        "value": 20790,
-        "trades": 2
-      },
-      {
-        "date": "2025-02-23",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 10,
-        "value": 1650,
-        "trades": 1
-      },
-      {
-        "date": "2025-02-24",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 25,
-        "value": 4125,
-        "trades": 2
-      },
-      {
-        "date": "2025-02-25",
-        "open": 160,
-        "high": 165,
-        "low": 160,
-        "close": 165,
-        "volume": 21,
-        "value": 3365,
-        "trades": 2
-      },
-      {
-        "date": "2025-02-26",
-        "open": 158,
-        "high": 158,
-        "low": 150,
-        "close": 150,
-        "volume": 117,
-        "value": 18094.05,
-        "trades": 10
-      },
-      {
-        "date": "2025-02-27",
-        "open": 148,
-        "high": 165,
-        "low": 145,
-        "close": 165,
-        "volume": 184,
-        "value": 27363,
-        "trades": 4
-      },
-      {
-        "date": "2025-03-03",
-        "open": 150,
-        "high": 165,
-        "low": 150,
-        "close": 165,
-        "volume": 51,
-        "value": 8400,
-        "trades": 2
-      },
-      {
-        "date": "2025-03-04",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 1,
-        "value": 165,
-        "trades": 1
-      },
-      {
-        "date": "2025-03-05",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 1,
-        "value": 165,
-        "trades": 1
-      },
-      {
-        "date": "2025-03-09",
-        "open": 165,
-        "high": 181,
-        "low": 148.5,
-        "close": 148.5,
-        "volume": 79,
-        "value": 12725,
-        "trades": 9
-      },
-      {
-        "date": "2025-03-10",
-        "open": 148,
-        "high": 155,
-        "low": 148,
-        "close": 155,
-        "volume": 354,
-        "value": 52897,
-        "trades": 6
-      },
-      {
-        "date": "2025-03-12",
-        "open": 149,
-        "high": 149,
-        "low": 145,
-        "close": 145,
-        "volume": 370,
-        "value": 55090,
-        "trades": 6
-      },
-      {
-        "date": "2025-03-13",
-        "open": 143,
-        "high": 149,
-        "low": 142,
-        "close": 149,
-        "volume": 110,
-        "value": 16323,
-        "trades": 5
-      },
-      {
-        "date": "2025-03-16",
-        "open": 145,
-        "high": 150,
-        "low": 145,
-        "close": 150,
-        "volume": 205,
-        "value": 30545,
-        "trades": 3
-      },
-      {
-        "date": "2025-03-17",
-        "open": 147.5,
-        "high": 147.5,
-        "low": 147.5,
-        "close": 147.5,
-        "volume": 200,
-        "value": 29500,
-        "trades": 1
-      },
-      {
-        "date": "2025-03-19",
-        "open": 149.5,
-        "high": 149.5,
-        "low": 149.5,
-        "close": 149.5,
-        "volume": 7,
-        "value": 1046.5,
-        "trades": 1
-      },
-      {
-        "date": "2025-04-06",
-        "open": 146,
-        "high": 146,
-        "low": 145,
-        "close": 146,
-        "volume": 107,
-        "value": 15582,
-        "trades": 10
-      },
-      {
-        "date": "2025-04-07",
-        "open": 145,
-        "high": 145,
-        "low": 144,
-        "close": 144,
-        "volume": 145,
-        "value": 20967,
-        "trades": 5
-      },
-      {
-        "date": "2025-04-08",
-        "open": 148,
-        "high": 150,
-        "low": 148,
-        "close": 150,
-        "volume": 391,
-        "value": 58169,
-        "trades": 5
-      },
-      {
-        "date": "2025-04-09",
-        "open": 148,
-        "high": 148,
-        "low": 142.5,
-        "close": 142.5,
-        "volume": 204,
-        "value": 29728,
-        "trades": 4
-      },
-      {
-        "date": "2025-04-10",
-        "open": 150,
-        "high": 150,
-        "low": 143,
-        "close": 143,
-        "volume": 144,
-        "value": 20672.239999999998,
-        "trades": 4
-      },
-      {
-        "date": "2025-04-13",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 269,
-        "value": 40350,
-        "trades": 2
-      },
-      {
-        "date": "2025-04-15",
-        "open": 145,
-        "high": 145,
-        "low": 142.5,
-        "close": 142.5,
-        "volume": 70,
-        "value": 9989.75,
-        "trades": 4
-      },
-      {
-        "date": "2025-04-16",
-        "open": 149.97,
-        "high": 149.97,
-        "low": 149.97,
-        "close": 149.97,
-        "volume": 1,
-        "value": 149.97,
-        "trades": 1
-      },
-      {
-        "date": "2025-04-20",
-        "open": 149.97,
-        "high": 150,
-        "low": 149.97,
-        "close": 150,
-        "volume": 298,
-        "value": 44694.81,
-        "trades": 3
-      },
-      {
-        "date": "2025-04-22",
-        "open": 149.98,
-        "high": 149.98,
-        "low": 149.98,
-        "close": 149.98,
-        "volume": 1,
-        "value": 149.98,
-        "trades": 1
-      },
-      {
-        "date": "2025-04-24",
-        "open": 150,
-        "high": 150,
-        "low": 149.98,
-        "close": 149.98,
-        "volume": 76,
-        "value": 11398.62,
-        "trades": 3
-      },
-      {
-        "date": "2025-04-27",
-        "open": 148.9,
-        "high": 160,
-        "low": 148.9,
-        "close": 160,
-        "volume": 411,
-        "value": 63153.6,
-        "trades": 5
-      },
-      {
-        "date": "2025-04-28",
-        "open": 152,
-        "high": 155,
-        "low": 152,
-        "close": 155,
-        "volume": 250,
-        "value": 38300,
-        "trades": 2
-      },
-      {
-        "date": "2025-04-29",
-        "open": 154,
-        "high": 157,
-        "low": 154,
-        "close": 157,
-        "volume": 250,
-        "value": 38800,
-        "trades": 2
-      },
-      {
-        "date": "2025-04-30",
-        "open": 160,
-        "high": 160,
-        "low": 160,
-        "close": 160,
-        "volume": 500,
-        "value": 80000,
-        "trades": 2
-      },
-      {
-        "date": "2025-05-04",
-        "open": 148,
-        "high": 155,
-        "low": 145,
-        "close": 155,
-        "volume": 1100,
-        "value": 163503,
-        "trades": 4
-      },
-      {
-        "date": "2025-05-05",
-        "open": 165,
-        "high": 165,
-        "low": 154,
-        "close": 154,
-        "volume": 17,
-        "value": 2640,
-        "trades": 2
-      },
-      {
-        "date": "2025-05-06",
-        "open": 153.9,
-        "high": 153.9,
-        "low": 153.9,
-        "close": 153.9,
-        "volume": 45,
-        "value": 6925.5,
-        "trades": 3
-      },
-      {
-        "date": "2025-05-07",
-        "open": 153.9,
-        "high": 160,
-        "low": 153.9,
-        "close": 160,
-        "volume": 453,
-        "value": 71534.5,
-        "trades": 2
-      },
-      {
-        "date": "2025-05-11",
-        "open": 170,
-        "high": 170,
-        "low": 167,
-        "close": 167,
-        "volume": 12,
-        "value": 2037,
-        "trades": 3
-      },
-      {
-        "date": "2025-05-12",
-        "open": 155,
-        "high": 160,
-        "low": 155,
-        "close": 160,
-        "volume": 114,
-        "value": 17695,
-        "trades": 3
-      },
-      {
-        "date": "2025-05-13",
-        "open": 160,
-        "high": 160,
-        "low": 160,
-        "close": 160,
-        "volume": 1,
-        "value": 160,
-        "trades": 1
-      },
-      {
-        "date": "2025-05-14",
-        "open": 155,
-        "high": 155,
-        "low": 155,
-        "close": 155,
-        "volume": 184,
-        "value": 28520,
-        "trades": 3
-      },
-      {
-        "date": "2025-05-15",
-        "open": 169.98,
-        "high": 169.99,
-        "low": 169.98,
-        "close": 169.99,
-        "volume": 10,
-        "value": 1699.89,
-        "trades": 2
-      },
-      {
-        "date": "2025-05-19",
-        "open": 159.9,
-        "high": 159.9,
-        "low": 155,
-        "close": 155,
-        "volume": 27,
-        "value": 4219.3,
-        "trades": 3
-      },
-      {
-        "date": "2025-05-21",
-        "open": 159.9,
-        "high": 159.9,
-        "low": 159.9,
-        "close": 159.9,
-        "volume": 293,
-        "value": 46850.7,
-        "trades": 2
-      },
-      {
-        "date": "2025-05-22",
-        "open": 160,
-        "high": 160,
-        "low": 159.9,
-        "close": 159.9,
-        "volume": 103,
-        "value": 16474.7,
-        "trades": 2
-      },
-      {
-        "date": "2025-06-01",
-        "open": 169.98,
-        "high": 169.99,
-        "low": 155,
-        "close": 169.99,
-        "volume": 306,
-        "value": 50760.25,
-        "trades": 15
-      },
-      {
-        "date": "2025-06-03",
-        "open": 170,
-        "high": 170,
-        "low": 170,
-        "close": 170,
-        "volume": 10,
-        "value": 1700,
-        "trades": 1
-      },
-      {
-        "date": "2025-06-04",
-        "open": 170,
-        "high": 170,
-        "low": 170,
-        "close": 170,
-        "volume": 52,
-        "value": 8840,
-        "trades": 3
-      },
-      {
-        "date": "2025-06-10",
-        "open": 167,
-        "high": 167,
-        "low": 167,
-        "close": 167,
-        "volume": 40,
-        "value": 6680,
-        "trades": 2
-      },
-      {
-        "date": "2025-06-11",
-        "open": 167,
-        "high": 167,
-        "low": 167,
-        "close": 167,
-        "volume": 28,
-        "value": 4676,
-        "trades": 4
-      },
-      {
-        "date": "2025-06-12",
-        "open": 167,
-        "high": 167,
-        "low": 159,
-        "close": 159,
-        "volume": 120,
-        "value": 19240,
-        "trades": 2
-      },
-      {
-        "date": "2025-06-15",
-        "open": 159,
-        "high": 159,
-        "low": 157,
-        "close": 159,
-        "volume": 121,
-        "value": 19215,
-        "trades": 4
-      },
-      {
-        "date": "2025-06-16",
-        "open": 159,
-        "high": 160,
-        "low": 159,
-        "close": 160,
-        "volume": 180,
-        "value": 28795,
-        "trades": 4
-      },
-      {
-        "date": "2025-06-17",
-        "open": 167,
-        "high": 167,
-        "low": 159,
-        "close": 160,
-        "volume": 165,
-        "value": 26476,
-        "trades": 9
-      },
-      {
-        "date": "2025-06-18",
-        "open": 161,
-        "high": 161,
-        "low": 159,
-        "close": 159,
-        "volume": 21,
-        "value": 3361,
-        "trades": 3
-      },
-      {
-        "date": "2025-06-19",
-        "open": 161,
-        "high": 165,
-        "low": 161,
-        "close": 164.99,
-        "volume": 555,
-        "value": 91064.95,
-        "trades": 5
-      },
-      {
-        "date": "2025-06-22",
-        "open": 164.99,
-        "high": 164.99,
-        "low": 161,
-        "close": 161,
-        "volume": 135,
-        "value": 21814.8,
-        "trades": 4
-      },
-      {
-        "date": "2025-06-23",
-        "open": 164,
-        "high": 164,
-        "low": 163,
-        "close": 163,
-        "volume": 13,
-        "value": 2129,
-        "trades": 2
-      },
-      {
-        "date": "2025-06-24",
-        "open": 164,
-        "high": 164,
-        "low": 160,
-        "close": 160,
-        "volume": 65,
-        "value": 10500,
-        "trades": 2
-      },
-      {
-        "date": "2025-06-25",
-        "open": 160,
-        "high": 160,
-        "low": 159,
-        "close": 159,
-        "volume": 8,
-        "value": 1277,
-        "trades": 2
-      },
-      {
-        "date": "2025-06-29",
-        "open": 159,
-        "high": 160,
-        "low": 159,
-        "close": 160,
-        "volume": 257,
-        "value": 40990,
-        "trades": 4
-      },
-      {
-        "date": "2025-06-30",
-        "open": 163,
-        "high": 163,
-        "low": 161,
-        "close": 163,
-        "volume": 60,
-        "value": 9680,
-        "trades": 6
-      },
-      {
-        "date": "2025-07-02",
-        "open": 161,
-        "high": 161,
-        "low": 156,
-        "close": 156,
-        "volume": 215,
-        "value": 33885,
-        "trades": 10
-      },
-      {
-        "date": "2025-07-07",
-        "open": 164,
-        "high": 164,
-        "low": 160,
-        "close": 160,
-        "volume": 101,
-        "value": 16164,
-        "trades": 3
-      },
-      {
-        "date": "2025-07-10",
-        "open": 163.99,
-        "high": 163.99,
-        "low": 163.99,
-        "close": 163.99,
-        "volume": 3,
-        "value": 491.97,
-        "trades": 1
-      },
-      {
-        "date": "2025-07-13",
-        "open": 162,
-        "high": 162,
-        "low": 159.01,
-        "close": 161,
-        "volume": 48,
-        "value": 7722.120000000001,
-        "trades": 7
-      },
-      {
-        "date": "2025-07-14",
-        "open": 161,
-        "high": 161,
-        "low": 161,
-        "close": 161,
-        "volume": 7,
-        "value": 1127,
-        "trades": 1
-      },
-      {
-        "date": "2025-07-15",
-        "open": 160,
-        "high": 160,
-        "low": 160,
-        "close": 160,
-        "volume": 120,
-        "value": 19200,
-        "trades": 4
-      },
-      {
-        "date": "2025-07-16",
-        "open": 161,
-        "high": 161,
-        "low": 161,
-        "close": 161,
-        "volume": 16,
-        "value": 2576,
-        "trades": 1
-      },
-      {
-        "date": "2025-07-21",
-        "open": 162,
-        "high": 162,
-        "low": 162,
-        "close": 162,
-        "volume": 50,
-        "value": 8100,
-        "trades": 2
-      },
-      {
-        "date": "2025-07-22",
-        "open": 164,
-        "high": 164,
-        "low": 164,
-        "close": 164,
-        "volume": 1,
-        "value": 164,
-        "trades": 1
-      },
-      {
-        "date": "2025-07-24",
-        "open": 164,
-        "high": 164,
-        "low": 164,
-        "close": 164,
-        "volume": 1,
-        "value": 164,
-        "trades": 1
-      },
-      {
-        "date": "2025-07-30",
-        "open": 161,
-        "high": 161,
-        "low": 156.01,
-        "close": 156.01,
-        "volume": 50,
-        "value": 7870.320000000001,
-        "trades": 6
-      },
-      {
-        "date": "2025-08-03",
-        "open": 169.49,
-        "high": 169.49,
-        "low": 169.49,
-        "close": 169.49,
-        "volume": 3,
-        "value": 508.47,
-        "trades": 1
-      },
-      {
-        "date": "2025-08-05",
-        "open": 169.49,
-        "high": 169.49,
-        "low": 169.49,
-        "close": 169.49,
-        "volume": 2,
-        "value": 338.98,
-        "trades": 2
-      },
-      {
-        "date": "2025-08-06",
-        "open": 169.49,
-        "high": 169.49,
-        "low": 169.49,
-        "close": 169.49,
-        "volume": 1,
-        "value": 169.49,
-        "trades": 1
-      },
-      {
-        "date": "2025-08-07",
-        "open": 158.01,
-        "high": 158.01,
-        "low": 158.01,
-        "close": 158.01,
-        "volume": 75,
-        "value": 11850.75,
-        "trades": 1
-      },
-      {
-        "date": "2025-08-11",
-        "open": 158,
-        "high": 158,
-        "low": 157,
-        "close": 157,
-        "volume": 356,
-        "value": 55947.49,
-        "trades": 10
-      },
-      {
-        "date": "2025-08-12",
-        "open": 157,
-        "high": 157,
-        "low": 157,
-        "close": 157,
-        "volume": 144,
-        "value": 22608,
-        "trades": 3
-      },
-      {
-        "date": "2025-08-19",
-        "open": 168.67,
-        "high": 168.67,
-        "low": 168.67,
-        "close": 168.67,
-        "volume": 3,
-        "value": 506.01,
-        "trades": 1
-      },
-      {
-        "date": "2025-08-20",
-        "open": 168.67,
-        "high": 168.67,
-        "low": 156.75,
-        "close": 156.75,
-        "volume": 23,
-        "value": 3725.7,
-        "trades": 4
-      },
-      {
-        "date": "2025-08-28",
-        "open": 167.99,
-        "high": 167.99,
-        "low": 167.99,
-        "close": 167.99,
-        "volume": 1,
-        "value": 167.99,
-        "trades": 1
-      },
-      {
-        "date": "2025-08-31",
-        "open": 166.99,
-        "high": 166.99,
-        "low": 166.99,
-        "close": 166.99,
-        "volume": 10,
-        "value": 1669.9,
-        "trades": 1
-      },
-      {
-        "date": "2025-09-01",
-        "open": 164.99,
-        "high": 166.97,
-        "low": 160,
-        "close": 160,
-        "volume": 306,
-        "value": 49999.82,
-        "trades": 4
-      },
-      {
-        "date": "2025-09-02",
-        "open": 166.97,
-        "high": 166.98,
-        "low": 166.97,
-        "close": 166.98,
-        "volume": 21,
-        "value": 3506.48,
-        "trades": 4
-      },
-      {
-        "date": "2025-09-07",
-        "open": 160,
-        "high": 160,
-        "low": 158,
-        "close": 158,
-        "volume": 147,
-        "value": 23513,
-        "trades": 9
-      },
-      {
-        "date": "2025-09-08",
-        "open": 157.55,
-        "high": 160,
-        "low": 157.01,
-        "close": 160,
-        "volume": 118,
-        "value": 18704.68,
-        "trades": 6
-      },
-      {
-        "date": "2025-09-09",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 4,
-        "value": 660,
-        "trades": 1
-      },
-      {
-        "date": "2025-09-11",
-        "open": 165.99,
-        "high": 165.99,
-        "low": 165.99,
-        "close": 165.99,
-        "volume": 5,
-        "value": 829.95,
-        "trades": 1
-      },
-      {
-        "date": "2025-09-14",
-        "open": 162,
-        "high": 162,
-        "low": 159,
-        "close": 159,
-        "volume": 161,
-        "value": 25858,
-        "trades": 7
-      },
-      {
-        "date": "2025-09-15",
-        "open": 159,
-        "high": 162,
-        "low": 150.29,
-        "close": 150.29,
-        "volume": 325,
-        "value": 51650.14,
-        "trades": 7
-      },
-      {
-        "date": "2025-09-16",
-        "open": 162,
-        "high": 163,
-        "low": 162,
-        "close": 163,
-        "volume": 100,
-        "value": 16286,
-        "trades": 2
-      },
-      {
-        "date": "2025-09-17",
-        "open": 159.51,
-        "high": 159.51,
-        "low": 159.5,
-        "close": 159.5,
-        "volume": 105,
-        "value": 16747.55,
-        "trades": 2
-      },
-      {
-        "date": "2025-09-18",
-        "open": 159.5,
-        "high": 159.5,
-        "low": 159.5,
-        "close": 159.5,
-        "volume": 59,
-        "value": 9410.5,
-        "trades": 2
-      },
-      {
-        "date": "2025-09-21",
-        "open": 165.99,
-        "high": 165.99,
-        "low": 165.99,
-        "close": 165.99,
-        "volume": 2,
-        "value": 331.98,
-        "trades": 1
-      },
-      {
-        "date": "2025-09-22",
-        "open": 166.98,
-        "high": 166.98,
-        "low": 166.98,
-        "close": 166.98,
-        "volume": 100,
-        "value": 16698,
-        "trades": 1
-      },
-      {
-        "date": "2025-09-28",
-        "open": 160,
-        "high": 160,
-        "low": 159.5,
-        "close": 160,
-        "volume": 520,
-        "value": 83190,
-        "trades": 3
-      },
-      {
-        "date": "2025-10-01",
-        "open": 167.98,
-        "high": 167.98,
-        "low": 167.98,
-        "close": 167.98,
-        "volume": 5,
-        "value": 839.9,
-        "trades": 1
-      },
-      {
-        "date": "2025-10-02",
-        "open": 161,
-        "high": 166,
-        "low": 161,
-        "close": 166,
-        "volume": 10,
-        "value": 1635,
-        "trades": 2
-      },
-      {
-        "date": "2025-10-05",
-        "open": 167,
-        "high": 167,
-        "low": 167,
-        "close": 167,
-        "volume": 3,
-        "value": 501,
-        "trades": 2
-      },
-      {
-        "date": "2025-10-07",
-        "open": 166,
-        "high": 166,
-        "low": 166,
-        "close": 166,
-        "volume": 11,
-        "value": 1826,
-        "trades": 2
-      },
-      {
-        "date": "2025-10-08",
-        "open": 165.99,
-        "high": 165.99,
-        "low": 165.99,
-        "close": 165.99,
-        "volume": 5,
-        "value": 829.95,
-        "trades": 1
-      },
-      {
-        "date": "2025-10-09",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 6,
-        "value": 990,
-        "trades": 2
-      },
-      {
-        "date": "2025-10-12",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 12,
-        "value": 1980,
-        "trades": 2
-      },
-      {
-        "date": "2025-10-13",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 8,
-        "value": 1320,
-        "trades": 3
-      },
-      {
-        "date": "2025-10-14",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 6,
-        "value": 990,
-        "trades": 1
-      },
-      {
-        "date": "2025-10-15",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 11,
-        "value": 1815,
-        "trades": 1
-      },
-      {
-        "date": "2025-10-16",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 2,
-        "value": 330,
-        "trades": 1
-      },
-      {
-        "date": "2025-10-19",
-        "open": 165,
-        "high": 165.99,
-        "low": 165,
-        "close": 165.99,
-        "volume": 57,
-        "value": 9431.73,
-        "trades": 4
-      },
-      {
-        "date": "2025-10-20",
-        "open": 165.99,
-        "high": 165.99,
-        "low": 165,
-        "close": 165,
-        "volume": 16,
-        "value": 2654.85,
-        "trades": 2
-      },
-      {
-        "date": "2025-10-22",
-        "open": 165.99,
-        "high": 165.99,
-        "low": 165.99,
-        "close": 165.99,
-        "volume": 12,
-        "value": 1991.88,
-        "trades": 2
-      },
-      {
-        "date": "2025-10-23",
-        "open": 166,
-        "high": 166,
-        "low": 166,
-        "close": 166,
-        "volume": 69,
-        "value": 11454,
-        "trades": 3
-      },
-      {
-        "date": "2025-10-26",
-        "open": 167,
-        "high": 167,
-        "low": 167,
-        "close": 167,
-        "volume": 6,
-        "value": 1002,
-        "trades": 1
-      },
-      {
-        "date": "2025-10-27",
-        "open": 167,
-        "high": 167.05,
-        "low": 161,
-        "close": 161,
-        "volume": 142,
-        "value": 23383.280000000002,
-        "trades": 11
-      },
-      {
-        "date": "2025-11-04",
-        "open": 165,
-        "high": 165,
-        "low": 165,
-        "close": 165,
-        "volume": 80,
-        "value": 13200,
-        "trades": 2
-      },
-      {
-        "date": "2025-11-09",
-        "open": 167,
-        "high": 167,
-        "low": 167,
-        "close": 167,
-        "volume": 1,
-        "value": 167,
-        "trades": 1
-      },
-      {
-        "date": "2025-11-12",
-        "open": 171,
-        "high": 183.65,
-        "low": 171,
-        "close": 183.65,
-        "volume": 10,
-        "value": 1773.25,
-        "trades": 2
-      },
-      {
-        "date": "2025-11-13",
-        "open": 168,
-        "high": 168,
-        "low": 160.55,
-        "close": 168,
-        "volume": 150,
-        "value": 24695.65,
-        "trades": 10
-      },
-      {
-        "date": "2025-11-16",
-        "open": 165,
-        "high": 170,
-        "low": 160,
-        "close": 170,
-        "volume": 150,
-        "value": 25065,
-        "trades": 4
-      },
-      {
-        "date": "2025-11-17",
-        "open": 162.3,
-        "high": 179.99,
-        "low": 160,
-        "close": 179.99,
-        "volume": 102,
-        "value": 16414.23,
-        "trades": 7
-      },
-      {
-        "date": "2025-11-19",
-        "open": 170,
-        "high": 170,
-        "low": 169.99,
-        "close": 169.99,
-        "volume": 17,
-        "value": 2889.95,
-        "trades": 3
-      },
-      {
-        "date": "2025-11-20",
-        "open": 168,
-        "high": 168,
-        "low": 162,
-        "close": 162,
-        "volume": 89,
-        "value": 14436,
-        "trades": 6
-      },
-      {
-        "date": "2025-11-24",
-        "open": 161,
-        "high": 161,
-        "low": 158,
-        "close": 160,
-        "volume": 32,
-        "value": 5101,
-        "trades": 6
-      },
-      {
-        "date": "2025-11-25",
-        "open": 160,
-        "high": 160,
-        "low": 159.99,
-        "close": 159.99,
-        "volume": 46,
-        "value": 7359.55,
-        "trades": 2
-      },
-      {
-        "date": "2025-11-26",
-        "open": 159.99,
-        "high": 159.99,
-        "low": 153,
-        "close": 153,
-        "volume": 302,
-        "value": 46625.08,
-        "trades": 9
-      },
-      {
-        "date": "2025-11-27",
-        "open": 159.99,
-        "high": 159.99,
-        "low": 159.99,
-        "close": 159.99,
-        "volume": 1,
-        "value": 159.99,
-        "trades": 1
-      },
-      {
-        "date": "2025-11-30",
-        "open": 159.99,
-        "high": 159.99,
-        "low": 159.99,
-        "close": 159.99,
-        "volume": 10,
-        "value": 1599.9,
-        "trades": 1
-      },
-      {
-        "date": "2025-12-01",
-        "open": 159.99,
-        "high": 159.99,
-        "low": 159.99,
-        "close": 159.99,
-        "volume": 4,
-        "value": 639.96,
-        "trades": 1
-      },
-      {
-        "date": "2025-12-02",
-        "open": 159.99,
-        "high": 159.99,
-        "low": 159.99,
-        "close": 159.99,
-        "volume": 11,
-        "value": 1759.89,
-        "trades": 2
-      },
-      {
-        "date": "2025-12-03",
-        "open": 159.99,
-        "high": 159.99,
-        "low": 159.99,
-        "close": 159.99,
-        "volume": 562,
-        "value": 89914.38,
-        "trades": 2
-      },
-      {
-        "date": "2025-12-04",
-        "open": 159.99,
-        "high": 159.99,
-        "low": 159.99,
-        "close": 159.99,
-        "volume": 31,
-        "value": 4959.69,
-        "trades": 1
-      },
-      {
-        "date": "2025-12-08",
-        "open": 159,
-        "high": 159,
-        "low": 159,
-        "close": 159,
-        "volume": 30,
-        "value": 4770,
-        "trades": 1
-      },
-      {
-        "date": "2025-12-10",
-        "open": 159,
-        "high": 159,
-        "low": 151,
-        "close": 151,
-        "volume": 34,
-        "value": 5230.1900000000005,
-        "trades": 3
-      },
-      {
-        "date": "2025-12-11",
-        "open": 157,
-        "high": 157,
-        "low": 157,
-        "close": 157,
-        "volume": 2,
-        "value": 314,
-        "trades": 1
-      },
-      {
-        "date": "2025-12-14",
-        "open": 157,
-        "high": 157,
-        "low": 150.55,
-        "close": 150.55,
-        "volume": 180,
-        "value": 27105.5,
-        "trades": 5
-      },
-      {
-        "date": "2025-12-15",
-        "open": 150.5,
-        "high": 159.99,
-        "low": 150.01,
-        "close": 159.99,
-        "volume": 79,
-        "value": 12534.18,
-        "trades": 4
-      },
-      {
-        "date": "2025-12-16",
-        "open": 159,
-        "high": 159,
-        "low": 158,
-        "close": 158,
-        "volume": 2,
-        "value": 317,
-        "trades": 2
-      },
-      {
-        "date": "2025-12-17",
-        "open": 158,
-        "high": 158,
-        "low": 152,
-        "close": 152,
-        "volume": 31,
-        "value": 4753,
-        "trades": 3
-      },
-      {
-        "date": "2025-12-21",
-        "open": 154,
-        "high": 154,
-        "low": 153,
-        "close": 153,
-        "volume": 45,
-        "value": 6890,
-        "trades": 2
-      },
-      {
-        "date": "2025-12-22",
-        "open": 153,
-        "high": 153,
-        "low": 153,
-        "close": 153,
-        "volume": 45,
-        "value": 6885,
-        "trades": 1
-      },
-      {
-        "date": "2025-12-23",
-        "open": 155.5,
-        "high": 155.5,
-        "low": 155.5,
-        "close": 155.5,
-        "volume": 100,
-        "value": 15550,
-        "trades": 1
-      },
-      {
-        "date": "2025-12-24",
-        "open": 155.49,
-        "high": 155.5,
-        "low": 155.49,
-        "close": 155.5,
-        "volume": 503,
-        "value": 78215.89,
-        "trades": 4
-      },
-      {
-        "date": "2025-12-25",
-        "open": 154.75,
-        "high": 154.75,
-        "low": 153,
-        "close": 153,
-        "volume": 251,
-        "value": 38405.84,
-        "trades": 9
-      },
-      {
-        "date": "2025-12-28",
-        "open": 153,
-        "high": 153,
-        "low": 152,
-        "close": 152,
-        "volume": 319,
-        "value": 48750.54,
-        "trades": 12
-      },
-      {
-        "date": "2025-12-29",
-        "open": 152,
-        "high": 152,
-        "low": 152,
-        "close": 152,
-        "volume": 41,
-        "value": 6232,
-        "trades": 5
-      },
-      {
-        "date": "2025-12-30",
-        "open": 152,
-        "high": 152,
-        "low": 151.5,
-        "close": 151.5,
-        "volume": 27,
-        "value": 4103.5,
-        "trades": 4
-      },
-      {
-        "date": "2026-01-04",
-        "open": 152,
-        "high": 152,
-        "low": 152,
-        "close": 152,
-        "volume": 36,
-        "value": 5472,
-        "trades": 2
-      },
-      {
-        "date": "2026-01-05",
-        "open": 152,
-        "high": 152,
-        "low": 151.75,
-        "close": 152,
-        "volume": 250,
-        "value": 37975,
-        "trades": 4
-      },
-      {
-        "date": "2026-01-06",
-        "open": 152,
-        "high": 152,
-        "low": 152,
-        "close": 152,
-        "volume": 39,
-        "value": 5928,
-        "trades": 3
-      },
-      {
-        "date": "2026-01-07",
-        "open": 152,
-        "high": 152,
-        "low": 150,
-        "close": 150,
-        "volume": 154,
-        "value": 23248.69,
-        "trades": 22
-      },
-      {
-        "date": "2026-01-08",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 394,
-        "value": 59100,
-        "trades": 5
-      },
-      {
-        "date": "2026-01-11",
-        "open": 150,
-        "high": 150,
-        "low": 149.25,
-        "close": 150,
-        "volume": 235,
-        "value": 35175,
-        "trades": 5
-      },
-      {
-        "date": "2026-01-13",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 43,
-        "value": 6450,
-        "trades": 1
-      },
-      {
-        "date": "2026-01-18",
-        "open": 150,
-        "high": 150,
-        "low": 149.5,
-        "close": 150,
-        "volume": 19,
-        "value": 2849.5,
-        "trades": 4
-      },
-      {
-        "date": "2026-01-19",
-        "open": 150,
-        "high": 150,
-        "low": 148,
-        "close": 148,
-        "volume": 363,
-        "value": 54388,
-        "trades": 8
-      },
-      {
-        "date": "2026-01-20",
-        "open": 148,
-        "high": 148,
-        "low": 145,
-        "close": 145,
-        "volume": 5,
-        "value": 737,
-        "trades": 2
-      },
-      {
-        "date": "2026-01-21",
-        "open": 148,
-        "high": 148,
-        "low": 147.99,
-        "close": 147.99,
-        "volume": 5,
-        "value": 739.96,
-        "trades": 2
-      },
-      {
-        "date": "2026-01-22",
-        "open": 146,
-        "high": 146,
-        "low": 140,
-        "close": 140,
-        "volume": 185,
-        "value": 26020.1,
-        "trades": 12
-      },
-      {
-        "date": "2026-01-25",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 217,
-        "value": 30380,
-        "trades": 9
-      },
-      {
-        "date": "2026-01-26",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 46,
-        "value": 6440,
-        "trades": 3
-      },
-      {
-        "date": "2026-01-27",
-        "open": 140,
-        "high": 150,
-        "low": 140,
-        "close": 145,
-        "volume": 340,
-        "value": 49399.72,
-        "trades": 6
-      },
-      {
-        "date": "2026-01-28",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 70,
-        "value": 10150,
-        "trades": 1
-      },
-      {
-        "date": "2026-02-01",
-        "open": 145,
-        "high": 147.99,
-        "low": 145,
-        "close": 147,
-        "volume": 15,
-        "value": 2211.91,
-        "trades": 4
-      },
-      {
-        "date": "2026-02-02",
-        "open": 142.2,
-        "high": 148,
-        "low": 140,
-        "close": 147,
-        "volume": 287,
-        "value": 40487.19,
-        "trades": 10
-      },
-      {
-        "date": "2026-02-09",
-        "open": 147,
-        "high": 150,
-        "low": 147,
-        "close": 150,
-        "volume": 190,
-        "value": 28124.59,
-        "trades": 6
-      },
-      {
-        "date": "2026-02-10",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 5,
-        "value": 750,
-        "trades": 1
-      },
-      {
-        "date": "2026-02-12",
-        "open": 150,
-        "high": 150,
-        "low": 148,
-        "close": 150,
-        "volume": 74,
-        "value": 11072,
-        "trades": 6
-      },
-      {
-        "date": "2026-02-15",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 293,
-        "value": 43950,
-        "trades": 11
-      },
-      {
-        "date": "2026-02-16",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 33,
-        "value": 4950,
-        "trades": 4
-      },
-      {
-        "date": "2026-02-17",
-        "open": 148,
-        "high": 148,
-        "low": 144,
-        "close": 144,
-        "volume": 53,
-        "value": 7755,
-        "trades": 11
-      },
-      {
-        "date": "2026-02-22",
-        "open": 145,
-        "high": 145,
-        "low": 144,
-        "close": 145,
-        "volume": 56,
-        "value": 8115,
-        "trades": 6
-      },
-      {
-        "date": "2026-02-23",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 25,
-        "value": 3625,
-        "trades": 2
-      },
-      {
-        "date": "2026-02-24",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 6,
-        "value": 840,
-        "trades": 2
-      },
-      {
-        "date": "2026-02-25",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 5,
-        "value": 725,
-        "trades": 1
-      },
-      {
-        "date": "2026-02-26",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 178,
-        "value": 24920,
-        "trades": 4
-      },
-      {
-        "date": "2026-03-01",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 94,
-        "value": 13160,
-        "trades": 9
-      },
-      {
-        "date": "2026-03-02",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 152,
-        "value": 21280,
-        "trades": 7
-      },
-      {
-        "date": "2026-03-03",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 305,
-        "value": 42700,
-        "trades": 5
-      },
-      {
-        "date": "2026-03-04",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 187,
-        "value": 26180,
-        "trades": 5
-      },
-      {
-        "date": "2026-03-05",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 10,
-        "value": 1400,
-        "trades": 1
-      },
-      {
-        "date": "2026-03-08",
-        "open": 140,
-        "high": 140,
-        "low": 139,
-        "close": 140,
-        "volume": 215,
-        "value": 30095,
-        "trades": 3
-      },
-      {
-        "date": "2026-03-09",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 235,
-        "value": 32900,
-        "trades": 2
-      },
-      {
-        "date": "2026-03-10",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 500,
-        "value": 70000,
-        "trades": 1
-      },
-      {
-        "date": "2026-03-11",
-        "open": 149.96,
-        "high": 149.96,
-        "low": 149.96,
-        "close": 149.96,
-        "volume": 5,
-        "value": 749.8,
-        "trades": 1
-      },
-      {
-        "date": "2026-03-12",
-        "open": 149.22,
-        "high": 149.22,
-        "low": 149.22,
-        "close": 149.22,
-        "volume": 21,
-        "value": 3133.62,
-        "trades": 2
-      },
-      {
-        "date": "2026-03-15",
-        "open": 142,
-        "high": 142,
-        "low": 138.25,
-        "close": 138.25,
-        "volume": 200,
-        "value": 27769.79,
-        "trades": 11
-      },
-      {
-        "date": "2026-03-16",
-        "open": 149.09,
-        "high": 149.18,
-        "low": 149.09,
-        "close": 149.17,
-        "volume": 103,
-        "value": 15357.63,
-        "trades": 5
-      },
-      {
-        "date": "2026-03-17",
-        "open": 148.98,
-        "high": 164,
-        "low": 145,
-        "close": 145,
-        "volume": 250,
-        "value": 38409.6,
-        "trades": 8
-      },
-      {
-        "date": "2026-03-18",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 18,
-        "value": 2610,
-        "trades": 2
-      },
-      {
-        "date": "2026-03-23",
-        "open": 145,
-        "high": 180,
-        "low": 145,
-        "close": 145,
-        "volume": 182,
-        "value": 27474.7,
-        "trades": 8
-      },
-      {
-        "date": "2026-03-24",
-        "open": 145,
-        "high": 177,
-        "low": 145,
-        "close": 159.3,
-        "volume": 108,
-        "value": 15706.3,
-        "trades": 3
-      },
-      {
-        "date": "2026-03-25",
-        "open": 148,
-        "high": 148,
-        "low": 148,
-        "close": 148,
-        "volume": 75,
-        "value": 11100,
-        "trades": 1
-      },
-      {
-        "date": "2026-03-30",
-        "open": 150.1,
-        "high": 150.1,
-        "low": 143,
-        "close": 143,
-        "volume": 179,
-        "value": 26472,
-        "trades": 6
-      },
-      {
-        "date": "2026-03-31",
-        "open": 143,
-        "high": 145,
-        "low": 143,
-        "close": 145,
-        "volume": 401,
-        "value": 58143,
-        "trades": 4
-      },
-      {
-        "date": "2026-04-01",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 168,
-        "value": 24360,
-        "trades": 5
-      },
-      {
-        "date": "2026-04-02",
-        "open": 145,
-        "high": 155,
-        "low": 145,
-        "close": 155,
-        "volume": 186,
-        "value": 27506.8,
-        "trades": 11
-      },
-      {
-        "date": "2026-04-06",
-        "open": 154.98,
-        "high": 154.98,
-        "low": 150,
-        "close": 150,
-        "volume": 32,
-        "value": 4884.66,
-        "trades": 4
-      },
-      {
-        "date": "2026-04-07",
-        "open": 143,
-        "high": 143,
-        "low": 142,
-        "close": 142,
-        "volume": 213,
-        "value": 30274,
-        "trades": 7
-      },
-      {
-        "date": "2026-04-08",
-        "open": 142,
-        "high": 142,
-        "low": 142,
-        "close": 142,
-        "volume": 45,
-        "value": 6390,
-        "trades": 3
-      },
-      {
-        "date": "2026-04-09",
-        "open": 142,
-        "high": 142,
-        "low": 141.5,
-        "close": 142,
-        "volume": 187,
-        "value": 26516,
-        "trades": 5
-      },
-      {
-        "date": "2026-04-12",
-        "open": 142,
-        "high": 142,
-        "low": 142,
-        "close": 142,
-        "volume": 176,
-        "value": 24992,
-        "trades": 12
-      },
-      {
-        "date": "2026-04-13",
-        "open": 142,
-        "high": 142,
-        "low": 142,
-        "close": 142,
-        "volume": 10,
-        "value": 1420,
-        "trades": 1
-      },
-      {
-        "date": "2026-04-14",
-        "open": 142,
-        "high": 142,
-        "low": 142,
-        "close": 142,
-        "volume": 28,
-        "value": 3976,
-        "trades": 2
-      },
-      {
-        "date": "2026-04-15",
-        "open": 142,
-        "high": 142,
-        "low": 142,
-        "close": 142,
-        "volume": 275,
-        "value": 39050,
-        "trades": 7
-      },
-      {
-        "date": "2026-04-16",
-        "open": 145,
-        "high": 145,
-        "low": 142,
-        "close": 142,
-        "volume": 501,
-        "value": 71145,
-        "trades": 8
-      },
-      {
-        "date": "2026-04-19",
-        "open": 142,
-        "high": 145,
-        "low": 142,
-        "close": 142,
-        "volume": 489,
-        "value": 69771,
-        "trades": 6
-      },
-      {
-        "date": "2026-04-20",
-        "open": 142,
-        "high": 145,
-        "low": 142,
-        "close": 145,
-        "volume": 23,
-        "value": 3269,
-        "trades": 4
-      },
-      {
-        "date": "2026-04-22",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 10,
-        "value": 1450,
-        "trades": 1
-      },
-      {
-        "date": "2026-04-26",
-        "open": 144.5,
-        "high": 144.5,
-        "low": 142,
-        "close": 142,
-        "volume": 80,
-        "value": 11375.71,
-        "trades": 8
-      },
-      {
-        "date": "2026-04-27",
-        "open": 142,
-        "high": 142,
-        "low": 142,
-        "close": 142,
-        "volume": 1,
-        "value": 142,
-        "trades": 1
-      },
-      {
-        "date": "2026-04-28",
-        "open": 142,
-        "high": 143,
-        "low": 142,
-        "close": 143,
-        "volume": 37,
-        "value": 5274,
-        "trades": 3
-      },
-      {
-        "date": "2026-04-29",
-        "open": 145,
-        "high": 145,
-        "low": 142,
-        "close": 142,
-        "volume": 24,
-        "value": 3411.1,
-        "trades": 3
-      },
-      {
-        "date": "2026-04-30",
-        "open": 145,
-        "high": 145,
-        "low": 141.5,
-        "close": 145,
-        "volume": 43,
-        "value": 6159.03,
-        "trades": 8
-      },
-      {
-        "date": "2026-05-03",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 32,
-        "value": 4640,
-        "trades": 4
-      },
-      {
-        "date": "2026-05-04",
-        "open": 143,
-        "high": 145,
-        "low": 143,
-        "close": 145,
-        "volume": 26,
-        "value": 3768,
-        "trades": 2
-      },
-      {
-        "date": "2026-05-05",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 10,
-        "value": 1450,
-        "trades": 1
-      },
-      {
-        "date": "2026-05-06",
-        "open": 145,
-        "high": 145,
-        "low": 144,
-        "close": 145,
-        "volume": 82,
-        "value": 11889,
-        "trades": 6
-      },
-      {
-        "date": "2026-05-07",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 103,
-        "value": 14935,
-        "trades": 2
-      },
-      {
-        "date": "2026-05-10",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 4,
-        "value": 580,
-        "trades": 2
-      },
-      {
-        "date": "2026-05-11",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 43,
-        "value": 6235,
-        "trades": 8
-      },
-      {
-        "date": "2026-05-12",
-        "open": 145,
-        "high": 145,
-        "low": 143.2,
-        "close": 145,
-        "volume": 11,
-        "value": 1586,
-        "trades": 3
-      },
-      {
-        "date": "2026-05-13",
-        "open": 145,
-        "high": 145,
-        "low": 144,
-        "close": 145,
-        "volume": 21,
-        "value": 3038,
-        "trades": 4
-      },
-      {
-        "date": "2026-05-14",
-        "open": 145,
-        "high": 145,
-        "low": 132,
-        "close": 132,
-        "volume": 826,
-        "value": 117651.64000000001,
-        "trades": 26
-      },
-      {
-        "date": "2026-05-17",
-        "open": 145,
-        "high": 145,
-        "low": 140,
-        "close": 140,
-        "volume": 304,
-        "value": 42580,
-        "trades": 7
-      },
-      {
-        "date": "2026-05-20",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 13,
-        "value": 1885,
-        "trades": 2
-      },
-      {
-        "date": "2026-05-21",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 6,
-        "value": 870,
-        "trades": 2
-      },
-      {
-        "date": "2026-05-31",
-        "open": 140.13,
-        "high": 145,
-        "low": 140,
-        "close": 145,
-        "volume": 42,
-        "value": 6015.26,
-        "trades": 6
-      },
-      {
-        "date": "2026-06-01",
-        "open": 144.5,
-        "high": 145,
-        "low": 144.5,
-        "close": 145,
-        "volume": 36,
-        "value": 5215,
-        "trades": 3
-      },
-      {
-        "date": "2026-06-03",
-        "open": 142.1,
-        "high": 142.1,
-        "low": 136.01,
-        "close": 136.01,
-        "volume": 180,
-        "value": 25096.58,
-        "trades": 6
-      },
-      {
-        "date": "2026-06-07",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 53,
-        "value": 7685,
-        "trades": 3
-      },
-      {
-        "date": "2026-06-08",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 50,
-        "value": 7250,
-        "trades": 3
-      },
-      {
-        "date": "2026-06-09",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 488,
-        "value": 70760,
-        "trades": 5
-      },
-      {
-        "date": "2026-06-17",
-        "open": 159,
-        "high": 159.45,
-        "low": 159,
-        "close": 159.45,
-        "volume": 110,
-        "value": 17494.95,
-        "trades": 3
-      },
-      {
-        "date": "2026-06-18",
-        "open": 145.16,
-        "high": 145.16,
-        "low": 145.16,
-        "close": 145.16,
-        "volume": 5,
-        "value": 725.8,
-        "trades": 1
-      },
-      {
-        "date": "2026-06-21",
-        "open": 159.44,
-        "high": 159.44,
-        "low": 159.44,
-        "close": 159.44,
-        "volume": 50,
-        "value": 7972,
-        "trades": 1
-      },
-      {
-        "date": "2026-06-22",
-        "open": 159.44,
-        "high": 160,
-        "low": 159.44,
-        "close": 159.45,
-        "volume": 31,
-        "value": 4946.7,
-        "trades": 6
-      },
-      {
-        "date": "2026-06-29",
-        "open": 159.44,
-        "high": 159.45,
-        "low": 159.44,
-        "close": 159.45,
-        "volume": 25,
-        "value": 3986.1,
-        "trades": 2
-      },
-      {
-        "date": "2026-06-30",
-        "open": 159.45,
-        "high": 159.45,
-        "low": 159.45,
-        "close": 159.45,
-        "volume": 10,
-        "value": 1594.5,
-        "trades": 1
-      },
-      {
-        "date": "2026-07-02",
-        "open": 159.39,
-        "high": 159.39,
-        "low": 159,
-        "close": 159,
-        "volume": 45,
-        "value": 7170.6,
-        "trades": 5
-      },
-      {
-        "date": "2026-07-05",
-        "open": 159,
-        "high": 159,
-        "low": 159,
-        "close": 159,
-        "volume": 1,
-        "value": 159,
-        "trades": 1
-      },
-      {
-        "date": "2026-07-06",
-        "open": 159,
-        "high": 159,
-        "low": 159,
-        "close": 159,
-        "volume": 2,
-        "value": 318,
-        "trades": 2
-      },
-      {
-        "date": "2026-07-07",
-        "open": 153.5,
-        "high": 153.5,
-        "low": 152,
-        "close": 152,
-        "volume": 140,
-        "value": 21447.5,
-        "trades": 5
-      },
-      {
-        "date": "2026-07-08",
-        "open": 153,
-        "high": 153,
-        "low": 153,
-        "close": 153,
-        "volume": 23,
-        "value": 3519,
-        "trades": 3
-      },
-      {
-        "date": "2026-07-12",
-        "open": 152,
-        "high": 152,
-        "low": 152,
-        "close": 152,
-        "volume": 6,
-        "value": 912,
-        "trades": 1
-      },
-      {
-        "date": "2026-07-13",
-        "open": 151.8,
-        "high": 151.8,
-        "low": 151.8,
-        "close": 151.8,
-        "volume": 20,
-        "value": 3036,
-        "trades": 3
-      },
-      {
-        "date": "2026-07-14",
-        "open": 151.99,
-        "high": 152.9,
-        "low": 151.99,
-        "close": 152.9,
-        "volume": 12,
-        "value": 1827.52,
-        "trades": 2
-      },
-      {
-        "date": "2026-07-15",
-        "open": 152.9,
-        "high": 152.9,
-        "low": 152.9,
-        "close": 152.9,
-        "volume": 1,
-        "value": 152.9,
-        "trades": 1
-      },
-      {
-        "date": "2026-07-16",
-        "open": 153,
-        "high": 153,
-        "low": 150,
-        "close": 150,
-        "volume": 158,
-        "value": 24080.399999999998,
-        "trades": 10
-      },
-      {
-        "date": "2026-07-20",
-        "open": 150,
-        "high": 150,
-        "low": 148,
-        "close": 148,
-        "volume": 209,
-        "value": 30953,
-        "trades": 7
-      },
-      {
-        "date": "2026-07-21",
-        "open": 148,
-        "high": 148,
-        "low": 148,
-        "close": 148,
-        "volume": 101,
-        "value": 14948,
-        "trades": 2
-      },
-      {
-        "date": "2026-07-22",
-        "open": 148,
-        "high": 148,
-        "low": 148,
-        "close": 148,
-        "volume": 15,
-        "value": 2220,
-        "trades": 2
-      },
-      {
-        "date": "2026-07-23",
-        "open": 147,
-        "high": 148,
-        "low": 146.02,
-        "close": 147.1,
-        "volume": 192,
-        "value": 28267.04,
-        "trades": 8
-      },
-      {
-        "date": "2026-07-28",
-        "open": 147,
-        "high": 147,
-        "low": 147,
-        "close": 147,
-        "volume": 5,
-        "value": 735,
-        "trades": 1
-      },
-      {
-        "date": "2026-07-29",
-        "open": 147,
-        "high": 147,
-        "low": 147,
-        "close": 147,
-        "volume": 30,
-        "value": 4410,
-        "trades": 1
-      },
-      {
-        "date": "2026-07-30",
-        "open": 147,
-        "high": 147,
-        "low": 147,
-        "close": 147,
-        "volume": 19,
-        "value": 2793,
-        "trades": 5
-      },
-      {
-        "date": "2026-08-02",
-        "open": 148,
-        "high": 148,
-        "low": 148,
-        "close": 148,
-        "volume": 250,
-        "value": 37000,
-        "trades": 2
-      },
-      {
-        "date": "2026-08-03",
-        "open": 152.55,
-        "high": 152.55,
-        "low": 152.55,
-        "close": 152.55,
-        "volume": 10,
-        "value": 1525.5,
-        "trades": 1
-      },
-      {
-        "date": "2026-08-05",
-        "open": 152.55,
-        "high": 152.55,
-        "low": 147,
-        "close": 147,
-        "volume": 65,
-        "value": 9805.73,
-        "trades": 7
-      },
-      {
-        "date": "2026-08-10",
-        "open": 147.5,
-        "high": 147.5,
-        "low": 145,
-        "close": 145,
-        "volume": 248,
-        "value": 36087.5,
-        "trades": 15
-      },
-      {
-        "date": "2026-08-11",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 18,
-        "value": 2610,
-        "trades": 3
-      },
-      {
-        "date": "2026-08-12",
-        "open": 145,
-        "high": 150,
-        "low": 145,
-        "close": 145,
-        "volume": 298,
-        "value": 43245,
-        "trades": 7
-      },
-      {
-        "date": "2026-08-13",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 50,
-        "value": 7250,
-        "trades": 1
-      },
-      {
-        "date": "2026-08-16",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 118,
-        "value": 17110,
-        "trades": 5
-      },
-      {
-        "date": "2026-08-18",
-        "open": 145,
-        "high": 150,
-        "low": 145,
-        "close": 150,
-        "volume": 26,
-        "value": 3795,
-        "trades": 2
-      },
-      {
-        "date": "2026-08-19",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 1,
-        "value": 150,
-        "trades": 1
-      },
-      {
-        "date": "2026-08-20",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 5,
-        "value": 750,
-        "trades": 1
-      },
-      {
-        "date": "2026-08-23",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 152,
-        "value": 22800,
-        "trades": 2
-      },
-      {
-        "date": "2026-08-26",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 1,
-        "value": 150,
-        "trades": 1
-      },
-      {
-        "date": "2026-08-27",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 54,
-        "value": 8100,
-        "trades": 2
-      },
-      {
-        "date": "2026-08-30",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 51,
-        "value": 7650,
-        "trades": 3
-      },
-      {
-        "date": "2026-08-31",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 52,
-        "value": 7800,
-        "trades": 2
-      },
-      {
-        "date": "2026-09-01",
-        "open": 149.99,
-        "high": 149.99,
-        "low": 149.99,
-        "close": 149.99,
-        "volume": 66,
-        "value": 9899.34,
-        "trades": 6
-      },
-      {
-        "date": "2026-09-02",
-        "open": 149.97,
-        "high": 149.97,
-        "low": 149.97,
-        "close": 149.97,
-        "volume": 4,
-        "value": 599.88,
-        "trades": 1
-      },
-      {
-        "date": "2026-09-03",
-        "open": 149.97,
-        "high": 149.97,
-        "low": 149.97,
-        "close": 149.97,
-        "volume": 9,
-        "value": 1349.73,
-        "trades": 4
-      },
-      {
-        "date": "2026-09-06",
-        "open": 149.97,
-        "high": 149.97,
-        "low": 149.97,
-        "close": 149.97,
-        "volume": 14,
-        "value": 2099.58,
-        "trades": 2
-      },
-      {
-        "date": "2026-09-07",
-        "open": 149,
-        "high": 149,
-        "low": 149,
-        "close": 149,
-        "volume": 10,
-        "value": 1490,
-        "trades": 1
-      },
-      {
-        "date": "2026-09-08",
-        "open": 149.97,
-        "high": 149.97,
-        "low": 145,
-        "close": 145,
-        "volume": 524,
-        "value": 76557.09,
-        "trades": 13
-      },
-      {
-        "date": "2026-09-10",
-        "open": 148,
-        "high": 148,
-        "low": 148,
-        "close": 148,
-        "volume": 10,
-        "value": 1480,
-        "trades": 1
-      },
-      {
-        "date": "2026-09-14",
-        "open": 148,
-        "high": 148,
-        "low": 145,
-        "close": 148,
-        "volume": 82,
-        "value": 11967.01,
-        "trades": 11
-      },
-      {
-        "date": "2026-09-15",
-        "open": 147.99,
-        "high": 147.99,
-        "low": 147.99,
-        "close": 147.99,
-        "volume": 21,
-        "value": 3107.79,
-        "trades": 2
-      },
-      {
-        "date": "2026-09-17",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 1,
-        "value": 145,
-        "trades": 1
-      },
-      {
-        "date": "2026-09-20",
-        "open": 146,
-        "high": 146,
-        "low": 145.1,
-        "close": 145.1,
-        "volume": 11,
-        "value": 1601.5,
-        "trades": 3
-      },
-      {
-        "date": "2026-09-21",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 20,
-        "value": 2900,
-        "trades": 2
-      },
-      {
-        "date": "2026-09-24",
-        "open": 143.01,
-        "high": 143.01,
-        "low": 141.99,
-        "close": 142,
-        "volume": 530,
-        "value": 75295.95,
-        "trades": 8
-      },
-      {
-        "date": "2026-09-27",
-        "open": 142,
-        "high": 146.99,
-        "low": 142,
-        "close": 146.99,
-        "volume": 22,
-        "value": 3133.98,
-        "trades": 4
-      },
-      {
-        "date": "2026-09-28",
-        "open": 146.99,
-        "high": 146.99,
-        "low": 146.99,
-        "close": 146.99,
-        "volume": 1,
-        "value": 146.99,
-        "trades": 1
-      },
-      {
-        "date": "2026-09-29",
-        "open": 142,
-        "high": 142,
-        "low": 140.01,
-        "close": 142,
-        "volume": 264,
-        "value": 37486.01,
-        "trades": 7
-      },
-      {
-        "date": "2026-09-30",
-        "open": 142,
-        "high": 142,
-        "low": 142,
-        "close": 142,
-        "volume": 37,
-        "value": 5254,
-        "trades": 4
-      },
-      {
-        "date": "2026-10-01",
-        "open": 146.98,
-        "high": 146.99,
-        "low": 140.01,
-        "close": 146,
-        "volume": 14,
-        "value": 2043.94,
-        "trades": 4
-      },
-      {
-        "date": "2026-10-04",
-        "open": 146,
-        "high": 146.99,
-        "low": 140.01,
-        "close": 140.01,
-        "volume": 40,
-        "value": 5699.110000000001,
-        "trades": 7
-      },
-      {
-        "date": "2026-10-05",
-        "open": 147.98,
-        "high": 147.99,
-        "low": 147.98,
-        "close": 147.99,
-        "volume": 30,
-        "value": 4439.6,
-        "trades": 2
-      },
-      {
-        "date": "2026-10-06",
-        "open": 147.99,
-        "high": 147.99,
-        "low": 147,
-        "close": 147,
-        "volume": 26,
-        "value": 3834.77,
-        "trades": 6
-      },
-      {
-        "date": "2026-10-07",
-        "open": 147.99,
-        "high": 147.99,
-        "low": 147.99,
-        "close": 147.99,
-        "volume": 15,
-        "value": 2219.8500000000004,
-        "trades": 2
-      },
-      {
-        "date": "2026-10-08",
-        "open": 147.95,
-        "high": 147.95,
-        "low": 145,
-        "close": 145,
-        "volume": 15,
-        "value": 2191.71,
-        "trades": 6
-      },
-      {
-        "date": "2026-10-11",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 19,
-        "value": 2755,
-        "trades": 3
-      },
-      {
-        "date": "2026-10-12",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 15,
-        "value": 2175,
-        "trades": 4
-      },
-      {
-        "date": "2026-10-14",
-        "open": 145.25,
-        "high": 145.25,
-        "low": 145,
-        "close": 145,
-        "volume": 11,
-        "value": 1595.56,
-        "trades": 4
-      },
-      {
-        "date": "2026-10-18",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 4,
-        "value": 580,
-        "trades": 1
-      },
-      {
-        "date": "2026-10-19",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 50,
-        "value": 7250,
-        "trades": 5
-      },
-      {
-        "date": "2026-10-20",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 5,
-        "value": 725,
-        "trades": 1
-      },
-      {
-        "date": "2026-10-21",
-        "open": 146,
-        "high": 146,
-        "low": 146,
-        "close": 146,
-        "volume": 50,
-        "value": 7300,
-        "trades": 5
-      },
-      {
-        "date": "2026-10-22",
-        "open": 147.9,
-        "high": 147.9,
-        "low": 147.88,
-        "close": 147.88,
-        "volume": 11,
-        "value": 1626.7,
-        "trades": 2
-      },
-      {
-        "date": "2026-10-25",
-        "open": 146,
-        "high": 147.9,
-        "low": 145,
-        "close": 147.9,
-        "volume": 255,
-        "value": 37294.92,
-        "trades": 10
-      },
-      {
-        "date": "2026-10-26",
-        "open": 147.9,
-        "high": 147.9,
-        "low": 147.9,
-        "close": 147.9,
-        "volume": 2,
-        "value": 295.8,
-        "trades": 2
-      },
-      {
-        "date": "2026-10-27",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 40,
-        "value": 6000,
-        "trades": 1
-      },
-      {
-        "date": "2026-10-28",
-        "open": 150,
-        "high": 150,
-        "low": 150,
-        "close": 150,
-        "volume": 50,
-        "value": 7500,
-        "trades": 1
-      },
-      {
-        "date": "2026-10-29",
-        "open": 144.1,
-        "high": 144.1,
-        "low": 135.02,
-        "close": 135.02,
-        "volume": 500,
-        "value": 67952.74,
-        "trades": 10
-      },
-      {
-        "date": "2026-11-01",
-        "open": 154.99,
-        "high": 154.99,
-        "low": 154.99,
-        "close": 154.99,
-        "volume": 18,
-        "value": 2789.8199999999997,
-        "trades": 4
-      },
-      {
-        "date": "2026-11-02",
-        "open": 140,
-        "high": 140,
-        "low": 121.52,
-        "close": 122.07,
-        "volume": 600,
-        "value": 75771.82,
-        "trades": 26
-      },
-      {
-        "date": "2026-11-04",
-        "open": 154.89,
-        "high": 154.89,
-        "low": 123,
-        "close": 149.49,
-        "volume": 12,
-        "value": 1569.89,
-        "trades": 7
-      },
-      {
-        "date": "2026-11-05",
-        "open": 149.49,
-        "high": 155,
-        "low": 124,
-        "close": 155,
-        "volume": 371,
-        "value": 47558.549999999996,
-        "trades": 9
-      },
-      {
-        "date": "2026-11-08",
-        "open": 154.49,
-        "high": 154.49,
-        "low": 124,
-        "close": 149.5,
-        "volume": 663,
-        "value": 87149.12999999999,
-        "trades": 19
-      },
-      {
-        "date": "2026-11-09",
-        "open": 135,
-        "high": 135,
-        "low": 125.01,
-        "close": 125.01,
-        "volume": 100,
-        "value": 12551.050000000001,
-        "trades": 3
-      },
-      {
-        "date": "2026-11-10",
-        "open": 137.5,
-        "high": 140,
-        "low": 135,
-        "close": 135,
-        "volume": 18,
-        "value": 2472.5,
-        "trades": 6
-      },
-      {
-        "date": "2026-11-15",
-        "open": 127.02,
-        "high": 140,
-        "low": 126.16,
-        "close": 140,
-        "volume": 192,
-        "value": 25527.71,
-        "trades": 12
-      },
-      {
-        "date": "2026-11-16",
-        "open": 134,
-        "high": 140,
-        "low": 126.15,
-        "close": 140,
-        "volume": 51,
-        "value": 6502.3,
-        "trades": 6
-      },
-      {
-        "date": "2026-11-17",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 22,
-        "value": 3080,
-        "trades": 4
-      },
-      {
-        "date": "2026-11-18",
-        "open": 140,
-        "high": 155,
-        "low": 124,
-        "close": 124,
-        "volume": 900,
-        "value": 112609.35,
-        "trades": 25
-      },
-      {
-        "date": "2026-11-19",
-        "open": 155,
-        "high": 155,
-        "low": 155,
-        "close": 155,
-        "volume": 1,
-        "value": 155,
-        "trades": 1
-      },
-      {
-        "date": "2026-11-22",
-        "open": 124.06,
-        "high": 124.06,
-        "low": 122.52,
-        "close": 123,
-        "volume": 800,
-        "value": 98837.58,
-        "trades": 11
-      },
-      {
-        "date": "2026-11-24",
-        "open": 127,
-        "high": 127,
-        "low": 124,
-        "close": 124,
-        "volume": 250,
-        "value": 31284.71,
-        "trades": 8
-      },
-      {
-        "date": "2026-11-25",
-        "open": 134.99,
-        "high": 134.99,
-        "low": 124,
-        "close": 124,
-        "volume": 244,
-        "value": 30546.100000000002,
-        "trades": 9
-      },
-      {
-        "date": "2026-11-26",
-        "open": 134.99,
-        "high": 135,
-        "low": 134.99,
-        "close": 135,
-        "volume": 50,
-        "value": 6749.68,
-        "trades": 2
-      },
-      {
-        "date": "2026-11-29",
-        "open": 135,
-        "high": 135,
-        "low": 125,
-        "close": 135,
-        "volume": 366,
-        "value": 46086.59,
-        "trades": 8
-      },
-      {
-        "date": "2026-11-30",
-        "open": 134.99,
-        "high": 135,
-        "low": 125,
-        "close": 135,
-        "volume": 461,
-        "value": 59616.46,
-        "trades": 12
-      },
-      {
-        "date": "2026-12-01",
-        "open": 135,
-        "high": 135,
-        "low": 122.52,
-        "close": 122.52,
-        "volume": 603,
-        "value": 74773.93,
-        "trades": 14
-      },
-      {
-        "date": "2026-12-03",
-        "open": 134,
-        "high": 147.99,
-        "low": 134,
-        "close": 147.99,
-        "volume": 112,
-        "value": 15183.949999999999,
-        "trades": 8
-      },
-      {
-        "date": "2026-12-06",
-        "open": 135,
-        "high": 170,
-        "low": 105,
-        "close": 169,
-        "volume": 1045,
-        "value": 123220.22,
-        "trades": 36
-      },
-      {
-        "date": "2026-12-07",
-        "open": 152.1,
-        "high": 169,
-        "low": 106,
-        "close": 149.38,
-        "volume": 121,
-        "value": 18438.86,
-        "trades": 6
-      },
-      {
-        "date": "2026-12-08",
-        "open": 145,
-        "high": 145,
-        "low": 135,
-        "close": 135,
-        "volume": 20,
-        "value": 2800,
-        "trades": 2
-      },
-      {
-        "date": "2026-12-09",
-        "open": 140,
-        "high": 140,
-        "low": 140,
-        "close": 140,
-        "volume": 25,
-        "value": 3500,
-        "trades": 2
-      },
-      {
-        "date": "2026-12-13",
-        "open": 125,
-        "high": 145,
-        "low": 107.5,
-        "close": 115.03,
-        "volume": 357,
-        "value": 41579.78,
-        "trades": 13
-      },
-      {
-        "date": "2026-12-14",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 1,
-        "value": 145,
-        "trades": 1
-      },
-      {
-        "date": "2026-12-15",
-        "open": 145,
-        "high": 145,
-        "low": 145,
-        "close": 145,
-        "volume": 3,
-        "value": 435,
-        "trades": 2
       }
     ],
     "MIB": [
@@ -14894,6 +11332,3578 @@
         "volume": 83,
         "value": 10989,
         "trades": 5
+      },
+      {
+        "date": "2026-12-16",
+        "open": 133,
+        "high": 133,
+        "low": 132,
+        "close": 132,
+        "volume": 50,
+        "value": 6605,
+        "trades": 2
+      }
+    ],
+    "DHR": [
+      {
+        "date": "2024-12-17",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 7,
+        "value": 1155,
+        "trades": 2
+      },
+      {
+        "date": "2024-12-18",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 33,
+        "value": 5445,
+        "trades": 1
+      },
+      {
+        "date": "2024-12-19",
+        "open": 169,
+        "high": 169,
+        "low": 165,
+        "close": 165,
+        "volume": 150,
+        "value": 25290,
+        "trades": 2
+      },
+      {
+        "date": "2024-12-26",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 4,
+        "value": 660,
+        "trades": 2
+      },
+      {
+        "date": "2024-12-29",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 28,
+        "value": 4620,
+        "trades": 3
+      },
+      {
+        "date": "2024-12-30",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 8,
+        "value": 1320,
+        "trades": 1
+      },
+      {
+        "date": "2025-01-05",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 10,
+        "value": 1650,
+        "trades": 1
+      },
+      {
+        "date": "2025-01-06",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 1,
+        "value": 165,
+        "trades": 1
+      },
+      {
+        "date": "2025-01-12",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 306,
+        "value": 50490,
+        "trades": 2
+      },
+      {
+        "date": "2025-01-14",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 20,
+        "value": 3300,
+        "trades": 1
+      },
+      {
+        "date": "2025-01-15",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 2,
+        "value": 330,
+        "trades": 1
+      },
+      {
+        "date": "2025-01-16",
+        "open": 150,
+        "high": 150,
+        "low": 148.55,
+        "close": 148.55,
+        "volume": 25,
+        "value": 3721,
+        "trades": 2
+      },
+      {
+        "date": "2025-02-02",
+        "open": 162,
+        "high": 162,
+        "low": 162,
+        "close": 162,
+        "volume": 30,
+        "value": 4860,
+        "trades": 1
+      },
+      {
+        "date": "2025-02-03",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 1,
+        "value": 165,
+        "trades": 1
+      },
+      {
+        "date": "2025-02-04",
+        "open": 160,
+        "high": 160,
+        "low": 160,
+        "close": 160,
+        "volume": 50,
+        "value": 8000,
+        "trades": 2
+      },
+      {
+        "date": "2025-02-05",
+        "open": 162,
+        "high": 162,
+        "low": 162,
+        "close": 162,
+        "volume": 25,
+        "value": 4050,
+        "trades": 2
+      },
+      {
+        "date": "2025-02-09",
+        "open": 162,
+        "high": 162,
+        "low": 162,
+        "close": 162,
+        "volume": 10,
+        "value": 1620,
+        "trades": 1
+      },
+      {
+        "date": "2025-02-10",
+        "open": 162,
+        "high": 162,
+        "low": 162,
+        "close": 162,
+        "volume": 15,
+        "value": 2430,
+        "trades": 2
+      },
+      {
+        "date": "2025-02-11",
+        "open": 162,
+        "high": 162,
+        "low": 157,
+        "close": 157,
+        "volume": 14,
+        "value": 2263,
+        "trades": 5
+      },
+      {
+        "date": "2025-02-16",
+        "open": 162,
+        "high": 165,
+        "low": 162,
+        "close": 165,
+        "volume": 5702,
+        "value": 940651,
+        "trades": 4
+      },
+      {
+        "date": "2025-02-17",
+        "open": 165,
+        "high": 165,
+        "low": 158,
+        "close": 158,
+        "volume": 7,
+        "value": 1115,
+        "trades": 3
+      },
+      {
+        "date": "2025-02-18",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 50,
+        "value": 8250,
+        "trades": 1
+      },
+      {
+        "date": "2025-02-19",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 5,
+        "value": 825,
+        "trades": 1
+      },
+      {
+        "date": "2025-02-20",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 126,
+        "value": 20790,
+        "trades": 2
+      },
+      {
+        "date": "2025-02-23",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 10,
+        "value": 1650,
+        "trades": 1
+      },
+      {
+        "date": "2025-02-24",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 25,
+        "value": 4125,
+        "trades": 2
+      },
+      {
+        "date": "2025-02-25",
+        "open": 160,
+        "high": 165,
+        "low": 160,
+        "close": 165,
+        "volume": 21,
+        "value": 3365,
+        "trades": 2
+      },
+      {
+        "date": "2025-02-26",
+        "open": 158,
+        "high": 158,
+        "low": 150,
+        "close": 150,
+        "volume": 117,
+        "value": 18094.05,
+        "trades": 10
+      },
+      {
+        "date": "2025-02-27",
+        "open": 148,
+        "high": 165,
+        "low": 145,
+        "close": 165,
+        "volume": 184,
+        "value": 27363,
+        "trades": 4
+      },
+      {
+        "date": "2025-03-03",
+        "open": 150,
+        "high": 165,
+        "low": 150,
+        "close": 165,
+        "volume": 51,
+        "value": 8400,
+        "trades": 2
+      },
+      {
+        "date": "2025-03-04",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 1,
+        "value": 165,
+        "trades": 1
+      },
+      {
+        "date": "2025-03-05",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 1,
+        "value": 165,
+        "trades": 1
+      },
+      {
+        "date": "2025-03-09",
+        "open": 165,
+        "high": 181,
+        "low": 148.5,
+        "close": 148.5,
+        "volume": 79,
+        "value": 12725,
+        "trades": 9
+      },
+      {
+        "date": "2025-03-10",
+        "open": 148,
+        "high": 155,
+        "low": 148,
+        "close": 155,
+        "volume": 354,
+        "value": 52897,
+        "trades": 6
+      },
+      {
+        "date": "2025-03-12",
+        "open": 149,
+        "high": 149,
+        "low": 145,
+        "close": 145,
+        "volume": 370,
+        "value": 55090,
+        "trades": 6
+      },
+      {
+        "date": "2025-03-13",
+        "open": 143,
+        "high": 149,
+        "low": 142,
+        "close": 149,
+        "volume": 110,
+        "value": 16323,
+        "trades": 5
+      },
+      {
+        "date": "2025-03-16",
+        "open": 145,
+        "high": 150,
+        "low": 145,
+        "close": 150,
+        "volume": 205,
+        "value": 30545,
+        "trades": 3
+      },
+      {
+        "date": "2025-03-17",
+        "open": 147.5,
+        "high": 147.5,
+        "low": 147.5,
+        "close": 147.5,
+        "volume": 200,
+        "value": 29500,
+        "trades": 1
+      },
+      {
+        "date": "2025-03-19",
+        "open": 149.5,
+        "high": 149.5,
+        "low": 149.5,
+        "close": 149.5,
+        "volume": 7,
+        "value": 1046.5,
+        "trades": 1
+      },
+      {
+        "date": "2025-04-06",
+        "open": 146,
+        "high": 146,
+        "low": 145,
+        "close": 146,
+        "volume": 107,
+        "value": 15582,
+        "trades": 10
+      },
+      {
+        "date": "2025-04-07",
+        "open": 145,
+        "high": 145,
+        "low": 144,
+        "close": 144,
+        "volume": 145,
+        "value": 20967,
+        "trades": 5
+      },
+      {
+        "date": "2025-04-08",
+        "open": 148,
+        "high": 150,
+        "low": 148,
+        "close": 150,
+        "volume": 391,
+        "value": 58169,
+        "trades": 5
+      },
+      {
+        "date": "2025-04-09",
+        "open": 148,
+        "high": 148,
+        "low": 142.5,
+        "close": 142.5,
+        "volume": 204,
+        "value": 29728,
+        "trades": 4
+      },
+      {
+        "date": "2025-04-10",
+        "open": 150,
+        "high": 150,
+        "low": 143,
+        "close": 143,
+        "volume": 144,
+        "value": 20672.239999999998,
+        "trades": 4
+      },
+      {
+        "date": "2025-04-13",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 269,
+        "value": 40350,
+        "trades": 2
+      },
+      {
+        "date": "2025-04-15",
+        "open": 145,
+        "high": 145,
+        "low": 142.5,
+        "close": 142.5,
+        "volume": 70,
+        "value": 9989.75,
+        "trades": 4
+      },
+      {
+        "date": "2025-04-16",
+        "open": 149.97,
+        "high": 149.97,
+        "low": 149.97,
+        "close": 149.97,
+        "volume": 1,
+        "value": 149.97,
+        "trades": 1
+      },
+      {
+        "date": "2025-04-20",
+        "open": 149.97,
+        "high": 150,
+        "low": 149.97,
+        "close": 150,
+        "volume": 298,
+        "value": 44694.81,
+        "trades": 3
+      },
+      {
+        "date": "2025-04-22",
+        "open": 149.98,
+        "high": 149.98,
+        "low": 149.98,
+        "close": 149.98,
+        "volume": 1,
+        "value": 149.98,
+        "trades": 1
+      },
+      {
+        "date": "2025-04-24",
+        "open": 150,
+        "high": 150,
+        "low": 149.98,
+        "close": 149.98,
+        "volume": 76,
+        "value": 11398.62,
+        "trades": 3
+      },
+      {
+        "date": "2025-04-27",
+        "open": 148.9,
+        "high": 160,
+        "low": 148.9,
+        "close": 160,
+        "volume": 411,
+        "value": 63153.6,
+        "trades": 5
+      },
+      {
+        "date": "2025-04-28",
+        "open": 152,
+        "high": 155,
+        "low": 152,
+        "close": 155,
+        "volume": 250,
+        "value": 38300,
+        "trades": 2
+      },
+      {
+        "date": "2025-04-29",
+        "open": 154,
+        "high": 157,
+        "low": 154,
+        "close": 157,
+        "volume": 250,
+        "value": 38800,
+        "trades": 2
+      },
+      {
+        "date": "2025-04-30",
+        "open": 160,
+        "high": 160,
+        "low": 160,
+        "close": 160,
+        "volume": 500,
+        "value": 80000,
+        "trades": 2
+      },
+      {
+        "date": "2025-05-04",
+        "open": 148,
+        "high": 155,
+        "low": 145,
+        "close": 155,
+        "volume": 1100,
+        "value": 163503,
+        "trades": 4
+      },
+      {
+        "date": "2025-05-05",
+        "open": 165,
+        "high": 165,
+        "low": 154,
+        "close": 154,
+        "volume": 17,
+        "value": 2640,
+        "trades": 2
+      },
+      {
+        "date": "2025-05-06",
+        "open": 153.9,
+        "high": 153.9,
+        "low": 153.9,
+        "close": 153.9,
+        "volume": 45,
+        "value": 6925.5,
+        "trades": 3
+      },
+      {
+        "date": "2025-05-07",
+        "open": 153.9,
+        "high": 160,
+        "low": 153.9,
+        "close": 160,
+        "volume": 453,
+        "value": 71534.5,
+        "trades": 2
+      },
+      {
+        "date": "2025-05-11",
+        "open": 170,
+        "high": 170,
+        "low": 167,
+        "close": 167,
+        "volume": 12,
+        "value": 2037,
+        "trades": 3
+      },
+      {
+        "date": "2025-05-12",
+        "open": 155,
+        "high": 160,
+        "low": 155,
+        "close": 160,
+        "volume": 114,
+        "value": 17695,
+        "trades": 3
+      },
+      {
+        "date": "2025-05-13",
+        "open": 160,
+        "high": 160,
+        "low": 160,
+        "close": 160,
+        "volume": 1,
+        "value": 160,
+        "trades": 1
+      },
+      {
+        "date": "2025-05-14",
+        "open": 155,
+        "high": 155,
+        "low": 155,
+        "close": 155,
+        "volume": 184,
+        "value": 28520,
+        "trades": 3
+      },
+      {
+        "date": "2025-05-15",
+        "open": 169.98,
+        "high": 169.99,
+        "low": 169.98,
+        "close": 169.99,
+        "volume": 10,
+        "value": 1699.89,
+        "trades": 2
+      },
+      {
+        "date": "2025-05-19",
+        "open": 159.9,
+        "high": 159.9,
+        "low": 155,
+        "close": 155,
+        "volume": 27,
+        "value": 4219.3,
+        "trades": 3
+      },
+      {
+        "date": "2025-05-21",
+        "open": 159.9,
+        "high": 159.9,
+        "low": 159.9,
+        "close": 159.9,
+        "volume": 293,
+        "value": 46850.7,
+        "trades": 2
+      },
+      {
+        "date": "2025-05-22",
+        "open": 160,
+        "high": 160,
+        "low": 159.9,
+        "close": 159.9,
+        "volume": 103,
+        "value": 16474.7,
+        "trades": 2
+      },
+      {
+        "date": "2025-06-01",
+        "open": 169.98,
+        "high": 169.99,
+        "low": 155,
+        "close": 169.99,
+        "volume": 306,
+        "value": 50760.25,
+        "trades": 15
+      },
+      {
+        "date": "2025-06-03",
+        "open": 170,
+        "high": 170,
+        "low": 170,
+        "close": 170,
+        "volume": 10,
+        "value": 1700,
+        "trades": 1
+      },
+      {
+        "date": "2025-06-04",
+        "open": 170,
+        "high": 170,
+        "low": 170,
+        "close": 170,
+        "volume": 52,
+        "value": 8840,
+        "trades": 3
+      },
+      {
+        "date": "2025-06-10",
+        "open": 167,
+        "high": 167,
+        "low": 167,
+        "close": 167,
+        "volume": 40,
+        "value": 6680,
+        "trades": 2
+      },
+      {
+        "date": "2025-06-11",
+        "open": 167,
+        "high": 167,
+        "low": 167,
+        "close": 167,
+        "volume": 28,
+        "value": 4676,
+        "trades": 4
+      },
+      {
+        "date": "2025-06-12",
+        "open": 167,
+        "high": 167,
+        "low": 159,
+        "close": 159,
+        "volume": 120,
+        "value": 19240,
+        "trades": 2
+      },
+      {
+        "date": "2025-06-15",
+        "open": 159,
+        "high": 159,
+        "low": 157,
+        "close": 159,
+        "volume": 121,
+        "value": 19215,
+        "trades": 4
+      },
+      {
+        "date": "2025-06-16",
+        "open": 159,
+        "high": 160,
+        "low": 159,
+        "close": 160,
+        "volume": 180,
+        "value": 28795,
+        "trades": 4
+      },
+      {
+        "date": "2025-06-17",
+        "open": 167,
+        "high": 167,
+        "low": 159,
+        "close": 160,
+        "volume": 165,
+        "value": 26476,
+        "trades": 9
+      },
+      {
+        "date": "2025-06-18",
+        "open": 161,
+        "high": 161,
+        "low": 159,
+        "close": 159,
+        "volume": 21,
+        "value": 3361,
+        "trades": 3
+      },
+      {
+        "date": "2025-06-19",
+        "open": 161,
+        "high": 165,
+        "low": 161,
+        "close": 164.99,
+        "volume": 555,
+        "value": 91064.95,
+        "trades": 5
+      },
+      {
+        "date": "2025-06-22",
+        "open": 164.99,
+        "high": 164.99,
+        "low": 161,
+        "close": 161,
+        "volume": 135,
+        "value": 21814.8,
+        "trades": 4
+      },
+      {
+        "date": "2025-06-23",
+        "open": 164,
+        "high": 164,
+        "low": 163,
+        "close": 163,
+        "volume": 13,
+        "value": 2129,
+        "trades": 2
+      },
+      {
+        "date": "2025-06-24",
+        "open": 164,
+        "high": 164,
+        "low": 160,
+        "close": 160,
+        "volume": 65,
+        "value": 10500,
+        "trades": 2
+      },
+      {
+        "date": "2025-06-25",
+        "open": 160,
+        "high": 160,
+        "low": 159,
+        "close": 159,
+        "volume": 8,
+        "value": 1277,
+        "trades": 2
+      },
+      {
+        "date": "2025-06-29",
+        "open": 159,
+        "high": 160,
+        "low": 159,
+        "close": 160,
+        "volume": 257,
+        "value": 40990,
+        "trades": 4
+      },
+      {
+        "date": "2025-06-30",
+        "open": 163,
+        "high": 163,
+        "low": 161,
+        "close": 163,
+        "volume": 60,
+        "value": 9680,
+        "trades": 6
+      },
+      {
+        "date": "2025-07-02",
+        "open": 161,
+        "high": 161,
+        "low": 156,
+        "close": 156,
+        "volume": 215,
+        "value": 33885,
+        "trades": 10
+      },
+      {
+        "date": "2025-07-07",
+        "open": 164,
+        "high": 164,
+        "low": 160,
+        "close": 160,
+        "volume": 101,
+        "value": 16164,
+        "trades": 3
+      },
+      {
+        "date": "2025-07-10",
+        "open": 163.99,
+        "high": 163.99,
+        "low": 163.99,
+        "close": 163.99,
+        "volume": 3,
+        "value": 491.97,
+        "trades": 1
+      },
+      {
+        "date": "2025-07-13",
+        "open": 162,
+        "high": 162,
+        "low": 159.01,
+        "close": 161,
+        "volume": 48,
+        "value": 7722.120000000001,
+        "trades": 7
+      },
+      {
+        "date": "2025-07-14",
+        "open": 161,
+        "high": 161,
+        "low": 161,
+        "close": 161,
+        "volume": 7,
+        "value": 1127,
+        "trades": 1
+      },
+      {
+        "date": "2025-07-15",
+        "open": 160,
+        "high": 160,
+        "low": 160,
+        "close": 160,
+        "volume": 120,
+        "value": 19200,
+        "trades": 4
+      },
+      {
+        "date": "2025-07-16",
+        "open": 161,
+        "high": 161,
+        "low": 161,
+        "close": 161,
+        "volume": 16,
+        "value": 2576,
+        "trades": 1
+      },
+      {
+        "date": "2025-07-21",
+        "open": 162,
+        "high": 162,
+        "low": 162,
+        "close": 162,
+        "volume": 50,
+        "value": 8100,
+        "trades": 2
+      },
+      {
+        "date": "2025-07-22",
+        "open": 164,
+        "high": 164,
+        "low": 164,
+        "close": 164,
+        "volume": 1,
+        "value": 164,
+        "trades": 1
+      },
+      {
+        "date": "2025-07-24",
+        "open": 164,
+        "high": 164,
+        "low": 164,
+        "close": 164,
+        "volume": 1,
+        "value": 164,
+        "trades": 1
+      },
+      {
+        "date": "2025-07-30",
+        "open": 161,
+        "high": 161,
+        "low": 156.01,
+        "close": 156.01,
+        "volume": 50,
+        "value": 7870.320000000001,
+        "trades": 6
+      },
+      {
+        "date": "2025-08-03",
+        "open": 169.49,
+        "high": 169.49,
+        "low": 169.49,
+        "close": 169.49,
+        "volume": 3,
+        "value": 508.47,
+        "trades": 1
+      },
+      {
+        "date": "2025-08-05",
+        "open": 169.49,
+        "high": 169.49,
+        "low": 169.49,
+        "close": 169.49,
+        "volume": 2,
+        "value": 338.98,
+        "trades": 2
+      },
+      {
+        "date": "2025-08-06",
+        "open": 169.49,
+        "high": 169.49,
+        "low": 169.49,
+        "close": 169.49,
+        "volume": 1,
+        "value": 169.49,
+        "trades": 1
+      },
+      {
+        "date": "2025-08-07",
+        "open": 158.01,
+        "high": 158.01,
+        "low": 158.01,
+        "close": 158.01,
+        "volume": 75,
+        "value": 11850.75,
+        "trades": 1
+      },
+      {
+        "date": "2025-08-11",
+        "open": 158,
+        "high": 158,
+        "low": 157,
+        "close": 157,
+        "volume": 356,
+        "value": 55947.49,
+        "trades": 10
+      },
+      {
+        "date": "2025-08-12",
+        "open": 157,
+        "high": 157,
+        "low": 157,
+        "close": 157,
+        "volume": 144,
+        "value": 22608,
+        "trades": 3
+      },
+      {
+        "date": "2025-08-19",
+        "open": 168.67,
+        "high": 168.67,
+        "low": 168.67,
+        "close": 168.67,
+        "volume": 3,
+        "value": 506.01,
+        "trades": 1
+      },
+      {
+        "date": "2025-08-20",
+        "open": 168.67,
+        "high": 168.67,
+        "low": 156.75,
+        "close": 156.75,
+        "volume": 23,
+        "value": 3725.7,
+        "trades": 4
+      },
+      {
+        "date": "2025-08-28",
+        "open": 167.99,
+        "high": 167.99,
+        "low": 167.99,
+        "close": 167.99,
+        "volume": 1,
+        "value": 167.99,
+        "trades": 1
+      },
+      {
+        "date": "2025-08-31",
+        "open": 166.99,
+        "high": 166.99,
+        "low": 166.99,
+        "close": 166.99,
+        "volume": 10,
+        "value": 1669.9,
+        "trades": 1
+      },
+      {
+        "date": "2025-09-01",
+        "open": 164.99,
+        "high": 166.97,
+        "low": 160,
+        "close": 160,
+        "volume": 306,
+        "value": 49999.82,
+        "trades": 4
+      },
+      {
+        "date": "2025-09-02",
+        "open": 166.97,
+        "high": 166.98,
+        "low": 166.97,
+        "close": 166.98,
+        "volume": 21,
+        "value": 3506.48,
+        "trades": 4
+      },
+      {
+        "date": "2025-09-07",
+        "open": 160,
+        "high": 160,
+        "low": 158,
+        "close": 158,
+        "volume": 147,
+        "value": 23513,
+        "trades": 9
+      },
+      {
+        "date": "2025-09-08",
+        "open": 157.55,
+        "high": 160,
+        "low": 157.01,
+        "close": 160,
+        "volume": 118,
+        "value": 18704.68,
+        "trades": 6
+      },
+      {
+        "date": "2025-09-09",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 4,
+        "value": 660,
+        "trades": 1
+      },
+      {
+        "date": "2025-09-11",
+        "open": 165.99,
+        "high": 165.99,
+        "low": 165.99,
+        "close": 165.99,
+        "volume": 5,
+        "value": 829.95,
+        "trades": 1
+      },
+      {
+        "date": "2025-09-14",
+        "open": 162,
+        "high": 162,
+        "low": 159,
+        "close": 159,
+        "volume": 161,
+        "value": 25858,
+        "trades": 7
+      },
+      {
+        "date": "2025-09-15",
+        "open": 159,
+        "high": 162,
+        "low": 150.29,
+        "close": 150.29,
+        "volume": 325,
+        "value": 51650.14,
+        "trades": 7
+      },
+      {
+        "date": "2025-09-16",
+        "open": 162,
+        "high": 163,
+        "low": 162,
+        "close": 163,
+        "volume": 100,
+        "value": 16286,
+        "trades": 2
+      },
+      {
+        "date": "2025-09-17",
+        "open": 159.51,
+        "high": 159.51,
+        "low": 159.5,
+        "close": 159.5,
+        "volume": 105,
+        "value": 16747.55,
+        "trades": 2
+      },
+      {
+        "date": "2025-09-18",
+        "open": 159.5,
+        "high": 159.5,
+        "low": 159.5,
+        "close": 159.5,
+        "volume": 59,
+        "value": 9410.5,
+        "trades": 2
+      },
+      {
+        "date": "2025-09-21",
+        "open": 165.99,
+        "high": 165.99,
+        "low": 165.99,
+        "close": 165.99,
+        "volume": 2,
+        "value": 331.98,
+        "trades": 1
+      },
+      {
+        "date": "2025-09-22",
+        "open": 166.98,
+        "high": 166.98,
+        "low": 166.98,
+        "close": 166.98,
+        "volume": 100,
+        "value": 16698,
+        "trades": 1
+      },
+      {
+        "date": "2025-09-28",
+        "open": 160,
+        "high": 160,
+        "low": 159.5,
+        "close": 160,
+        "volume": 520,
+        "value": 83190,
+        "trades": 3
+      },
+      {
+        "date": "2025-10-01",
+        "open": 167.98,
+        "high": 167.98,
+        "low": 167.98,
+        "close": 167.98,
+        "volume": 5,
+        "value": 839.9,
+        "trades": 1
+      },
+      {
+        "date": "2025-10-02",
+        "open": 161,
+        "high": 166,
+        "low": 161,
+        "close": 166,
+        "volume": 10,
+        "value": 1635,
+        "trades": 2
+      },
+      {
+        "date": "2025-10-05",
+        "open": 167,
+        "high": 167,
+        "low": 167,
+        "close": 167,
+        "volume": 3,
+        "value": 501,
+        "trades": 2
+      },
+      {
+        "date": "2025-10-07",
+        "open": 166,
+        "high": 166,
+        "low": 166,
+        "close": 166,
+        "volume": 11,
+        "value": 1826,
+        "trades": 2
+      },
+      {
+        "date": "2025-10-08",
+        "open": 165.99,
+        "high": 165.99,
+        "low": 165.99,
+        "close": 165.99,
+        "volume": 5,
+        "value": 829.95,
+        "trades": 1
+      },
+      {
+        "date": "2025-10-09",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 6,
+        "value": 990,
+        "trades": 2
+      },
+      {
+        "date": "2025-10-12",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 12,
+        "value": 1980,
+        "trades": 2
+      },
+      {
+        "date": "2025-10-13",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 8,
+        "value": 1320,
+        "trades": 3
+      },
+      {
+        "date": "2025-10-14",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 6,
+        "value": 990,
+        "trades": 1
+      },
+      {
+        "date": "2025-10-15",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 11,
+        "value": 1815,
+        "trades": 1
+      },
+      {
+        "date": "2025-10-16",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 2,
+        "value": 330,
+        "trades": 1
+      },
+      {
+        "date": "2025-10-19",
+        "open": 165,
+        "high": 165.99,
+        "low": 165,
+        "close": 165.99,
+        "volume": 57,
+        "value": 9431.73,
+        "trades": 4
+      },
+      {
+        "date": "2025-10-20",
+        "open": 165.99,
+        "high": 165.99,
+        "low": 165,
+        "close": 165,
+        "volume": 16,
+        "value": 2654.85,
+        "trades": 2
+      },
+      {
+        "date": "2025-10-22",
+        "open": 165.99,
+        "high": 165.99,
+        "low": 165.99,
+        "close": 165.99,
+        "volume": 12,
+        "value": 1991.88,
+        "trades": 2
+      },
+      {
+        "date": "2025-10-23",
+        "open": 166,
+        "high": 166,
+        "low": 166,
+        "close": 166,
+        "volume": 69,
+        "value": 11454,
+        "trades": 3
+      },
+      {
+        "date": "2025-10-26",
+        "open": 167,
+        "high": 167,
+        "low": 167,
+        "close": 167,
+        "volume": 6,
+        "value": 1002,
+        "trades": 1
+      },
+      {
+        "date": "2025-10-27",
+        "open": 167,
+        "high": 167.05,
+        "low": 161,
+        "close": 161,
+        "volume": 142,
+        "value": 23383.280000000002,
+        "trades": 11
+      },
+      {
+        "date": "2025-11-04",
+        "open": 165,
+        "high": 165,
+        "low": 165,
+        "close": 165,
+        "volume": 80,
+        "value": 13200,
+        "trades": 2
+      },
+      {
+        "date": "2025-11-09",
+        "open": 167,
+        "high": 167,
+        "low": 167,
+        "close": 167,
+        "volume": 1,
+        "value": 167,
+        "trades": 1
+      },
+      {
+        "date": "2025-11-12",
+        "open": 171,
+        "high": 183.65,
+        "low": 171,
+        "close": 183.65,
+        "volume": 10,
+        "value": 1773.25,
+        "trades": 2
+      },
+      {
+        "date": "2025-11-13",
+        "open": 168,
+        "high": 168,
+        "low": 160.55,
+        "close": 168,
+        "volume": 150,
+        "value": 24695.65,
+        "trades": 10
+      },
+      {
+        "date": "2025-11-16",
+        "open": 165,
+        "high": 170,
+        "low": 160,
+        "close": 170,
+        "volume": 150,
+        "value": 25065,
+        "trades": 4
+      },
+      {
+        "date": "2025-11-17",
+        "open": 162.3,
+        "high": 179.99,
+        "low": 160,
+        "close": 179.99,
+        "volume": 102,
+        "value": 16414.23,
+        "trades": 7
+      },
+      {
+        "date": "2025-11-19",
+        "open": 170,
+        "high": 170,
+        "low": 169.99,
+        "close": 169.99,
+        "volume": 17,
+        "value": 2889.95,
+        "trades": 3
+      },
+      {
+        "date": "2025-11-20",
+        "open": 168,
+        "high": 168,
+        "low": 162,
+        "close": 162,
+        "volume": 89,
+        "value": 14436,
+        "trades": 6
+      },
+      {
+        "date": "2025-11-24",
+        "open": 161,
+        "high": 161,
+        "low": 158,
+        "close": 160,
+        "volume": 32,
+        "value": 5101,
+        "trades": 6
+      },
+      {
+        "date": "2025-11-25",
+        "open": 160,
+        "high": 160,
+        "low": 159.99,
+        "close": 159.99,
+        "volume": 46,
+        "value": 7359.55,
+        "trades": 2
+      },
+      {
+        "date": "2025-11-26",
+        "open": 159.99,
+        "high": 159.99,
+        "low": 153,
+        "close": 153,
+        "volume": 302,
+        "value": 46625.08,
+        "trades": 9
+      },
+      {
+        "date": "2025-11-27",
+        "open": 159.99,
+        "high": 159.99,
+        "low": 159.99,
+        "close": 159.99,
+        "volume": 1,
+        "value": 159.99,
+        "trades": 1
+      },
+      {
+        "date": "2025-11-30",
+        "open": 159.99,
+        "high": 159.99,
+        "low": 159.99,
+        "close": 159.99,
+        "volume": 10,
+        "value": 1599.9,
+        "trades": 1
+      },
+      {
+        "date": "2025-12-01",
+        "open": 159.99,
+        "high": 159.99,
+        "low": 159.99,
+        "close": 159.99,
+        "volume": 4,
+        "value": 639.96,
+        "trades": 1
+      },
+      {
+        "date": "2025-12-02",
+        "open": 159.99,
+        "high": 159.99,
+        "low": 159.99,
+        "close": 159.99,
+        "volume": 11,
+        "value": 1759.89,
+        "trades": 2
+      },
+      {
+        "date": "2025-12-03",
+        "open": 159.99,
+        "high": 159.99,
+        "low": 159.99,
+        "close": 159.99,
+        "volume": 562,
+        "value": 89914.38,
+        "trades": 2
+      },
+      {
+        "date": "2025-12-04",
+        "open": 159.99,
+        "high": 159.99,
+        "low": 159.99,
+        "close": 159.99,
+        "volume": 31,
+        "value": 4959.69,
+        "trades": 1
+      },
+      {
+        "date": "2025-12-08",
+        "open": 159,
+        "high": 159,
+        "low": 159,
+        "close": 159,
+        "volume": 30,
+        "value": 4770,
+        "trades": 1
+      },
+      {
+        "date": "2025-12-10",
+        "open": 159,
+        "high": 159,
+        "low": 151,
+        "close": 151,
+        "volume": 34,
+        "value": 5230.1900000000005,
+        "trades": 3
+      },
+      {
+        "date": "2025-12-11",
+        "open": 157,
+        "high": 157,
+        "low": 157,
+        "close": 157,
+        "volume": 2,
+        "value": 314,
+        "trades": 1
+      },
+      {
+        "date": "2025-12-14",
+        "open": 157,
+        "high": 157,
+        "low": 150.55,
+        "close": 150.55,
+        "volume": 180,
+        "value": 27105.5,
+        "trades": 5
+      },
+      {
+        "date": "2025-12-15",
+        "open": 150.5,
+        "high": 159.99,
+        "low": 150.01,
+        "close": 159.99,
+        "volume": 79,
+        "value": 12534.18,
+        "trades": 4
+      },
+      {
+        "date": "2025-12-16",
+        "open": 159,
+        "high": 159,
+        "low": 158,
+        "close": 158,
+        "volume": 2,
+        "value": 317,
+        "trades": 2
+      },
+      {
+        "date": "2025-12-17",
+        "open": 158,
+        "high": 158,
+        "low": 152,
+        "close": 152,
+        "volume": 31,
+        "value": 4753,
+        "trades": 3
+      },
+      {
+        "date": "2025-12-21",
+        "open": 154,
+        "high": 154,
+        "low": 153,
+        "close": 153,
+        "volume": 45,
+        "value": 6890,
+        "trades": 2
+      },
+      {
+        "date": "2025-12-22",
+        "open": 153,
+        "high": 153,
+        "low": 153,
+        "close": 153,
+        "volume": 45,
+        "value": 6885,
+        "trades": 1
+      },
+      {
+        "date": "2025-12-23",
+        "open": 155.5,
+        "high": 155.5,
+        "low": 155.5,
+        "close": 155.5,
+        "volume": 100,
+        "value": 15550,
+        "trades": 1
+      },
+      {
+        "date": "2025-12-24",
+        "open": 155.49,
+        "high": 155.5,
+        "low": 155.49,
+        "close": 155.5,
+        "volume": 503,
+        "value": 78215.89,
+        "trades": 4
+      },
+      {
+        "date": "2025-12-25",
+        "open": 154.75,
+        "high": 154.75,
+        "low": 153,
+        "close": 153,
+        "volume": 251,
+        "value": 38405.84,
+        "trades": 9
+      },
+      {
+        "date": "2025-12-28",
+        "open": 153,
+        "high": 153,
+        "low": 152,
+        "close": 152,
+        "volume": 319,
+        "value": 48750.54,
+        "trades": 12
+      },
+      {
+        "date": "2025-12-29",
+        "open": 152,
+        "high": 152,
+        "low": 152,
+        "close": 152,
+        "volume": 41,
+        "value": 6232,
+        "trades": 5
+      },
+      {
+        "date": "2025-12-30",
+        "open": 152,
+        "high": 152,
+        "low": 151.5,
+        "close": 151.5,
+        "volume": 27,
+        "value": 4103.5,
+        "trades": 4
+      },
+      {
+        "date": "2026-01-04",
+        "open": 152,
+        "high": 152,
+        "low": 152,
+        "close": 152,
+        "volume": 36,
+        "value": 5472,
+        "trades": 2
+      },
+      {
+        "date": "2026-01-05",
+        "open": 152,
+        "high": 152,
+        "low": 151.75,
+        "close": 152,
+        "volume": 250,
+        "value": 37975,
+        "trades": 4
+      },
+      {
+        "date": "2026-01-06",
+        "open": 152,
+        "high": 152,
+        "low": 152,
+        "close": 152,
+        "volume": 39,
+        "value": 5928,
+        "trades": 3
+      },
+      {
+        "date": "2026-01-07",
+        "open": 152,
+        "high": 152,
+        "low": 150,
+        "close": 150,
+        "volume": 154,
+        "value": 23248.69,
+        "trades": 22
+      },
+      {
+        "date": "2026-01-08",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 394,
+        "value": 59100,
+        "trades": 5
+      },
+      {
+        "date": "2026-01-11",
+        "open": 150,
+        "high": 150,
+        "low": 149.25,
+        "close": 150,
+        "volume": 235,
+        "value": 35175,
+        "trades": 5
+      },
+      {
+        "date": "2026-01-13",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 43,
+        "value": 6450,
+        "trades": 1
+      },
+      {
+        "date": "2026-01-18",
+        "open": 150,
+        "high": 150,
+        "low": 149.5,
+        "close": 150,
+        "volume": 19,
+        "value": 2849.5,
+        "trades": 4
+      },
+      {
+        "date": "2026-01-19",
+        "open": 150,
+        "high": 150,
+        "low": 148,
+        "close": 148,
+        "volume": 363,
+        "value": 54388,
+        "trades": 8
+      },
+      {
+        "date": "2026-01-20",
+        "open": 148,
+        "high": 148,
+        "low": 145,
+        "close": 145,
+        "volume": 5,
+        "value": 737,
+        "trades": 2
+      },
+      {
+        "date": "2026-01-21",
+        "open": 148,
+        "high": 148,
+        "low": 147.99,
+        "close": 147.99,
+        "volume": 5,
+        "value": 739.96,
+        "trades": 2
+      },
+      {
+        "date": "2026-01-22",
+        "open": 146,
+        "high": 146,
+        "low": 140,
+        "close": 140,
+        "volume": 185,
+        "value": 26020.1,
+        "trades": 12
+      },
+      {
+        "date": "2026-01-25",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 217,
+        "value": 30380,
+        "trades": 9
+      },
+      {
+        "date": "2026-01-26",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 46,
+        "value": 6440,
+        "trades": 3
+      },
+      {
+        "date": "2026-01-27",
+        "open": 140,
+        "high": 150,
+        "low": 140,
+        "close": 145,
+        "volume": 340,
+        "value": 49399.72,
+        "trades": 6
+      },
+      {
+        "date": "2026-01-28",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 70,
+        "value": 10150,
+        "trades": 1
+      },
+      {
+        "date": "2026-02-01",
+        "open": 145,
+        "high": 147.99,
+        "low": 145,
+        "close": 147,
+        "volume": 15,
+        "value": 2211.91,
+        "trades": 4
+      },
+      {
+        "date": "2026-02-02",
+        "open": 142.2,
+        "high": 148,
+        "low": 140,
+        "close": 147,
+        "volume": 287,
+        "value": 40487.19,
+        "trades": 10
+      },
+      {
+        "date": "2026-02-09",
+        "open": 147,
+        "high": 150,
+        "low": 147,
+        "close": 150,
+        "volume": 190,
+        "value": 28124.59,
+        "trades": 6
+      },
+      {
+        "date": "2026-02-10",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 5,
+        "value": 750,
+        "trades": 1
+      },
+      {
+        "date": "2026-02-12",
+        "open": 150,
+        "high": 150,
+        "low": 148,
+        "close": 150,
+        "volume": 74,
+        "value": 11072,
+        "trades": 6
+      },
+      {
+        "date": "2026-02-15",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 293,
+        "value": 43950,
+        "trades": 11
+      },
+      {
+        "date": "2026-02-16",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 33,
+        "value": 4950,
+        "trades": 4
+      },
+      {
+        "date": "2026-02-17",
+        "open": 148,
+        "high": 148,
+        "low": 144,
+        "close": 144,
+        "volume": 53,
+        "value": 7755,
+        "trades": 11
+      },
+      {
+        "date": "2026-02-22",
+        "open": 145,
+        "high": 145,
+        "low": 144,
+        "close": 145,
+        "volume": 56,
+        "value": 8115,
+        "trades": 6
+      },
+      {
+        "date": "2026-02-23",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 25,
+        "value": 3625,
+        "trades": 2
+      },
+      {
+        "date": "2026-02-24",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 6,
+        "value": 840,
+        "trades": 2
+      },
+      {
+        "date": "2026-02-25",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 5,
+        "value": 725,
+        "trades": 1
+      },
+      {
+        "date": "2026-02-26",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 178,
+        "value": 24920,
+        "trades": 4
+      },
+      {
+        "date": "2026-03-01",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 94,
+        "value": 13160,
+        "trades": 9
+      },
+      {
+        "date": "2026-03-02",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 152,
+        "value": 21280,
+        "trades": 7
+      },
+      {
+        "date": "2026-03-03",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 305,
+        "value": 42700,
+        "trades": 5
+      },
+      {
+        "date": "2026-03-04",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 187,
+        "value": 26180,
+        "trades": 5
+      },
+      {
+        "date": "2026-03-05",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 10,
+        "value": 1400,
+        "trades": 1
+      },
+      {
+        "date": "2026-03-08",
+        "open": 140,
+        "high": 140,
+        "low": 139,
+        "close": 140,
+        "volume": 215,
+        "value": 30095,
+        "trades": 3
+      },
+      {
+        "date": "2026-03-09",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 235,
+        "value": 32900,
+        "trades": 2
+      },
+      {
+        "date": "2026-03-10",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 500,
+        "value": 70000,
+        "trades": 1
+      },
+      {
+        "date": "2026-03-11",
+        "open": 149.96,
+        "high": 149.96,
+        "low": 149.96,
+        "close": 149.96,
+        "volume": 5,
+        "value": 749.8,
+        "trades": 1
+      },
+      {
+        "date": "2026-03-12",
+        "open": 149.22,
+        "high": 149.22,
+        "low": 149.22,
+        "close": 149.22,
+        "volume": 21,
+        "value": 3133.62,
+        "trades": 2
+      },
+      {
+        "date": "2026-03-15",
+        "open": 142,
+        "high": 142,
+        "low": 138.25,
+        "close": 138.25,
+        "volume": 200,
+        "value": 27769.79,
+        "trades": 11
+      },
+      {
+        "date": "2026-03-16",
+        "open": 149.09,
+        "high": 149.18,
+        "low": 149.09,
+        "close": 149.17,
+        "volume": 103,
+        "value": 15357.63,
+        "trades": 5
+      },
+      {
+        "date": "2026-03-17",
+        "open": 148.98,
+        "high": 164,
+        "low": 145,
+        "close": 145,
+        "volume": 250,
+        "value": 38409.6,
+        "trades": 8
+      },
+      {
+        "date": "2026-03-18",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 18,
+        "value": 2610,
+        "trades": 2
+      },
+      {
+        "date": "2026-03-23",
+        "open": 145,
+        "high": 180,
+        "low": 145,
+        "close": 145,
+        "volume": 182,
+        "value": 27474.7,
+        "trades": 8
+      },
+      {
+        "date": "2026-03-24",
+        "open": 145,
+        "high": 177,
+        "low": 145,
+        "close": 159.3,
+        "volume": 108,
+        "value": 15706.3,
+        "trades": 3
+      },
+      {
+        "date": "2026-03-25",
+        "open": 148,
+        "high": 148,
+        "low": 148,
+        "close": 148,
+        "volume": 75,
+        "value": 11100,
+        "trades": 1
+      },
+      {
+        "date": "2026-03-30",
+        "open": 150.1,
+        "high": 150.1,
+        "low": 143,
+        "close": 143,
+        "volume": 179,
+        "value": 26472,
+        "trades": 6
+      },
+      {
+        "date": "2026-03-31",
+        "open": 143,
+        "high": 145,
+        "low": 143,
+        "close": 145,
+        "volume": 401,
+        "value": 58143,
+        "trades": 4
+      },
+      {
+        "date": "2026-04-01",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 168,
+        "value": 24360,
+        "trades": 5
+      },
+      {
+        "date": "2026-04-02",
+        "open": 145,
+        "high": 155,
+        "low": 145,
+        "close": 155,
+        "volume": 186,
+        "value": 27506.8,
+        "trades": 11
+      },
+      {
+        "date": "2026-04-06",
+        "open": 154.98,
+        "high": 154.98,
+        "low": 150,
+        "close": 150,
+        "volume": 32,
+        "value": 4884.66,
+        "trades": 4
+      },
+      {
+        "date": "2026-04-07",
+        "open": 143,
+        "high": 143,
+        "low": 142,
+        "close": 142,
+        "volume": 213,
+        "value": 30274,
+        "trades": 7
+      },
+      {
+        "date": "2026-04-08",
+        "open": 142,
+        "high": 142,
+        "low": 142,
+        "close": 142,
+        "volume": 45,
+        "value": 6390,
+        "trades": 3
+      },
+      {
+        "date": "2026-04-09",
+        "open": 142,
+        "high": 142,
+        "low": 141.5,
+        "close": 142,
+        "volume": 187,
+        "value": 26516,
+        "trades": 5
+      },
+      {
+        "date": "2026-04-12",
+        "open": 142,
+        "high": 142,
+        "low": 142,
+        "close": 142,
+        "volume": 176,
+        "value": 24992,
+        "trades": 12
+      },
+      {
+        "date": "2026-04-13",
+        "open": 142,
+        "high": 142,
+        "low": 142,
+        "close": 142,
+        "volume": 10,
+        "value": 1420,
+        "trades": 1
+      },
+      {
+        "date": "2026-04-14",
+        "open": 142,
+        "high": 142,
+        "low": 142,
+        "close": 142,
+        "volume": 28,
+        "value": 3976,
+        "trades": 2
+      },
+      {
+        "date": "2026-04-15",
+        "open": 142,
+        "high": 142,
+        "low": 142,
+        "close": 142,
+        "volume": 275,
+        "value": 39050,
+        "trades": 7
+      },
+      {
+        "date": "2026-04-16",
+        "open": 145,
+        "high": 145,
+        "low": 142,
+        "close": 142,
+        "volume": 501,
+        "value": 71145,
+        "trades": 8
+      },
+      {
+        "date": "2026-04-19",
+        "open": 142,
+        "high": 145,
+        "low": 142,
+        "close": 142,
+        "volume": 489,
+        "value": 69771,
+        "trades": 6
+      },
+      {
+        "date": "2026-04-20",
+        "open": 142,
+        "high": 145,
+        "low": 142,
+        "close": 145,
+        "volume": 23,
+        "value": 3269,
+        "trades": 4
+      },
+      {
+        "date": "2026-04-22",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 10,
+        "value": 1450,
+        "trades": 1
+      },
+      {
+        "date": "2026-04-26",
+        "open": 144.5,
+        "high": 144.5,
+        "low": 142,
+        "close": 142,
+        "volume": 80,
+        "value": 11375.71,
+        "trades": 8
+      },
+      {
+        "date": "2026-04-27",
+        "open": 142,
+        "high": 142,
+        "low": 142,
+        "close": 142,
+        "volume": 1,
+        "value": 142,
+        "trades": 1
+      },
+      {
+        "date": "2026-04-28",
+        "open": 142,
+        "high": 143,
+        "low": 142,
+        "close": 143,
+        "volume": 37,
+        "value": 5274,
+        "trades": 3
+      },
+      {
+        "date": "2026-04-29",
+        "open": 145,
+        "high": 145,
+        "low": 142,
+        "close": 142,
+        "volume": 24,
+        "value": 3411.1,
+        "trades": 3
+      },
+      {
+        "date": "2026-04-30",
+        "open": 145,
+        "high": 145,
+        "low": 141.5,
+        "close": 145,
+        "volume": 43,
+        "value": 6159.03,
+        "trades": 8
+      },
+      {
+        "date": "2026-05-03",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 32,
+        "value": 4640,
+        "trades": 4
+      },
+      {
+        "date": "2026-05-04",
+        "open": 143,
+        "high": 145,
+        "low": 143,
+        "close": 145,
+        "volume": 26,
+        "value": 3768,
+        "trades": 2
+      },
+      {
+        "date": "2026-05-05",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 10,
+        "value": 1450,
+        "trades": 1
+      },
+      {
+        "date": "2026-05-06",
+        "open": 145,
+        "high": 145,
+        "low": 144,
+        "close": 145,
+        "volume": 82,
+        "value": 11889,
+        "trades": 6
+      },
+      {
+        "date": "2026-05-07",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 103,
+        "value": 14935,
+        "trades": 2
+      },
+      {
+        "date": "2026-05-10",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 4,
+        "value": 580,
+        "trades": 2
+      },
+      {
+        "date": "2026-05-11",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 43,
+        "value": 6235,
+        "trades": 8
+      },
+      {
+        "date": "2026-05-12",
+        "open": 145,
+        "high": 145,
+        "low": 143.2,
+        "close": 145,
+        "volume": 11,
+        "value": 1586,
+        "trades": 3
+      },
+      {
+        "date": "2026-05-13",
+        "open": 145,
+        "high": 145,
+        "low": 144,
+        "close": 145,
+        "volume": 21,
+        "value": 3038,
+        "trades": 4
+      },
+      {
+        "date": "2026-05-14",
+        "open": 145,
+        "high": 145,
+        "low": 132,
+        "close": 132,
+        "volume": 826,
+        "value": 117651.64000000001,
+        "trades": 26
+      },
+      {
+        "date": "2026-05-17",
+        "open": 145,
+        "high": 145,
+        "low": 140,
+        "close": 140,
+        "volume": 304,
+        "value": 42580,
+        "trades": 7
+      },
+      {
+        "date": "2026-05-20",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 13,
+        "value": 1885,
+        "trades": 2
+      },
+      {
+        "date": "2026-05-21",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 6,
+        "value": 870,
+        "trades": 2
+      },
+      {
+        "date": "2026-05-31",
+        "open": 140.13,
+        "high": 145,
+        "low": 140,
+        "close": 145,
+        "volume": 42,
+        "value": 6015.26,
+        "trades": 6
+      },
+      {
+        "date": "2026-06-01",
+        "open": 144.5,
+        "high": 145,
+        "low": 144.5,
+        "close": 145,
+        "volume": 36,
+        "value": 5215,
+        "trades": 3
+      },
+      {
+        "date": "2026-06-03",
+        "open": 142.1,
+        "high": 142.1,
+        "low": 136.01,
+        "close": 136.01,
+        "volume": 180,
+        "value": 25096.58,
+        "trades": 6
+      },
+      {
+        "date": "2026-06-07",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 53,
+        "value": 7685,
+        "trades": 3
+      },
+      {
+        "date": "2026-06-08",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 50,
+        "value": 7250,
+        "trades": 3
+      },
+      {
+        "date": "2026-06-09",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 488,
+        "value": 70760,
+        "trades": 5
+      },
+      {
+        "date": "2026-06-17",
+        "open": 159,
+        "high": 159.45,
+        "low": 159,
+        "close": 159.45,
+        "volume": 110,
+        "value": 17494.95,
+        "trades": 3
+      },
+      {
+        "date": "2026-06-18",
+        "open": 145.16,
+        "high": 145.16,
+        "low": 145.16,
+        "close": 145.16,
+        "volume": 5,
+        "value": 725.8,
+        "trades": 1
+      },
+      {
+        "date": "2026-06-21",
+        "open": 159.44,
+        "high": 159.44,
+        "low": 159.44,
+        "close": 159.44,
+        "volume": 50,
+        "value": 7972,
+        "trades": 1
+      },
+      {
+        "date": "2026-06-22",
+        "open": 159.44,
+        "high": 160,
+        "low": 159.44,
+        "close": 159.45,
+        "volume": 31,
+        "value": 4946.7,
+        "trades": 6
+      },
+      {
+        "date": "2026-06-29",
+        "open": 159.44,
+        "high": 159.45,
+        "low": 159.44,
+        "close": 159.45,
+        "volume": 25,
+        "value": 3986.1,
+        "trades": 2
+      },
+      {
+        "date": "2026-06-30",
+        "open": 159.45,
+        "high": 159.45,
+        "low": 159.45,
+        "close": 159.45,
+        "volume": 10,
+        "value": 1594.5,
+        "trades": 1
+      },
+      {
+        "date": "2026-07-02",
+        "open": 159.39,
+        "high": 159.39,
+        "low": 159,
+        "close": 159,
+        "volume": 45,
+        "value": 7170.6,
+        "trades": 5
+      },
+      {
+        "date": "2026-07-05",
+        "open": 159,
+        "high": 159,
+        "low": 159,
+        "close": 159,
+        "volume": 1,
+        "value": 159,
+        "trades": 1
+      },
+      {
+        "date": "2026-07-06",
+        "open": 159,
+        "high": 159,
+        "low": 159,
+        "close": 159,
+        "volume": 2,
+        "value": 318,
+        "trades": 2
+      },
+      {
+        "date": "2026-07-07",
+        "open": 153.5,
+        "high": 153.5,
+        "low": 152,
+        "close": 152,
+        "volume": 140,
+        "value": 21447.5,
+        "trades": 5
+      },
+      {
+        "date": "2026-07-08",
+        "open": 153,
+        "high": 153,
+        "low": 153,
+        "close": 153,
+        "volume": 23,
+        "value": 3519,
+        "trades": 3
+      },
+      {
+        "date": "2026-07-12",
+        "open": 152,
+        "high": 152,
+        "low": 152,
+        "close": 152,
+        "volume": 6,
+        "value": 912,
+        "trades": 1
+      },
+      {
+        "date": "2026-07-13",
+        "open": 151.8,
+        "high": 151.8,
+        "low": 151.8,
+        "close": 151.8,
+        "volume": 20,
+        "value": 3036,
+        "trades": 3
+      },
+      {
+        "date": "2026-07-14",
+        "open": 151.99,
+        "high": 152.9,
+        "low": 151.99,
+        "close": 152.9,
+        "volume": 12,
+        "value": 1827.52,
+        "trades": 2
+      },
+      {
+        "date": "2026-07-15",
+        "open": 152.9,
+        "high": 152.9,
+        "low": 152.9,
+        "close": 152.9,
+        "volume": 1,
+        "value": 152.9,
+        "trades": 1
+      },
+      {
+        "date": "2026-07-16",
+        "open": 153,
+        "high": 153,
+        "low": 150,
+        "close": 150,
+        "volume": 158,
+        "value": 24080.399999999998,
+        "trades": 10
+      },
+      {
+        "date": "2026-07-20",
+        "open": 150,
+        "high": 150,
+        "low": 148,
+        "close": 148,
+        "volume": 209,
+        "value": 30953,
+        "trades": 7
+      },
+      {
+        "date": "2026-07-21",
+        "open": 148,
+        "high": 148,
+        "low": 148,
+        "close": 148,
+        "volume": 101,
+        "value": 14948,
+        "trades": 2
+      },
+      {
+        "date": "2026-07-22",
+        "open": 148,
+        "high": 148,
+        "low": 148,
+        "close": 148,
+        "volume": 15,
+        "value": 2220,
+        "trades": 2
+      },
+      {
+        "date": "2026-07-23",
+        "open": 147,
+        "high": 148,
+        "low": 146.02,
+        "close": 147.1,
+        "volume": 192,
+        "value": 28267.04,
+        "trades": 8
+      },
+      {
+        "date": "2026-07-28",
+        "open": 147,
+        "high": 147,
+        "low": 147,
+        "close": 147,
+        "volume": 5,
+        "value": 735,
+        "trades": 1
+      },
+      {
+        "date": "2026-07-29",
+        "open": 147,
+        "high": 147,
+        "low": 147,
+        "close": 147,
+        "volume": 30,
+        "value": 4410,
+        "trades": 1
+      },
+      {
+        "date": "2026-07-30",
+        "open": 147,
+        "high": 147,
+        "low": 147,
+        "close": 147,
+        "volume": 19,
+        "value": 2793,
+        "trades": 5
+      },
+      {
+        "date": "2026-08-02",
+        "open": 148,
+        "high": 148,
+        "low": 148,
+        "close": 148,
+        "volume": 250,
+        "value": 37000,
+        "trades": 2
+      },
+      {
+        "date": "2026-08-03",
+        "open": 152.55,
+        "high": 152.55,
+        "low": 152.55,
+        "close": 152.55,
+        "volume": 10,
+        "value": 1525.5,
+        "trades": 1
+      },
+      {
+        "date": "2026-08-05",
+        "open": 152.55,
+        "high": 152.55,
+        "low": 147,
+        "close": 147,
+        "volume": 65,
+        "value": 9805.73,
+        "trades": 7
+      },
+      {
+        "date": "2026-08-10",
+        "open": 147.5,
+        "high": 147.5,
+        "low": 145,
+        "close": 145,
+        "volume": 248,
+        "value": 36087.5,
+        "trades": 15
+      },
+      {
+        "date": "2026-08-11",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 18,
+        "value": 2610,
+        "trades": 3
+      },
+      {
+        "date": "2026-08-12",
+        "open": 145,
+        "high": 150,
+        "low": 145,
+        "close": 145,
+        "volume": 298,
+        "value": 43245,
+        "trades": 7
+      },
+      {
+        "date": "2026-08-13",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 50,
+        "value": 7250,
+        "trades": 1
+      },
+      {
+        "date": "2026-08-16",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 118,
+        "value": 17110,
+        "trades": 5
+      },
+      {
+        "date": "2026-08-18",
+        "open": 145,
+        "high": 150,
+        "low": 145,
+        "close": 150,
+        "volume": 26,
+        "value": 3795,
+        "trades": 2
+      },
+      {
+        "date": "2026-08-19",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 1,
+        "value": 150,
+        "trades": 1
+      },
+      {
+        "date": "2026-08-20",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 5,
+        "value": 750,
+        "trades": 1
+      },
+      {
+        "date": "2026-08-23",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 152,
+        "value": 22800,
+        "trades": 2
+      },
+      {
+        "date": "2026-08-26",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 1,
+        "value": 150,
+        "trades": 1
+      },
+      {
+        "date": "2026-08-27",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 54,
+        "value": 8100,
+        "trades": 2
+      },
+      {
+        "date": "2026-08-30",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 51,
+        "value": 7650,
+        "trades": 3
+      },
+      {
+        "date": "2026-08-31",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 52,
+        "value": 7800,
+        "trades": 2
+      },
+      {
+        "date": "2026-09-01",
+        "open": 149.99,
+        "high": 149.99,
+        "low": 149.99,
+        "close": 149.99,
+        "volume": 66,
+        "value": 9899.34,
+        "trades": 6
+      },
+      {
+        "date": "2026-09-02",
+        "open": 149.97,
+        "high": 149.97,
+        "low": 149.97,
+        "close": 149.97,
+        "volume": 4,
+        "value": 599.88,
+        "trades": 1
+      },
+      {
+        "date": "2026-09-03",
+        "open": 149.97,
+        "high": 149.97,
+        "low": 149.97,
+        "close": 149.97,
+        "volume": 9,
+        "value": 1349.73,
+        "trades": 4
+      },
+      {
+        "date": "2026-09-06",
+        "open": 149.97,
+        "high": 149.97,
+        "low": 149.97,
+        "close": 149.97,
+        "volume": 14,
+        "value": 2099.58,
+        "trades": 2
+      },
+      {
+        "date": "2026-09-07",
+        "open": 149,
+        "high": 149,
+        "low": 149,
+        "close": 149,
+        "volume": 10,
+        "value": 1490,
+        "trades": 1
+      },
+      {
+        "date": "2026-09-08",
+        "open": 149.97,
+        "high": 149.97,
+        "low": 145,
+        "close": 145,
+        "volume": 524,
+        "value": 76557.09,
+        "trades": 13
+      },
+      {
+        "date": "2026-09-10",
+        "open": 148,
+        "high": 148,
+        "low": 148,
+        "close": 148,
+        "volume": 10,
+        "value": 1480,
+        "trades": 1
+      },
+      {
+        "date": "2026-09-14",
+        "open": 148,
+        "high": 148,
+        "low": 145,
+        "close": 148,
+        "volume": 82,
+        "value": 11967.01,
+        "trades": 11
+      },
+      {
+        "date": "2026-09-15",
+        "open": 147.99,
+        "high": 147.99,
+        "low": 147.99,
+        "close": 147.99,
+        "volume": 21,
+        "value": 3107.79,
+        "trades": 2
+      },
+      {
+        "date": "2026-09-17",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 1,
+        "value": 145,
+        "trades": 1
+      },
+      {
+        "date": "2026-09-20",
+        "open": 146,
+        "high": 146,
+        "low": 145.1,
+        "close": 145.1,
+        "volume": 11,
+        "value": 1601.5,
+        "trades": 3
+      },
+      {
+        "date": "2026-09-21",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 20,
+        "value": 2900,
+        "trades": 2
+      },
+      {
+        "date": "2026-09-24",
+        "open": 143.01,
+        "high": 143.01,
+        "low": 141.99,
+        "close": 142,
+        "volume": 530,
+        "value": 75295.95,
+        "trades": 8
+      },
+      {
+        "date": "2026-09-27",
+        "open": 142,
+        "high": 146.99,
+        "low": 142,
+        "close": 146.99,
+        "volume": 22,
+        "value": 3133.98,
+        "trades": 4
+      },
+      {
+        "date": "2026-09-28",
+        "open": 146.99,
+        "high": 146.99,
+        "low": 146.99,
+        "close": 146.99,
+        "volume": 1,
+        "value": 146.99,
+        "trades": 1
+      },
+      {
+        "date": "2026-09-29",
+        "open": 142,
+        "high": 142,
+        "low": 140.01,
+        "close": 142,
+        "volume": 264,
+        "value": 37486.01,
+        "trades": 7
+      },
+      {
+        "date": "2026-09-30",
+        "open": 142,
+        "high": 142,
+        "low": 142,
+        "close": 142,
+        "volume": 37,
+        "value": 5254,
+        "trades": 4
+      },
+      {
+        "date": "2026-10-01",
+        "open": 146.98,
+        "high": 146.99,
+        "low": 140.01,
+        "close": 146,
+        "volume": 14,
+        "value": 2043.94,
+        "trades": 4
+      },
+      {
+        "date": "2026-10-04",
+        "open": 146,
+        "high": 146.99,
+        "low": 140.01,
+        "close": 140.01,
+        "volume": 40,
+        "value": 5699.110000000001,
+        "trades": 7
+      },
+      {
+        "date": "2026-10-05",
+        "open": 147.98,
+        "high": 147.99,
+        "low": 147.98,
+        "close": 147.99,
+        "volume": 30,
+        "value": 4439.6,
+        "trades": 2
+      },
+      {
+        "date": "2026-10-06",
+        "open": 147.99,
+        "high": 147.99,
+        "low": 147,
+        "close": 147,
+        "volume": 26,
+        "value": 3834.77,
+        "trades": 6
+      },
+      {
+        "date": "2026-10-07",
+        "open": 147.99,
+        "high": 147.99,
+        "low": 147.99,
+        "close": 147.99,
+        "volume": 15,
+        "value": 2219.8500000000004,
+        "trades": 2
+      },
+      {
+        "date": "2026-10-08",
+        "open": 147.95,
+        "high": 147.95,
+        "low": 145,
+        "close": 145,
+        "volume": 15,
+        "value": 2191.71,
+        "trades": 6
+      },
+      {
+        "date": "2026-10-11",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 19,
+        "value": 2755,
+        "trades": 3
+      },
+      {
+        "date": "2026-10-12",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 15,
+        "value": 2175,
+        "trades": 4
+      },
+      {
+        "date": "2026-10-14",
+        "open": 145.25,
+        "high": 145.25,
+        "low": 145,
+        "close": 145,
+        "volume": 11,
+        "value": 1595.56,
+        "trades": 4
+      },
+      {
+        "date": "2026-10-18",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 4,
+        "value": 580,
+        "trades": 1
+      },
+      {
+        "date": "2026-10-19",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 50,
+        "value": 7250,
+        "trades": 5
+      },
+      {
+        "date": "2026-10-20",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 5,
+        "value": 725,
+        "trades": 1
+      },
+      {
+        "date": "2026-10-21",
+        "open": 146,
+        "high": 146,
+        "low": 146,
+        "close": 146,
+        "volume": 50,
+        "value": 7300,
+        "trades": 5
+      },
+      {
+        "date": "2026-10-22",
+        "open": 147.9,
+        "high": 147.9,
+        "low": 147.88,
+        "close": 147.88,
+        "volume": 11,
+        "value": 1626.7,
+        "trades": 2
+      },
+      {
+        "date": "2026-10-25",
+        "open": 146,
+        "high": 147.9,
+        "low": 145,
+        "close": 147.9,
+        "volume": 255,
+        "value": 37294.92,
+        "trades": 10
+      },
+      {
+        "date": "2026-10-26",
+        "open": 147.9,
+        "high": 147.9,
+        "low": 147.9,
+        "close": 147.9,
+        "volume": 2,
+        "value": 295.8,
+        "trades": 2
+      },
+      {
+        "date": "2026-10-27",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 40,
+        "value": 6000,
+        "trades": 1
+      },
+      {
+        "date": "2026-10-28",
+        "open": 150,
+        "high": 150,
+        "low": 150,
+        "close": 150,
+        "volume": 50,
+        "value": 7500,
+        "trades": 1
+      },
+      {
+        "date": "2026-10-29",
+        "open": 144.1,
+        "high": 144.1,
+        "low": 135.02,
+        "close": 135.02,
+        "volume": 500,
+        "value": 67952.74,
+        "trades": 10
+      },
+      {
+        "date": "2026-11-01",
+        "open": 154.99,
+        "high": 154.99,
+        "low": 154.99,
+        "close": 154.99,
+        "volume": 18,
+        "value": 2789.8199999999997,
+        "trades": 4
+      },
+      {
+        "date": "2026-11-02",
+        "open": 140,
+        "high": 140,
+        "low": 121.52,
+        "close": 122.07,
+        "volume": 600,
+        "value": 75771.82,
+        "trades": 26
+      },
+      {
+        "date": "2026-11-04",
+        "open": 154.89,
+        "high": 154.89,
+        "low": 123,
+        "close": 149.49,
+        "volume": 12,
+        "value": 1569.89,
+        "trades": 7
+      },
+      {
+        "date": "2026-11-05",
+        "open": 149.49,
+        "high": 155,
+        "low": 124,
+        "close": 155,
+        "volume": 371,
+        "value": 47558.549999999996,
+        "trades": 9
+      },
+      {
+        "date": "2026-11-08",
+        "open": 154.49,
+        "high": 154.49,
+        "low": 124,
+        "close": 149.5,
+        "volume": 663,
+        "value": 87149.12999999999,
+        "trades": 19
+      },
+      {
+        "date": "2026-11-09",
+        "open": 135,
+        "high": 135,
+        "low": 125.01,
+        "close": 125.01,
+        "volume": 100,
+        "value": 12551.050000000001,
+        "trades": 3
+      },
+      {
+        "date": "2026-11-10",
+        "open": 137.5,
+        "high": 140,
+        "low": 135,
+        "close": 135,
+        "volume": 18,
+        "value": 2472.5,
+        "trades": 6
+      },
+      {
+        "date": "2026-11-15",
+        "open": 127.02,
+        "high": 140,
+        "low": 126.16,
+        "close": 140,
+        "volume": 192,
+        "value": 25527.71,
+        "trades": 12
+      },
+      {
+        "date": "2026-11-16",
+        "open": 134,
+        "high": 140,
+        "low": 126.15,
+        "close": 140,
+        "volume": 51,
+        "value": 6502.3,
+        "trades": 6
+      },
+      {
+        "date": "2026-11-17",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 22,
+        "value": 3080,
+        "trades": 4
+      },
+      {
+        "date": "2026-11-18",
+        "open": 140,
+        "high": 155,
+        "low": 124,
+        "close": 124,
+        "volume": 900,
+        "value": 112609.35,
+        "trades": 25
+      },
+      {
+        "date": "2026-11-19",
+        "open": 155,
+        "high": 155,
+        "low": 155,
+        "close": 155,
+        "volume": 1,
+        "value": 155,
+        "trades": 1
+      },
+      {
+        "date": "2026-11-22",
+        "open": 124.06,
+        "high": 124.06,
+        "low": 122.52,
+        "close": 123,
+        "volume": 800,
+        "value": 98837.58,
+        "trades": 11
+      },
+      {
+        "date": "2026-11-24",
+        "open": 127,
+        "high": 127,
+        "low": 124,
+        "close": 124,
+        "volume": 250,
+        "value": 31284.71,
+        "trades": 8
+      },
+      {
+        "date": "2026-11-25",
+        "open": 134.99,
+        "high": 134.99,
+        "low": 124,
+        "close": 124,
+        "volume": 244,
+        "value": 30546.100000000002,
+        "trades": 9
+      },
+      {
+        "date": "2026-11-26",
+        "open": 134.99,
+        "high": 135,
+        "low": 134.99,
+        "close": 135,
+        "volume": 50,
+        "value": 6749.68,
+        "trades": 2
+      },
+      {
+        "date": "2026-11-29",
+        "open": 135,
+        "high": 135,
+        "low": 125,
+        "close": 135,
+        "volume": 366,
+        "value": 46086.59,
+        "trades": 8
+      },
+      {
+        "date": "2026-11-30",
+        "open": 134.99,
+        "high": 135,
+        "low": 125,
+        "close": 135,
+        "volume": 461,
+        "value": 59616.46,
+        "trades": 12
+      },
+      {
+        "date": "2026-12-01",
+        "open": 135,
+        "high": 135,
+        "low": 122.52,
+        "close": 122.52,
+        "volume": 603,
+        "value": 74773.93,
+        "trades": 14
+      },
+      {
+        "date": "2026-12-03",
+        "open": 134,
+        "high": 147.99,
+        "low": 134,
+        "close": 147.99,
+        "volume": 112,
+        "value": 15183.949999999999,
+        "trades": 8
+      },
+      {
+        "date": "2026-12-06",
+        "open": 135,
+        "high": 170,
+        "low": 105,
+        "close": 169,
+        "volume": 1045,
+        "value": 123220.22,
+        "trades": 36
+      },
+      {
+        "date": "2026-12-07",
+        "open": 152.1,
+        "high": 169,
+        "low": 106,
+        "close": 149.38,
+        "volume": 121,
+        "value": 18438.86,
+        "trades": 6
+      },
+      {
+        "date": "2026-12-08",
+        "open": 145,
+        "high": 145,
+        "low": 135,
+        "close": 135,
+        "volume": 20,
+        "value": 2800,
+        "trades": 2
+      },
+      {
+        "date": "2026-12-09",
+        "open": 140,
+        "high": 140,
+        "low": 140,
+        "close": 140,
+        "volume": 25,
+        "value": 3500,
+        "trades": 2
+      },
+      {
+        "date": "2026-12-13",
+        "open": 125,
+        "high": 145,
+        "low": 107.5,
+        "close": 115.03,
+        "volume": 357,
+        "value": 41579.78,
+        "trades": 13
+      },
+      {
+        "date": "2026-12-14",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 1,
+        "value": 145,
+        "trades": 1
+      },
+      {
+        "date": "2026-12-15",
+        "open": 145,
+        "high": 145,
+        "low": 145,
+        "close": 145,
+        "volume": 3,
+        "value": 435,
+        "trades": 2
+      },
+      {
+        "date": "2026-12-16",
+        "open": 139.99,
+        "high": 139.99,
+        "low": 139.99,
+        "close": 139.99,
+        "volume": 3,
+        "value": 419.97,
+        "trades": 2
       }
     ],
     "MTCC": [
@@ -23070,6 +23080,16 @@
         "volume": 4,
         "value": 337.48,
         "trades": 1
+      },
+      {
+        "date": "2026-12-16",
+        "open": 83.99,
+        "high": 83.99,
+        "low": 79.1,
+        "close": 79.1,
+        "volume": 202,
+        "value": 15988.98,
+        "trades": 3
       }
     ],
     "CPLC": [
@@ -24491,6 +24511,16 @@
         "close": 92.7,
         "volume": 1,
         "value": 92.7,
+        "trades": 1
+      },
+      {
+        "date": "2026-12-16",
+        "open": 83.43,
+        "high": 83.43,
+        "low": 83.43,
+        "close": 83.43,
+        "volume": 2,
+        "value": 166.86,
         "trades": 1
       }
     ],
@@ -26084,6 +26114,16 @@
         "volume": 4,
         "value": 10730,
         "trades": 2
+      },
+      {
+        "date": "2026-12-16",
+        "open": 2511,
+        "high": 2511,
+        "low": 2500,
+        "close": 2500,
+        "volume": 83,
+        "value": 207583,
+        "trades": 13
       }
     ],
     "EURMB1": [
