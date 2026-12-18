@@ -2,48 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-17T17:36:51.008Z",
+    "retrievedAt": "2026-12-18T17:20:57.285Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-12-17 to 2026-12-17"
+    "period": "2024-12-18 to 2026-12-18"
   },
   "trades": [
-    {
-      "date": "2024-12-17",
-      "code": "DHR",
-      "quantity": 5,
-      "price": 165,
-      "value": 825
-    },
-    {
-      "date": "2024-12-17",
-      "code": "DHR",
-      "quantity": 2,
-      "price": 165,
-      "value": 330
-    },
-    {
-      "date": "2024-12-17",
-      "code": "BML",
-      "quantity": 5,
-      "price": 698,
-      "value": 3490
-    },
-    {
-      "date": "2024-12-17",
-      "code": "BML",
-      "quantity": 30,
-      "price": 698,
-      "value": 20940
-    },
-    {
-      "date": "2024-12-17",
-      "code": "BML",
-      "quantity": 7,
-      "price": 698,
-      "value": 4886
-    },
     {
       "date": "2024-12-18",
       "code": "BML",

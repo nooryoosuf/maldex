@@ -2,12 +2,18 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-17T17:36:51.008Z",
+    "retrievedAt": "2026-12-18T17:20:57.285Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Equity order book snapshot"
   },
   "orders": [
+    {
+      "code": "ATM",
+      "side": "BUY",
+      "quantity": 17,
+      "price": 76.5
+    },
     {
       "code": "ATM",
       "side": "BUY",
@@ -53,14 +59,14 @@
     {
       "code": "DHR",
       "side": "BUY",
-      "quantity": 21,
-      "price": 131
+      "quantity": 8,
+      "price": 130
     },
     {
       "code": "DHR",
       "side": "BUY",
-      "quantity": 150,
-      "price": 133
+      "quantity": 21,
+      "price": 131
     },
     {
       "code": "DHR",
