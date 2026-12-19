@@ -2,48 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-18T17:20:57.285Z",
+    "retrievedAt": "2026-12-19T16:28:52.551Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-12-18 to 2026-12-18"
+    "period": "2024-12-19 to 2026-12-19"
   },
   "trades": [
-    {
-      "date": "2024-12-18",
-      "code": "BML",
-      "quantity": 15,
-      "price": 710,
-      "value": 10650
-    },
-    {
-      "date": "2024-12-18",
-      "code": "DHR",
-      "quantity": 33,
-      "price": 165,
-      "value": 5445
-    },
-    {
-      "date": "2024-12-18",
-      "code": "BML",
-      "quantity": 1,
-      "price": 710,
-      "value": 710
-    },
-    {
-      "date": "2024-12-18",
-      "code": "BML",
-      "quantity": 7,
-      "price": 710,
-      "value": 4970
-    },
-    {
-      "date": "2024-12-18",
-      "code": "MTCC",
-      "quantity": 80,
-      "price": 86,
-      "value": 6880
-    },
     {
       "date": "2024-12-19",
       "code": "ATM",

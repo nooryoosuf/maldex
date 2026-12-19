@@ -2,42 +2,12 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-18T17:20:57.285Z",
+    "retrievedAt": "2026-12-19T16:28:52.551Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
   },
   "summary": [
-    {
-      "code": "BML",
-      "lastDate": "2026-12-17",
-      "lastPrice": 66.5,
-      "previousClose": 65.51,
-      "changePct": 1.5112196611204318,
-      "volume": 144,
-      "value": 9592.4,
-      "trades": 11
-    },
-    {
-      "code": "DHR",
-      "lastDate": "2026-12-17",
-      "lastPrice": 139.99,
-      "previousClose": 139.99,
-      "changePct": 0,
-      "volume": 37,
-      "value": 5179.63,
-      "trades": 5
-    },
-    {
-      "code": "MTCC",
-      "lastDate": "2026-12-17",
-      "lastPrice": 70.12,
-      "previousClose": 76.8,
-      "changePct": -8.697916666666657,
-      "volume": 108,
-      "value": 7646.88,
-      "trades": 8
-    },
     {
       "code": "ATM",
       "lastDate": "2026-12-17",
@@ -69,6 +39,26 @@
       "trades": 4
     },
     {
+      "code": "BML",
+      "lastDate": "2026-12-17",
+      "lastPrice": 66.5,
+      "previousClose": 65.51,
+      "changePct": 1.5112196611204318,
+      "volume": 144,
+      "value": 9592.4,
+      "trades": 11
+    },
+    {
+      "code": "DHR",
+      "lastDate": "2026-12-17",
+      "lastPrice": 139.99,
+      "previousClose": 139.99,
+      "changePct": 0,
+      "volume": 37,
+      "value": 5179.63,
+      "trades": 5
+    },
+    {
       "code": "CPLC",
       "lastDate": "2026-12-17",
       "lastPrice": 103,
@@ -97,6 +87,16 @@
       "volume": 1,
       "value": 2485,
       "trades": 1
+    },
+    {
+      "code": "MTCC",
+      "lastDate": "2026-12-17",
+      "lastPrice": 70.12,
+      "previousClose": 76.8,
+      "changePct": -8.697916666666657,
+      "volume": 108,
+      "value": 7646.88,
+      "trades": 8
     },
     {
       "code": "EURMB1",

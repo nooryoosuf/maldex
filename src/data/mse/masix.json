@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-18T17:20:57.285Z",
+    "retrievedAt": "2026-12-19T16:28:52.551Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "MASIX index",
@@ -29343,6 +29343,10 @@
     },
     {
       "date": "2026-12-18",
+      "value": 499.91
+    },
+    {
+      "date": "2026-12-19",
       "value": 499.91
     },
     {
