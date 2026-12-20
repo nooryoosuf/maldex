@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-19T16:28:52.551Z",
+    "retrievedAt": "2026-12-20T16:46:19.972Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Market capitalisation",
@@ -109555,6 +109555,51 @@
       }
     },
     {
+      "date": "2026-11-12",
+      "total": 43487259348,
+      "bySecurity": {
+        "ATM": 1803430975.8,
+        "BML": 11261667600,
+        "CPLC": 640943189.6,
+        "DHR": 10260000000,
+        "MIB": 3211222230,
+        "MTCC": 602831175,
+        "MTDC": 474836841.22,
+        "OMPL": 12471397836.38,
+        "STO": 2760929500
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "total": 43487259348,
+      "bySecurity": {
+        "ATM": 1803430975.8,
+        "BML": 11261667600,
+        "CPLC": 640943189.6,
+        "DHR": 10260000000,
+        "MIB": 3211222230,
+        "MTCC": 602831175,
+        "MTDC": 474836841.22,
+        "OMPL": 12471397836.38,
+        "STO": 2760929500
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "total": 43487259348,
+      "bySecurity": {
+        "ATM": 1803430975.8,
+        "BML": 11261667600,
+        "CPLC": 640943189.6,
+        "DHR": 10260000000,
+        "MIB": 3211222230,
+        "MTCC": 602831175,
+        "MTDC": 474836841.22,
+        "OMPL": 12471397836.38,
+        "STO": 2760929500
+      }
+    },
+    {
       "date": "2026-11-15",
       "total": 42700024198.64,
       "bySecurity": {
@@ -110031,6 +110076,21 @@
         "MTCC": 563606959.88,
         "MTDC": 434613763.5,
         "OMPL": 12413755679.99,
+        "STO": 2800371350
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "total": 42796867049.3,
+      "bySecurity": {
+        "ATM": 1979577090.15,
+        "BML": 10656201600,
+        "CPLC": 677986565.48,
+        "DHR": 10032760000,
+        "MIB": 3187257885,
+        "MTCC": 617299123.2,
+        "MTDC": 434613763.5,
+        "OMPL": 12410799671.97,
         "STO": 2800371350
       }
     },

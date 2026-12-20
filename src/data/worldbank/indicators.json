@@ -3,7 +3,7 @@
     "source": "World Bank Open Data",
     "sourceUrl": "https://data.worldbank.org/country/maldives",
     "apiUrl": "https://api.worldbank.org/v2/country/MDV/indicator",
-    "retrievedAt": "2026-12-19T16:29:30.527Z",
+    "retrievedAt": "2026-12-20T16:46:30.980Z",
     "verification": "official-reported",
     "note": "Annual indicators published by the World Bank. Values may lag current conditions; the latest available period is shown. Not a live or monthly series."
   },
@@ -1786,28 +1786,32 @@
         },
         {
           "period": "2020",
-          "value": 48.2411996300086
+          "value": 48.2411995551246
         },
         {
           "period": "2021",
-          "value": 76.0989851624572
+          "value": 76.0989851826493
         },
         {
           "period": "2022",
-          "value": 82.6708555603035
+          "value": 82.6708555287491
         },
         {
           "period": "2023",
-          "value": 74.0437692661116
+          "value": 74.0545361816452
         },
         {
           "period": "2024",
-          "value": 78.214216540835
+          "value": 77.0362063778653
+        },
+        {
+          "period": "2025",
+          "value": 80.6454325548331
         }
       ],
       "latest": {
-        "period": "2024",
-        "value": 78.214216540835
+        "period": "2025",
+        "value": 80.6454325548331
       }
     },
     {
@@ -2124,20 +2128,20 @@
         },
         {
           "period": "2023",
-          "value": -21.1388087335441
+          "value": -21.1418830753284
         },
         {
           "period": "2024",
-          "value": -18.5306914932865
+          "value": -18.5832015693916
         },
         {
           "period": "2025",
-          "value": -6.15203695001533
+          "value": -6.15107681192566
         }
       ],
       "latest": {
         "period": "2025",
-        "value": -6.15203695001533
+        "value": -6.15107681192566
       }
     },
     {
@@ -2536,20 +2540,20 @@
         },
         {
           "period": "2023",
-          "value": 0.0813040657047612
+          "value": 0.0813158902351584
         },
         {
           "period": "2024",
-          "value": 0.0800427681119482
+          "value": 0.0802695838164102
         },
         {
           "period": "2025",
-          "value": 0.0766680119639669
+          "value": 0.0766560465159138
         }
       ],
       "latest": {
         "period": "2025",
-        "value": 0.0766680119639669
+        "value": 0.0766560465159138
       }
     },
     {
@@ -2852,20 +2856,20 @@
         },
         {
           "period": "2023",
-          "value": 35.8362090976748
+          "value": 35.8414201427282
         },
         {
           "period": "2024",
-          "value": 35.7299049882318
+          "value": 35.831151389263
         },
         {
           "period": "2025",
-          "value": 36.4396053701304
+          "value": 36.4339193717201
         }
       ],
       "latest": {
         "period": "2025",
-        "value": 36.4396053701304
+        "value": 36.4339193717201
       }
     },
     {
