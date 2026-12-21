@@ -2,7 +2,7 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-20T16:46:19.972Z",
+    "retrievedAt": "2026-12-21T20:45:55.062Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
@@ -10,73 +10,73 @@
   "summary": [
     {
       "code": "ATM",
-      "lastDate": "2026-12-17",
-      "lastPrice": 93.39,
-      "previousClose": 93.46,
-      "changePct": -0.0748983522362435,
-      "volume": 2,
-      "value": 186.78,
-      "trades": 1
+      "lastDate": "2026-12-21",
+      "lastPrice": 93.05,
+      "previousClose": 93.39,
+      "changePct": -0.36406467501874223,
+      "volume": 6,
+      "value": 558.3,
+      "trades": 2
     },
     {
       "code": "MIB",
-      "lastDate": "2026-12-20",
-      "lastPrice": 133,
+      "lastDate": "2026-12-21",
+      "lastPrice": 134,
       "previousClose": 133,
-      "changePct": 0,
-      "volume": 177,
-      "value": 23698.5,
-      "trades": 5
+      "changePct": 0.7518796992481203,
+      "volume": 25,
+      "value": 3340,
+      "trades": 3
     },
     {
       "code": "OMPL",
-      "lastDate": "2026-12-20",
+      "lastDate": "2026-12-21",
       "lastPrice": 83.97,
-      "previousClose": 83.99,
-      "changePct": -0.023812358614115993,
-      "volume": 2,
-      "value": 167.94,
-      "trades": 1
+      "previousClose": 83.97,
+      "changePct": 0,
+      "volume": 152,
+      "value": 12762.89,
+      "trades": 3
     },
     {
       "code": "CPLC",
-      "lastDate": "2026-12-20",
-      "lastPrice": 94.99,
-      "previousClose": 103,
-      "changePct": -7.776699029126219,
-      "volume": 5,
-      "value": 474.95,
+      "lastDate": "2026-12-21",
+      "lastPrice": 94.97,
+      "previousClose": 94.99,
+      "changePct": -0.02105484787871989,
+      "volume": 1,
+      "value": 94.97,
       "trades": 1
     },
     {
       "code": "BML",
-      "lastDate": "2026-12-20",
-      "lastPrice": 66,
-      "previousClose": 66.5,
-      "changePct": -0.7518796992481203,
-      "volume": 355,
-      "value": 23441.8,
-      "trades": 18
+      "lastDate": "2026-12-21",
+      "lastPrice": 67,
+      "previousClose": 66,
+      "changePct": 1.5151515151515151,
+      "volume": 177,
+      "value": 11751,
+      "trades": 11
     },
     {
       "code": "DHR",
-      "lastDate": "2026-12-20",
-      "lastPrice": 132.01,
-      "previousClose": 139.99,
-      "changePct": -5.700407171940865,
-      "volume": 292,
-      "value": 37688.52,
-      "trades": 16
+      "lastDate": "2026-12-21",
+      "lastPrice": 133,
+      "previousClose": 132.01,
+      "changePct": 0.7499431861222704,
+      "volume": 48,
+      "value": 6648.38,
+      "trades": 4
     },
     {
       "code": "MTDC",
-      "lastDate": "2026-12-20",
-      "lastPrice": 12.75,
+      "lastDate": "2026-12-21",
+      "lastPrice": 12.85,
       "previousClose": 12.75,
-      "changePct": 0,
-      "volume": 27,
-      "value": 344.25,
-      "trades": 2
+      "changePct": 0.7843137254901933,
+      "volume": 523,
+      "value": 6718.25,
+      "trades": 3
     },
     {
       "code": "STO",
@@ -90,13 +90,13 @@
     },
     {
       "code": "MTCC",
-      "lastDate": "2026-12-20",
-      "lastPrice": 76.8,
-      "previousClose": 70.12,
-      "changePct": 9.526525955504837,
-      "volume": 57,
-      "value": 3971.19,
-      "trades": 5
+      "lastDate": "2026-12-21",
+      "lastPrice": 76.79,
+      "previousClose": 76.8,
+      "changePct": -0.013020833333321491,
+      "volume": 7,
+      "value": 537.53,
+      "trades": 2
     },
     {
       "code": "EURMB1",
@@ -110,12 +110,12 @@
     },
     {
       "code": "REEFS1",
-      "lastDate": "2026-12-09",
+      "lastDate": "2026-12-21",
       "lastPrice": 900,
       "previousClose": 900,
       "changePct": 0,
-      "volume": 2,
-      "value": 1800,
+      "volume": 3,
+      "value": 2700,
       "trades": 1
     },
     {
