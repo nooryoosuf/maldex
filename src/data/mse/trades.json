@@ -2,34 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-24T18:15:47.086Z",
+    "retrievedAt": "2026-12-25T18:17:40.654Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-12-24 to 2026-12-24"
+    "period": "2024-12-25 to 2026-12-25"
   },
   "trades": [
-    {
-      "date": "2024-12-24",
-      "code": "OMPL",
-      "quantity": 10,
-      "price": 85,
-      "value": 850
-    },
-    {
-      "date": "2024-12-24",
-      "code": "BML",
-      "quantity": 7,
-      "price": 710,
-      "value": 4970
-    },
-    {
-      "date": "2024-12-24",
-      "code": "ATM",
-      "quantity": 3,
-      "price": 20.9,
-      "value": 62.7
-    },
     {
       "date": "2024-12-25",
       "code": "ATM",

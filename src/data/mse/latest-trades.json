@@ -2,20 +2,20 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-24T18:15:47.086Z",
+    "retrievedAt": "2026-12-25T18:17:40.654Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
   },
   "summary": [
     {
-      "code": "OMPL",
+      "code": "ATM",
       "lastDate": "2026-12-24",
-      "lastPrice": 83.99,
-      "previousClose": 80,
-      "changePct": 4.987499999999994,
-      "volume": 49,
-      "value": 4115.51,
+      "lastPrice": 93.29,
+      "previousClose": 76.5,
+      "changePct": 21.94771241830066,
+      "volume": 1,
+      "value": 93.29,
       "trades": 1
     },
     {
@@ -29,16 +29,6 @@
       "trades": 19
     },
     {
-      "code": "ATM",
-      "lastDate": "2026-12-24",
-      "lastPrice": 93.29,
-      "previousClose": 76.5,
-      "changePct": 21.94771241830066,
-      "volume": 1,
-      "value": 93.29,
-      "trades": 1
-    },
-    {
       "code": "DHR",
       "lastDate": "2026-12-24",
       "lastPrice": 132,
@@ -46,6 +36,16 @@
       "changePct": 4.678826328310869,
       "volume": 9,
       "value": 1188,
+      "trades": 1
+    },
+    {
+      "code": "OMPL",
+      "lastDate": "2026-12-24",
+      "lastPrice": 83.99,
+      "previousClose": 80,
+      "changePct": 4.987499999999994,
+      "volume": 49,
+      "value": 4115.51,
       "trades": 1
     },
     {
