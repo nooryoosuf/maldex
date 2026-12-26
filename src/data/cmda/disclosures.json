@@ -2,11 +2,31 @@
   "meta": {
     "source": "CMDA InformInvestor",
     "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures",
-    "retrievedAt": "2026-12-25T18:17:45.962Z",
+    "retrievedAt": "2026-12-26T17:17:10.573Z",
     "verification": "official-reported",
     "note": "Headline metadata and official detail links from the CMDA public disclosure listing. Document contents have not been extracted or verified by Maldex."
   },
   "disclosures": [
+    {
+      "id": "1244",
+      "title": "Resolutions Passed at EGM 2026",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "EGM",
+      "publishedAt": "2026-12-26",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1244",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1243",
+      "title": "Press Release – Shareholders Approval for Rights Issue at EGM 2026",
+      "company": "Maldives Tourism Development Corporation",
+      "code": "MTDC",
+      "type": "EGM",
+      "publishedAt": "2026-12-26",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1243",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
     {
       "id": "1242",
       "title": "Announcement - Revision to proposed amendments to MOA and AOA after Shareholder Comments",
