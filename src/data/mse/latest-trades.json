@@ -2,81 +2,51 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-29T19:35:48.209Z",
+    "retrievedAt": "2026-12-30T18:59:53.267Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
   },
   "summary": [
     {
-      "code": "DHR",
-      "lastDate": "2026-12-29",
-      "lastPrice": 138.7,
-      "previousClose": 132.2,
-      "changePct": 4.9167927382753405,
-      "volume": 208,
-      "value": 26874.13,
-      "trades": 17
-    },
-    {
-      "code": "OMPL",
-      "lastDate": "2026-12-29",
-      "lastPrice": 83.99,
-      "previousClose": 84,
-      "changePct": -0.011904761904767995,
-      "volume": 30,
-      "value": 2519.7,
-      "trades": 7
-    },
-    {
-      "code": "MTDC",
-      "lastDate": "2026-12-29",
-      "lastPrice": 13.87,
-      "previousClose": 13.86,
-      "changePct": 0.0721500721500706,
-      "volume": 205,
-      "value": 2798.8599999999997,
-      "trades": 7
-    },
-    {
-      "code": "STO",
-      "lastDate": "2026-12-29",
-      "lastPrice": 2600,
-      "previousClose": 2486.51,
-      "changePct": 4.564228577403661,
-      "volume": 2,
-      "value": 5200,
-      "trades": 1
-    },
-    {
       "code": "BML",
-      "lastDate": "2026-12-29",
-      "lastPrice": 67.99,
-      "previousClose": 67.25,
-      "changePct": 1.1003717472118884,
-      "volume": 844,
-      "value": 56750.05,
-      "trades": 16
-    },
-    {
-      "code": "MTCC",
-      "lastDate": "2026-12-29",
-      "lastPrice": 76.74,
-      "previousClose": 75,
-      "changePct": 2.319999999999993,
-      "volume": 18,
-      "value": 1351.74,
-      "trades": 4
+      "lastDate": "2026-12-30",
+      "lastPrice": 68.5,
+      "previousClose": 67.99,
+      "changePct": 0.7501103103397635,
+      "volume": 647,
+      "value": 43781.25,
+      "trades": 6
     },
     {
       "code": "MIB",
-      "lastDate": "2026-12-29",
-      "lastPrice": 145.99,
+      "lastDate": "2026-12-30",
+      "lastPrice": 145,
       "previousClose": 145.99,
-      "changePct": 0,
-      "volume": 49,
-      "value": 7148.56,
-      "trades": 5
+      "changePct": -0.6781286389478793,
+      "volume": 75,
+      "value": 10950.820000000002,
+      "trades": 7
+    },
+    {
+      "code": "OMPL",
+      "lastDate": "2026-12-30",
+      "lastPrice": 83,
+      "previousClose": 83.99,
+      "changePct": -1.1787117513989702,
+      "volume": 66,
+      "value": 5541.61,
+      "trades": 7
+    },
+    {
+      "code": "DHR",
+      "lastDate": "2026-12-30",
+      "lastPrice": 135,
+      "previousClose": 138.7,
+      "changePct": -2.667627974044693,
+      "volume": 35,
+      "value": 4731,
+      "trades": 2
     },
     {
       "code": "CPLC",
@@ -89,13 +59,43 @@
       "trades": 1
     },
     {
-      "code": "ATM",
-      "lastDate": "2026-12-29",
-      "lastPrice": 93.23,
-      "previousClose": 93.23,
+      "code": "MTDC",
+      "lastDate": "2026-12-30",
+      "lastPrice": 13.87,
+      "previousClose": 13.87,
       "changePct": 0,
-      "volume": 1,
-      "value": 93.23,
+      "volume": 9,
+      "value": 124.83,
+      "trades": 2
+    },
+    {
+      "code": "ATM",
+      "lastDate": "2026-12-30",
+      "lastPrice": 93,
+      "previousClose": 93.23,
+      "changePct": -0.24670170545962028,
+      "volume": 3,
+      "value": 279.23,
+      "trades": 2
+    },
+    {
+      "code": "MTCC",
+      "lastDate": "2026-12-30",
+      "lastPrice": 76.74,
+      "previousClose": 76.74,
+      "changePct": 0,
+      "volume": 8,
+      "value": 613.97,
+      "trades": 3
+    },
+    {
+      "code": "STO",
+      "lastDate": "2026-12-29",
+      "lastPrice": 2600,
+      "previousClose": 2486.51,
+      "changePct": 4.564228577403661,
+      "volume": 2,
+      "value": 5200,
       "trades": 1
     },
     {
