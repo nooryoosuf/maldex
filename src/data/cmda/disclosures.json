@@ -2,11 +2,41 @@
   "meta": {
     "source": "CMDA InformInvestor",
     "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures",
-    "retrievedAt": "2026-12-30T18:59:58.666Z",
+    "retrievedAt": "2026-12-31T19:28:58.842Z",
     "verification": "official-reported",
     "note": "Headline metadata and official detail links from the CMDA public disclosure listing. Document contents have not been extracted or verified by Maldex."
   },
   "disclosures": [
+    {
+      "id": "1247",
+      "title": "Regarding delay in publication of Q1, Q2 & Q3 of 2026",
+      "company": "Maldives Transport & Contracting Company",
+      "code": "MTCC",
+      "type": "General disclosure",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1247",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1246",
+      "title": "Articles of Association of CPLC",
+      "company": "Centurion",
+      "code": "CPLC",
+      "type": "General disclosure",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1246",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
+    {
+      "id": "1245",
+      "title": "Minutes of 10th Annual General Meeting 2026",
+      "company": "Centurion",
+      "code": "CPLC",
+      "type": "General disclosure",
+      "publishedAt": "2026-12-31",
+      "sourceUrl": "https://informinvestor.cmda.gov.mv/disclosures/1245",
+      "sourcePage": "https://informinvestor.cmda.gov.mv/disclosures"
+    },
     {
       "id": "1244",
       "title": "Resolutions Passed at EGM 2026",

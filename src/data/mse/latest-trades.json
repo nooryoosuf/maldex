@@ -2,21 +2,31 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-30T18:59:53.267Z",
+    "retrievedAt": "2026-12-31T19:28:53.896Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Latest daily trade summary"
   },
   "summary": [
     {
-      "code": "BML",
+      "code": "CPLC",
+      "lastDate": "2026-12-29",
+      "lastPrice": 94.97,
+      "previousClose": 94.99,
+      "changePct": -0.02105484787871989,
+      "volume": 3,
+      "value": 284.91,
+      "trades": 1
+    },
+    {
+      "code": "MTDC",
       "lastDate": "2026-12-30",
-      "lastPrice": 68.5,
-      "previousClose": 67.99,
-      "changePct": 0.7501103103397635,
-      "volume": 647,
-      "value": 43781.25,
-      "trades": 6
+      "lastPrice": 13.87,
+      "previousClose": 13.87,
+      "changePct": 0,
+      "volume": 9,
+      "value": 124.83,
+      "trades": 2
     },
     {
       "code": "MIB",
@@ -49,26 +59,6 @@
       "trades": 2
     },
     {
-      "code": "CPLC",
-      "lastDate": "2026-12-29",
-      "lastPrice": 94.97,
-      "previousClose": 94.99,
-      "changePct": -0.02105484787871989,
-      "volume": 3,
-      "value": 284.91,
-      "trades": 1
-    },
-    {
-      "code": "MTDC",
-      "lastDate": "2026-12-30",
-      "lastPrice": 13.87,
-      "previousClose": 13.87,
-      "changePct": 0,
-      "volume": 9,
-      "value": 124.83,
-      "trades": 2
-    },
-    {
       "code": "ATM",
       "lastDate": "2026-12-30",
       "lastPrice": 93,
@@ -87,6 +77,16 @@
       "volume": 8,
       "value": 613.97,
       "trades": 3
+    },
+    {
+      "code": "BML",
+      "lastDate": "2026-12-30",
+      "lastPrice": 68.5,
+      "previousClose": 67.99,
+      "changePct": 0.7501103103397635,
+      "volume": 647,
+      "value": 43781.25,
+      "trades": 6
     },
     {
       "code": "STO",

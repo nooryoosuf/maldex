@@ -2,62 +2,13 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-30T18:59:53.267Z",
+    "retrievedAt": "2026-12-31T19:28:53.896Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-12-30 to 2026-12-30"
+    "period": "2024-12-31 to 2026-12-31"
   },
   "trades": [
-    {
-      "date": "2024-12-30",
-      "code": "BML",
-      "quantity": 1,
-      "price": 710,
-      "value": 710
-    },
-    {
-      "date": "2024-12-30",
-      "code": "MIB",
-      "quantity": 5,
-      "price": 104,
-      "value": 520
-    },
-    {
-      "date": "2024-12-30",
-      "code": "MIB",
-      "quantity": 100,
-      "price": 104,
-      "value": 10400
-    },
-    {
-      "date": "2024-12-30",
-      "code": "MIB",
-      "quantity": 82,
-      "price": 104,
-      "value": 8528
-    },
-    {
-      "date": "2024-12-30",
-      "code": "MIB",
-      "quantity": 3,
-      "price": 109.99,
-      "value": 329.97
-    },
-    {
-      "date": "2024-12-30",
-      "code": "OMPL",
-      "quantity": 40,
-      "price": 85,
-      "value": 3400
-    },
-    {
-      "date": "2024-12-30",
-      "code": "DHR",
-      "quantity": 8,
-      "price": 165,
-      "value": 1320
-    },
     {
       "date": "2025-01-05",
       "code": "CPLC",
