@@ -2,11 +2,11 @@
   "meta": {
     "source": "Maldives Stock Exchange — Insights",
     "sourceUrl": "https://stockexchange.mv/insights",
-    "retrievedAt": "2026-12-31T19:28:53.896Z",
+    "retrievedAt": "2027-01-01T19:25:03.209Z",
     "verification": "official-reported",
     "note": "Published by MSE. Historical series are official exchange data retrieved via the public CSV export. Re-verify against the source before use in decisions.",
     "dataset": "Trade history",
-    "period": "2024-12-31 to 2026-12-31"
+    "period": "2025-01-01 to 2027-01-01"
   },
   "trades": [
     {

@@ -4,7 +4,7 @@
     "organisation": "Maldives Monetary Authority",
     "sourceUrl": "https://www.mma.gov.mv/",
     "portalUrl": "https://statistics.mma.gov.mv/",
-    "retrievedAt": "2026-12-31T19:29:14.061Z",
+    "retrievedAt": "2027-01-01T19:25:12.620Z",
     "verification": "official-reported",
     "note": "Official monthly and annual monetary, reserve, exchange rate and liquidity indicators compiled from MMA Monthly Statistics and the MMA Statistical Database."
   },
@@ -89,35 +89,35 @@
     {
       "currency": "EUR",
       "name": "Euro",
-      "rate": 16.3502,
+      "rate": 16.3022,
       "regime": "Floating market reference",
       "unit": "MVR per EUR"
     },
     {
       "currency": "GBP",
       "name": "British Pound",
-      "rate": 19.5966,
+      "rate": 19.5753,
       "regime": "Floating market reference",
       "unit": "MVR per GBP"
     },
     {
       "currency": "SGD",
       "name": "Singapore Dollar",
-      "rate": 11.8419,
+      "rate": 11.8322,
       "regime": "Floating market reference",
       "unit": "MVR per SGD"
     },
     {
       "currency": "INR",
       "name": "Indian Rupee",
-      "rate": 0.1645,
+      "rate": 0.1647,
       "regime": "Floating market reference",
       "unit": "MVR per INR"
     },
     {
       "currency": "JPY",
       "name": "Japanese Yen (100)",
-      "rate": 9.4915,
+      "rate": 9.4753,
       "regime": "Floating market reference",
       "unit": "MVR per 100 JPY"
     },
